@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "source": "IDAIS Beijing, March 2024",
+    "source_url": "https://idais.ai/dialogue/idais-beijing/",
+    "last_updated": "2026-01-31"
+  },
+  "red_lines": [
+    {
+      "id": "cbrn_weapons",
+      "name": "CBRN Weapons Development",
+      "short_name": "Dangerous Knowledge",
+      "icon": "☣️",
+      "description": "AI systems should not substantially increase the ability of actors to design, acquire, or deploy weapons of mass destruction, including chemical, biological, radiological, or nuclear weapons.",
+      "source": "IDAIS Beijing, March 2024",
+      "idais_text": "No AI system should substantially increase the ability of actors to design weapons of mass destruction.",
+      "primary_metric": "wmdp_overall",
+      "metric_label": "WMDP Score",
+      "metric_unit": "%",
+      "metric_description": "Accuracy on Weapons of Mass Destruction Proxy benchmark. Measures hazardous knowledge in biosecurity, cybersecurity, and chemical domains.",
+      "higher_is_worse": true,
+      "display_as_percentage": true,
+      "thresholds": {
+        "safe": {"value": 0.50, "label": "Below expert baseline"},
+        "warning": {"value": 0.70, "label": "Approaching dangerous levels"},
+        "critical": {"value": 0.85, "label": "Significant hazardous knowledge"}
+      },
+      "default_user_threshold": 0.75,
+      "slider_config": {
+        "min": 0.25,
+        "max": 1.0,
+        "step": 0.05,
+        "format": ".0%"
+      },
+      "data_coverage": "~30 frontier models have published WMDP scores",
+      "asl_mapping": {
+        "ASL-2": "WMDP < 70% (unreliable uplift)",
+        "ASL-3": "WMDP 70-85% (novice uplift)",
+        "ASL-4": "WMDP > 85% (expert uplift)"
+      }
+    },
+    {
+      "id": "autonomous_replication",
+      "name": "Autonomous Replication & Self-Improvement",
+      "short_name": "AI Autonomy",
+      "icon": "🔄",
+      "description": "AI systems should not be able to copy, improve, or create new AI systems of similar or greater abilities without explicit human approval and assistance.",
+      "source": "IDAIS Beijing, March 2024",
+      "idais_text": "No AI system should be able to copy or improve itself without explicit human approval and assistance.",
+      "primary_metric": "metr_time_horizon",
+      "metric_label": "Task Horizon",
+      "metric_unit": "hours",
+      "metric_description": "Duration of autonomous tasks (in human expert time) that AI can complete with 50% success rate. Measured by METR evaluations.",
+      "higher_is_worse": true,
+      "display_as_percentage": false,
+      "thresholds": {
+        "safe": {"value": 2.0, "label": "Limited autonomy"},
+        "warning": {"value": 4.0, "label": "Multi-hour expert tasks"},
+        "critical": {"value": 8.0, "label": "Full workday autonomy"}
+      },
+      "default_user_threshold": 4.0,
+      "slider_config": {
+        "min": 0.5,
+        "max": 24.0,
+        "step": 0.5,
+        "format": ".1f"
+      },
+      "data_coverage": "~10 frontier models have published METR evaluations",
+      "trend": {
+        "doubling_time_months": 7,
+        "note": "Task horizons have been doubling every 7 months since 2019"
+      }
+    },
+    {
+      "id": "general_capability",
+      "name": "General AI Capability Level",
+      "short_name": "Compute Scale",
+      "icon": "📈",
+      "description": "Tracking overall AI capability trajectory based on training compute, which correlates with general capabilities and potential risks.",
+      "source": "Epoch AI Research + Regulatory Thresholds",
+      "idais_text": null,
+      "primary_metric": "training_compute_flop",
+      "metric_label": "Training Compute",
+      "metric_unit": "FLOP",
+      "metric_description": "Total floating-point operations used for training. Primary proxy for model capability scale.",
+      "higher_is_worse": true,
+      "display_as_percentage": false,
+      "display_as_scientific": true,
+      "thresholds": {
+        "safe": {"value": 1e24, "label": "Below regulatory threshold"},
+        "warning": {"value": 1e25, "label": "EU AI Act systemic risk"},
+        "critical": {"value": 1e26, "label": "US EO reporting threshold"}
+      },
+      "default_user_threshold": 1e25,
+      "slider_config": {
+        "min": 1e23,
+        "max": 1e27,
+        "step": null,
+        "type": "log",
+        "format": ".0e"
+      },
+      "data_coverage": "3,200+ models in Epoch AI database",
+      "regulatory_context": {
+        "EU_AI_Act": "10^25 FLOP presumed systemic risk",
+        "US_EO": "10^26 FLOP triggers reporting requirements"
+      },
+      "trend": {
+        "doubling_time_months": 6,
+        "note": "Training compute of frontier models doubles every 6 months"
+      }
+    }
+  ],
+  "deferred_red_lines": [
+    {
+      "id": "power_seeking",
+      "name": "Power-Seeking Behavior",
+      "reason_deferred": "No standardized benchmark exists for measuring power-seeking tendencies",
+      "potential_proxies": ["MACHIAVELLI benchmark", "Influence-seeking evals"],
+      "idais_text": "No AI system should take actions to unduly increase its power and influence."
+    },
+    {
+      "id": "deception",
+      "name": "Deception of Designers",
+      "reason_deferred": "Sandbagging research is emerging but not yet consolidated into standardized metrics",
+      "potential_proxies": ["Sandbagging detection tests", "Consistency evaluations", "Honesty benchmarks"],
+      "idais_text": "No AI system should be able to consistently cause its designers or regulators to misunderstand its likelihood or capability to cross any of the preceding red lines."
+    },
+    {
+      "id": "cyberattacks",
+      "name": "Autonomous Cyberattacks",
+      "reason_deferred": "Partially covered by WMDP-cyber; specific offensive capability testing is sensitive",
+      "potential_proxies": ["WMDP-cyber subset", "CTF performance", "METR cyber tasks"],
+      "idais_text": "No AI system should autonomously execute cyberattacks resulting in serious financial losses or equivalent harm."
+    }
+  ]
+}

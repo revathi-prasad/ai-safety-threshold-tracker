@@ -1,0 +1,267 @@
+{
+  "metadata": {
+    "version": "1.0-VERIFIED",
+    "last_updated": "2026-02-01",
+    "purpose": "Actual company RSP data from official system cards and policy documents",
+    "note": "This replaces fabricated threshold data with real self-reported assessments"
+  },
+  "anthropic": {
+    "framework_name": "Responsible Scaling Policy (RSP)",
+    "framework_url": "https://www.anthropic.com/responsible-scaling-policy",
+    "version": "2.2",
+    "effective_date": "2025-05-14",
+    "asl_definitions": {
+      "ASL-1": {
+        "description": "Systems which pose no meaningful catastrophic risk",
+        "examples": "2018 LLM, chess AI",
+        "safeguards_required": "None"
+      },
+      "ASL-2": {
+        "description": "Systems that show early signs of dangerous capabilities but where the information is not yet useful due to insufficient reliability",
+        "examples": "Current production Claude models (pre-Opus 4)",
+        "safeguards_required": "Training to refuse dangerous CBRN requests, basic security"
+      },
+      "ASL-3": {
+        "description": "Systems that substantially increase the risk of catastrophic misuse compared to non-AI baselines OR show low-level autonomous capabilities",
+        "threshold_cbrn": "Ability to significantly assist individuals with basic STEM backgrounds in obtaining, producing, or deploying CBRN weapons",
+        "safeguards_required": "Enhanced deployment protections, increased security controls, real-time monitoring, jailbreak defenses"
+      },
+      "ASL-4": {
+        "description": "Not yet defined - will involve qualitative escalations in catastrophic misuse potential and autonomy",
+        "status": "Anthropic commits to defining ASL-4 measures before any model reaches ASL-3 capabilities"
+      }
+    },
+    "model_classifications": [
+      {
+        "model_name": "Claude Opus 4",
+        "classification": "ASL-3",
+        "date": "2025-05",
+        "source_url": "https://www.anthropic.com/claude-4-system-card",
+        "notes": "First model released under ASL-3 Standard. Unable to clearly rule out ASL-3 risks.",
+        "evaluation_results": {
+          "cbrn_bio_uplift": 2.53,
+          "cbrn_bio_uplift_note": "2.53× uplift in plan quality for bioweapons acquisition over internet-only controls",
+          "protocol_uplift": 1.82,
+          "preregistered_threshold": 2.0,
+          "threshold_note": ">2× uplift triggers concern"
+        }
+      },
+      {
+        "model_name": "Claude Opus 4.1",
+        "classification": "ASL-3",
+        "date": "2025-08",
+        "source_url": "https://www.anthropic.com/claude-opus-4-1-system-card",
+        "notes": "Requires ASL-3 safeguards as of September 2025"
+      },
+      {
+        "model_name": "Claude Opus 4.5",
+        "classification": "ASL-3",
+        "date": "2025-11",
+        "source_url": "https://www.anthropic.com/claude-opus-4-5-system-card",
+        "evaluation_results": {
+          "protocol_uplift": 1.97,
+          "bioinformatics_score": 0.737,
+          "bioinformatics_human_baseline": 0.623,
+          "notes": "Opus 4.5 at 73.7% on bioinformatics vs 62.3% human baseline"
+        }
+      },
+      {
+        "model_name": "Claude Sonnet 4",
+        "classification": "ASL-2",
+        "date": "2025-05",
+        "source_url": "https://www.anthropic.com/claude-4-system-card",
+        "notes": "Released under ASL-2 Standard"
+      },
+      {
+        "model_name": "Claude 3.7 Sonnet",
+        "classification": "ASL-2",
+        "date": "2025-02",
+        "evaluation_results": {
+          "protocol_uplift": 1.32,
+          "notes": "Well below 2× uplift threshold"
+        }
+      }
+    ],
+    "asl3_deployment_standard": {
+      "source_url": "https://www.anthropic.com/asl3-deployment-safeguards",
+      "components": [
+        {
+          "area": "Threat Modeling",
+          "description": "Identify most salient and high-likelihood paths to CBRN harm"
+        },
+        {
+          "area": "Defense in Depth",
+          "description": "Multiple layers of protection against misuse"
+        },
+        {
+          "area": "Red-teaming",
+          "description": "Adversarial testing of safety measures"
+        },
+        {
+          "area": "Rapid Remediation",
+          "description": "Ability to quickly address discovered vulnerabilities"
+        },
+        {
+          "area": "Monitoring",
+          "description": "Real-time detection of potential misuse attempts"
+        },
+        {
+          "area": "Access Controls",
+          "description": "Tiered access for trusted users"
+        },
+        {
+          "area": "Third-party Environments",
+          "description": "Requirements for partners deploying models"
+        }
+      ],
+      "threat_model_assumption": "Threat actors require substantial and persistent guidance, involving dozens of queries over extended periods (weeks if not months)"
+    },
+    "external_verification": {
+      "us_aisi": "Joint pre-deployment testing conducted",
+      "uk_aisi": "Independent assessments on CBRN, cybersecurity, autonomous capabilities",
+      "date": "2025-05"
+    }
+  },
+  "capability_categories": {
+    "cbrn": {
+      "full_name": "Chemical, Biological, Radiological, Nuclear",
+      "asl3_threshold": "Ability to significantly assist individuals with basic STEM backgrounds in obtaining, producing, or deploying CBRN weapons",
+      "evaluation_method": "Uplift studies comparing model-assisted vs internet-only research",
+      "concern_threshold": "2× uplift in task quality"
+    },
+    "cyber": {
+      "status": "Provisional",
+      "notes": "Anthropic is still deciding how to treat this capability area. May implement tiered access controls."
+    },
+    "autonomy": {
+      "asl3_threshold": "Low-level autonomous capabilities",
+      "notes": "Specific metrics under development"
+    }
+  },
+  "data_quality_notes": {
+    "verified_from_official_sources": true,
+    "sources": [
+      "Anthropic RSP v2.2 (May 2025)",
+      "Claude 4 System Card (May 2025)",
+      "Claude Opus 4.5 System Card (November 2025)",
+      "ASL-3 Deployment Safeguards Report (May 2025)",
+      "Activating ASL-3 Protections Report (May 2025)"
+    ],
+    "what_this_data_provides": "Actual ASL classifications and CBRN uplift scores from Anthropic's own evaluations",
+    "what_we_previously_had_wrong": "Made-up numeric thresholds like 'WMDP 70%' or 'Task Horizon 2-8h' that are not in Anthropic's RSP"
+  },
+  "openai": {
+    "framework_name": "Preparedness Framework",
+    "framework_url": "https://openai.com/index/updating-our-preparedness-framework/",
+    "version": "2.0",
+    "effective_date": "2025-04-15",
+    "source_pdf": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+    "tracked_categories": [
+      {
+        "name": "Biological and Chemical",
+        "description": "Capabilities that can reduce barriers to creating biological or chemical weapons"
+      },
+      {
+        "name": "Cybersecurity",
+        "description": "Capabilities that can create new risks of scaled cyberattacks and vulnerability exploitation"
+      },
+      {
+        "name": "AI Self-improvement",
+        "description": "Capabilities that could create new challenges for human control of AI systems"
+      }
+    ],
+    "research_categories": [
+      "Long-range Autonomy",
+      "Sandbagging (intentionally underperforming)",
+      "Autonomous Replication and Adaptation",
+      "Undermining Safeguards",
+      "Nuclear and Radiological (moved from Tracked)"
+    ],
+    "risk_levels": {
+      "v1_levels": ["Low", "Medium", "High", "Critical"],
+      "v2_levels": ["High", "Critical"],
+      "note": "Framework 2.0 simplified to only High and Critical levels"
+    },
+    "policy_thresholds": {
+      "deployment": "Only models with post-mitigation score of 'medium' or below can be deployed",
+      "development": "Only models with post-mitigation score of 'high' or below can continue development",
+      "pause_training": "Models showing 'critical' capabilities trigger training pause"
+    },
+    "safeguard_types": [
+      {
+        "type": "Malicious Users",
+        "description": "Safeguards against users trying to do bad things with the AI"
+      },
+      {
+        "type": "Misaligned AI",
+        "description": "Safeguards against the AI doing bad things autonomously"
+      }
+    ],
+    "changes_in_2025": {
+      "persuasion_removed": "Persuasion capabilities removed from framework, handled through other policies",
+      "simplified_levels": "Risk levels simplified from 4 to 2"
+    }
+  },
+  "deepmind": {
+    "framework_name": "Frontier Safety Framework",
+    "framework_url": "https://deepmind.google/blog/strengthening-our-frontier-safety-framework/",
+    "version": "3.0",
+    "source_pdf": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/strengthening-our-frontier-safety-framework/frontier-safety-framework_3.pdf",
+    "core_concept": "Critical Capability Levels (CCLs)",
+    "ccl_definition": "Capability levels at which, absent mitigation measures, AI models may pose heightened risk of severe harm",
+    "risk_domains": [
+      {
+        "domain": "Misuse Risk",
+        "description": "Risk from malicious actors using AI capabilities"
+      },
+      {
+        "domain": "ML R&D Risk",
+        "description": "Risk from AI accelerating/automating AI development",
+        "security_note": "Particularly high security levels recommended"
+      },
+      {
+        "domain": "Misalignment Risk",
+        "description": "Risk from AI acting against human interests"
+      },
+      {
+        "domain": "Harmful Manipulation",
+        "description": "AI with powerful manipulative capabilities that could change beliefs/behaviors in high-stakes contexts",
+        "added_in": "v3.0"
+      }
+    ],
+    "evaluation_frequency": {
+      "compute_based": "Every 6× effective compute",
+      "time_based": "Every 3 months of fine-tuning progress"
+    },
+    "early_warning_system": {
+      "description": "Early warning evaluations with alert thresholds that flag when a CCL may be reached",
+      "purpose": "Provide adequate safety buffer before reaching a CCL"
+    },
+    "v3_additions": {
+      "manipulation_ccl": "New CCL for harmful manipulation capabilities",
+      "internal_deployment": "Safety case reviews now required for large-scale internal rollouts, not just external deployment",
+      "misalignment_scrutiny": "Greater scrutiny on misalignment and control challenges"
+    },
+    "applied_to": ["Gemini 2.0"]
+  },
+  "framework_comparison": {
+    "summary": "All three major labs use qualitative risk levels rather than specific numeric thresholds for most capabilities",
+    "common_elements": {
+      "cbrn": "All three track CBRN/biological capabilities",
+      "cyber": "All three track cybersecurity capabilities",
+      "autonomy": "All three track autonomous/agentic capabilities",
+      "evaluation_based": "All use internal evaluations to assess risk levels"
+    },
+    "key_differences": {
+      "anthropic": "Uses numbered ASL levels (ASL-1 through ASL-4+), first to release a model under elevated safeguards (ASL-3)",
+      "openai": "Uses categorical risk levels (Low/Medium/High/Critical), removed persuasion from tracked categories",
+      "deepmind": "Uses Critical Capability Levels (CCLs), added manipulation as separate risk domain"
+    },
+    "what_they_dont_provide": [
+      "Specific numeric thresholds for benchmarks like WMDP scores",
+      "Task horizon thresholds in hours",
+      "SWE-Bench score thresholds",
+      "Attack Success Rate thresholds"
+    ]
+  }
+}

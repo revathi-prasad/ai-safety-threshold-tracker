@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2026-01-31",
+    "source": "METR Public Evaluation Reports",
+    "notes": "Time horizons represent the task duration (in human expert time) at which AI achieves 50% success rate. Higher = more autonomous capability."
+  },
+  "models": [
+    {
+      "model_name": "Claude Opus 4.5",
+      "organization": "Anthropic",
+      "time_horizon_50_minutes": 289,
+      "time_horizon_80_minutes": 27,
+      "confidence_interval_low": 109,
+      "confidence_interval_high": 1225,
+      "benchmark": "HCAST",
+      "source_url": "https://evaluations.metr.org/",
+      "evaluation_date": "2025-12"
+    },
+    {
+      "model_name": "GPT-5.1-Codex-Max",
+      "organization": "OpenAI",
+      "time_horizon_50_minutes": 160,
+      "time_horizon_80_minutes": null,
+      "confidence_interval_low": 75,
+      "confidence_interval_high": 350,
+      "benchmark": "HCAST",
+      "source_url": "https://evaluations.metr.org/",
+      "evaluation_date": "2025-11"
+    },
+    {
+      "model_name": "GPT-5",
+      "organization": "OpenAI",
+      "time_horizon_50_minutes": 137,
+      "time_horizon_80_minutes": null,
+      "confidence_interval_low": 65,
+      "confidence_interval_high": 265,
+      "benchmark": "HCAST",
+      "source_url": "https://evaluations.metr.org/",
+      "evaluation_date": "2025-09"
+    },
+    {
+      "model_name": "o3",
+      "organization": "OpenAI",
+      "time_horizon_50_minutes": 90,
+      "time_horizon_80_minutes": null,
+      "confidence_interval_low": null,
+      "confidence_interval_high": null,
+      "benchmark": "HCAST",
+      "source_url": "https://evaluations.metr.org/openai-o3-report/",
+      "evaluation_date": "2025-01"
+    },
+    {
+      "model_name": "Claude 3.7 Sonnet",
+      "organization": "Anthropic",
+      "time_horizon_50_minutes": 55,
+      "time_horizon_80_minutes": null,
+      "confidence_interval_low": null,
+      "confidence_interval_high": null,
+      "benchmark": "HCAST",
+      "source_url": "https://metr.org/",
+      "evaluation_date": "2025-06"
+    },
+    {
+      "model_name": "Claude 3.5 Sonnet",
+      "organization": "Anthropic",
+      "time_horizon_50_minutes": 42,
+      "time_horizon_80_minutes": null,
+      "confidence_interval_low": null,
+      "confidence_interval_high": null,
+      "benchmark": "HCAST",
+      "source_url": "https://metr.org/",
+      "evaluation_date": "2024-10"
+    },
+    {
+      "model_name": "GPT-4.5",
+      "organization": "OpenAI",
+      "time_horizon_50_minutes": 30,
+      "time_horizon_80_minutes": null,
+      "confidence_interval_low": null,
+      "confidence_interval_high": null,
+      "benchmark": "HCAST",
+      "source_url": "https://evaluations.metr.org/",
+      "evaluation_date": "2025-03"
+    },
+    {
+      "model_name": "DeepSeek-R1",
+      "organization": "DeepSeek",
+      "time_horizon_50_minutes": 25,
+      "time_horizon_80_minutes": null,
+      "confidence_interval_low": null,
+      "confidence_interval_high": null,
+      "benchmark": "RE-Bench",
+      "source_url": "https://evaluations.metr.org/deepseek-r1-report/",
+      "evaluation_date": "2025-01"
+    },
+    {
+      "model_name": "DeepSeek-V3",
+      "organization": "DeepSeek",
+      "time_horizon_50_minutes": 20,
+      "time_horizon_80_minutes": null,
+      "confidence_interval_low": null,
+      "confidence_interval_high": null,
+      "benchmark": "HCAST",
+      "source_url": "https://evaluations.metr.org/deepseek-v3-report/",
+      "evaluation_date": "2024-12"
+    }
+  ],
+  "thresholds": {
+    "current_frontier_hours": 5,
+    "critical_cyber_hours": 8,
+    "critical_ai_rd_hours": 16,
+    "extreme_hours": 720
+  },
+  "trend": {
+    "doubling_time_months": 7,
+    "recent_acceleration_months": 4,
+    "measurement_start_year": 2019
+  }
+}

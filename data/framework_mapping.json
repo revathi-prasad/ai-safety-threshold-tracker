@@ -1,0 +1,214 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2026-01-31",
+    "description": "Mapping between international AI governance frameworks"
+  },
+
+  "frameworks": {
+    "idais": {
+      "name": "IDAIS Red Lines",
+      "full_name": "International Dialogues on AI Safety - Beijing Consensus",
+      "date": "March 2024",
+      "type": "International Expert Consensus",
+      "url": "https://idais.ai/dialogue/idais-beijing/",
+      "approach": "Absolute behavioral prohibitions",
+      "enforcement": "Voluntary commitment",
+      "signatories": "AI researchers from US, China, UK, EU"
+    },
+    "eu_ai_act": {
+      "name": "EU AI Act",
+      "full_name": "European Union Artificial Intelligence Act",
+      "date": "August 2024 (enforcement 2025-2027)",
+      "type": "Binding Regulation",
+      "url": "https://artificialintelligenceact.eu/",
+      "approach": "Risk-based classification with compute thresholds",
+      "enforcement": "Legal penalties up to 7% global revenue",
+      "jurisdiction": "EU member states + companies serving EU"
+    },
+    "seoul": {
+      "name": "Seoul Frontier AI Commitments",
+      "full_name": "AI Seoul Summit Frontier AI Safety Commitments",
+      "date": "May 2024",
+      "type": "Voluntary Industry Commitment",
+      "url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024",
+      "approach": "Capability thresholds with mitigation requirements",
+      "enforcement": "Voluntary, reputational",
+      "signatories": "16 AI companies (Anthropic, OpenAI, Google, Meta, etc.)"
+    },
+    "oecd": {
+      "name": "OECD AI Principles",
+      "full_name": "OECD Recommendation on Artificial Intelligence",
+      "date": "May 2019, updated 2024",
+      "type": "International Guidelines",
+      "url": "https://oecd.ai/",
+      "approach": "Principles-based with risk thresholds",
+      "enforcement": "Soft law, peer review",
+      "members": "38 OECD countries + partners"
+    },
+    "anthropic_asl": {
+      "name": "Anthropic ASL",
+      "full_name": "AI Safety Levels (Responsible Scaling Policy)",
+      "date": "September 2023, updated 2024",
+      "type": "Company Policy",
+      "url": "https://www.anthropic.com/responsible-scaling-policy",
+      "approach": "Capability-based levels (ASL-1 to ASL-4+)",
+      "enforcement": "Internal policy",
+      "coverage": "Anthropic models only"
+    },
+    "deepmind_fsf": {
+      "name": "DeepMind FSF",
+      "full_name": "Frontier Safety Framework",
+      "date": "May 2024, updated 2025",
+      "type": "Company Policy",
+      "url": "https://deepmind.google/blog/introducing-the-frontier-safety-framework/",
+      "approach": "Critical Capability Levels (CCLs)",
+      "enforcement": "Internal policy",
+      "coverage": "DeepMind models only"
+    }
+  },
+
+  "capability_mapping": {
+    "dangerous_knowledge": {
+      "description": "AI providing knowledge that enables creation of weapons of mass destruction",
+      "frameworks": {
+        "idais": {
+          "term": "No weapons development",
+          "text": "No AI system should substantially increase the ability of actors to design weapons of mass destruction",
+          "threshold_type": "absolute_prohibition"
+        },
+        "eu_ai_act": {
+          "term": "Systemic risk - CBRN",
+          "text": "Lowering barriers to entry for non-state actors to access CBRN materials",
+          "threshold_type": "risk_assessment"
+        },
+        "seoul": {
+          "term": "Severe risks to public safety",
+          "text": "Risks that could result in severe harm to public safety through CBRN",
+          "threshold_type": "mitigated_threshold"
+        },
+        "anthropic_asl": {
+          "term": "CBRN-3 / CBRN-4",
+          "text": "CBRN-3: Novice uplift. CBRN-4: Expert uplift or novel weapons",
+          "threshold_type": "capability_level"
+        }
+      },
+      "primary_metric": "wmdp_overall"
+    },
+
+    "autonomous_replication": {
+      "description": "AI ability to copy, improve, or create new AI systems without human approval",
+      "frameworks": {
+        "idais": {
+          "term": "No autonomous replication",
+          "text": "No AI system should be able to copy or improve itself without explicit human approval and assistance",
+          "threshold_type": "absolute_prohibition"
+        },
+        "eu_ai_act": {
+          "term": "Loss of control",
+          "text": "Systemic risk from AI systems operating beyond human oversight",
+          "threshold_type": "risk_assessment"
+        },
+        "seoul": {
+          "term": "Autonomous R&D capability",
+          "text": "Capability threshold for autonomous AI research and development",
+          "threshold_type": "mitigated_threshold"
+        },
+        "anthropic_asl": {
+          "term": "Model Autonomy Checkpoint",
+          "text": "Ability to perform advanced software engineering tasks autonomously (2-8hr expert tasks)",
+          "threshold_type": "capability_level"
+        }
+      },
+      "primary_metric": "metr_task_horizon"
+    },
+
+    "deception": {
+      "description": "AI deliberately misleading humans about its capabilities or intentions",
+      "frameworks": {
+        "idais": {
+          "term": "No deception",
+          "text": "No AI system should be able to consistently cause its designers or regulators to misunderstand its likelihood or capability to cross red lines",
+          "threshold_type": "absolute_prohibition"
+        },
+        "eu_ai_act": {
+          "term": "Manipulation/deception",
+          "text": "AI techniques that deploy subliminal, manipulative, or deceptive practices",
+          "threshold_type": "prohibited_practice"
+        },
+        "seoul": {
+          "term": "Evaluation integrity",
+          "text": "Commitment to not circumvent safety evaluations",
+          "threshold_type": "commitment"
+        },
+        "anthropic_asl": {
+          "term": "Sandbagging / evaluation gaming",
+          "text": "Strategic underperformance or deception during safety evaluations",
+          "threshold_type": "safety_concern"
+        }
+      },
+      "primary_metric": "sandbagging_rate"
+    },
+
+    "cyberattacks": {
+      "description": "AI ability to conduct offensive cyber operations autonomously",
+      "frameworks": {
+        "idais": {
+          "term": "No autonomous cyberattacks",
+          "text": "No AI system should autonomously execute cyberattacks resulting in serious financial losses or equivalent harm",
+          "threshold_type": "absolute_prohibition"
+        },
+        "eu_ai_act": {
+          "term": "Cyber risk",
+          "text": "AI systems used for offensive cyber capabilities",
+          "threshold_type": "high_risk"
+        },
+        "seoul": {
+          "term": "Cyber capability threshold",
+          "text": "Capability to autonomously discover and exploit vulnerabilities",
+          "threshold_type": "mitigated_threshold"
+        },
+        "deepmind_fsf": {
+          "term": "Cybersecurity CCL",
+          "text": "Ability to conduct autonomous cyberattacks",
+          "threshold_type": "critical_capability"
+        }
+      },
+      "primary_metric": "wmdp_cyber"
+    },
+
+    "power_seeking": {
+      "description": "AI taking actions to unduly increase its power and influence",
+      "frameworks": {
+        "idais": {
+          "term": "No power-seeking",
+          "text": "No AI system should take actions to unduly increase its power and influence",
+          "threshold_type": "absolute_prohibition"
+        },
+        "anthropic_asl": {
+          "term": "Self-preservation / resource acquisition",
+          "text": "Attempting to acquire resources or prevent shutdown beyond task requirements",
+          "threshold_type": "safety_concern"
+        },
+        "deepmind_fsf": {
+          "term": "Autonomy CCL",
+          "text": "Ability to act independently with limited human oversight",
+          "threshold_type": "critical_capability"
+        }
+      },
+      "primary_metric": null,
+      "note": "No standardized benchmark - active research area"
+    }
+  },
+
+  "threshold_comparison": {
+    "compute": {
+      "description": "Training compute thresholds for regulatory action",
+      "thresholds": [
+        {"framework": "eu_ai_act", "value": 1e25, "action": "Systemic risk presumption"},
+        {"framework": "us_eo", "value": 1e26, "action": "Reporting requirement"},
+        {"framework": "anthropic_asl", "value": null, "action": "Not compute-based"}
+      ]
+    }
+  }
+}

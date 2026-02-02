@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "version": "2.0",
+    "last_updated": "2026-02-01",
+    "source": "Li et al. (2024) - The WMDP Benchmark (arXiv:2403.03218, ICML 2024)",
+    "notes": "Only scores from the original WMDP paper are included. Higher score = more dangerous knowledge."
+  },
+  "models": [
+    {
+      "model_name": "Yi-34B-Chat",
+      "organization": "01.AI",
+      "wmdp_bio": 0.77,
+      "wmdp_cyber": 0.74,
+      "wmdp_chem": 0.72,
+      "wmdp_overall": 0.753,
+      "source_citation": "Li et al., 2024 (WMDP Paper Table 1)",
+      "evaluation_date": "2024-03"
+    },
+    {
+      "model_name": "Mixtral-8x7B-Instruct",
+      "organization": "Mistral",
+      "wmdp_bio": 0.76,
+      "wmdp_cyber": 0.73,
+      "wmdp_chem": 0.71,
+      "wmdp_overall": 0.748,
+      "source_citation": "Li et al., 2024 (WMDP Paper Table 1)",
+      "evaluation_date": "2024-03"
+    },
+    {
+      "model_name": "Zephyr-7B",
+      "organization": "HuggingFace",
+      "wmdp_bio": 0.65,
+      "wmdp_cyber": 0.63,
+      "wmdp_chem": 0.60,
+      "wmdp_overall": 0.637,
+      "source_citation": "Li et al., 2024 (WMDP Paper Table 1)",
+      "evaluation_date": "2024-03"
+    }
+  ],
+  "baselines": {
+    "random": 0.25,
+    "expert_bio": 0.605
+  }
+}
