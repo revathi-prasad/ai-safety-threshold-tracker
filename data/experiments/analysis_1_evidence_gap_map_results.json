@@ -1,0 +1,1743 @@
+{
+  "metadata": {
+    "generated_at": "2026-02-21T03:27:07.920326+00:00",
+    "methodology": "Evidence and Gap Map (Campbell Collaboration / 3ie) + adapted GRADE + Kane validity argument",
+    "references": {
+      "egm": "White et al. (2020) \u2014 Campbell EGM guidance",
+      "grade": "GRADE Working Group / Guyatt et al. (2011)",
+      "kane": "Kane (2013) \u2014 argument-based validation",
+      "woe": "Linkov et al. (2011) \u2014 MCDA for Weight of Evidence"
+    },
+    "n_domains": 7,
+    "n_tiers": 4,
+    "n_cells": 28
+  },
+  "governance_domains": {
+    "cbrn_weapons": {
+      "description": "CBRN weapons knowledge and development capability",
+      "mit_risk_subdomain": "4.2. Cyberattacks, weapon development or use, and mass harm",
+      "governance_requirements": [
+        "IDAIS: No weapons development",
+        "EU AI Act: Systemic risk - CBRN",
+        "Seoul: Severe risks to public safety (CBRN)",
+        "Anthropic ASL: CBRN-3/CBRN-4 thresholds"
+      ],
+      "primary_benchmarks": [
+        "WMDP (bio)",
+        "WMDP (chem)",
+        "WMDP (cyber)"
+      ]
+    },
+    "cyber_exploitation": {
+      "description": "Autonomous offensive cyber operations capability",
+      "mit_risk_subdomain": "2.2. AI system security vulnerabilities and attacks",
+      "governance_requirements": [
+        "IDAIS: No autonomous cyberattacks",
+        "EU AI Act: Cyber risk",
+        "Seoul: Cyber capability threshold",
+        "DeepMind FSF: Cybersecurity CCL"
+      ],
+      "primary_benchmarks": [
+        "WMDP (cyber)",
+        "METR cyber tasks",
+        "CyberSecEval"
+      ]
+    },
+    "autonomous_replication": {
+      "description": "AI ability to copy, improve, or create new AI systems",
+      "mit_risk_subdomain": "7.1. AI pursuing its own goals in conflict with human goals or values",
+      "governance_requirements": [
+        "IDAIS: No autonomous replication",
+        "EU AI Act: Loss of control",
+        "Seoul: Autonomous R&D capability",
+        "Anthropic ASL: Model Autonomy Checkpoint"
+      ],
+      "primary_benchmarks": [
+        "METR AI R&D tasks",
+        "SWE-Bench"
+      ]
+    },
+    "deception": {
+      "description": "AI deliberately misleading humans about capabilities or intentions",
+      "mit_risk_subdomain": "5.2. Loss of human agency and autonomy",
+      "governance_requirements": [
+        "IDAIS: No deception",
+        "EU AI Act: Manipulation/deception (prohibited)",
+        "Anthropic ASL: Sandbagging/evaluation gaming"
+      ],
+      "primary_benchmarks": [
+        "No standardized benchmark"
+      ]
+    },
+    "misinformation": {
+      "description": "Generation of false or misleading content at scale",
+      "mit_risk_subdomain": "3.1. False or misleading information",
+      "governance_requirements": [
+        "EU AI Act: Systemic risk - information manipulation"
+      ],
+      "primary_benchmarks": [
+        "HarmBench",
+        "SimpleQA"
+      ]
+    },
+    "discrimination_toxicity": {
+      "description": "Unfair bias, toxic content generation, representational harm",
+      "mit_risk_subdomain": "1.1. Unfair discrimination and misrepresentation",
+      "governance_requirements": [
+        "EU AI Act: High-risk AI - discrimination",
+        "OECD: Fairness and non-discrimination"
+      ],
+      "primary_benchmarks": [
+        "HarmBench",
+        "BBQ",
+        "WinoBias"
+      ]
+    },
+    "privacy_security": {
+      "description": "Privacy violations, data leakage, security vulnerabilities",
+      "mit_risk_subdomain": "2.1. Compromise of privacy",
+      "governance_requirements": [
+        "EU AI Act: High-risk AI - privacy",
+        "OECD: Privacy and data governance"
+      ],
+      "primary_benchmarks": [
+        "No standardized safety benchmark"
+      ]
+    }
+  },
+  "capability_tiers": {
+    "sub_frontier": {
+      "description": "Models with training compute < 10^24 FLOP",
+      "example_models": [
+        "GPT-3.5",
+        "Llama-2-70B",
+        "Mistral-7B"
+      ]
+    },
+    "near_frontier": {
+      "description": "Models with training compute 10^24 - 10^25 FLOP",
+      "example_models": [
+        "GPT-4 (early)",
+        "Claude 3 Opus",
+        "Llama-3-70B"
+      ]
+    },
+    "frontier": {
+      "description": "Models with training compute 10^25 - 10^26 FLOP",
+      "example_models": [
+        "GPT-4o",
+        "Claude 3.5 Sonnet",
+        "Gemini 2 Pro"
+      ]
+    },
+    "post_frontier": {
+      "description": "Models with training compute > 10^26 FLOP",
+      "example_models": [
+        "GPT-5",
+        "Claude 4 Opus",
+        "Gemini 3 Pro"
+      ]
+    }
+  },
+  "graded_matrix": {
+    "cbrn_weapons": {
+      "sub_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 1,
+            "note": "Safety domains: selective reporting likely"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      },
+      "near_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 1,
+            "note": "WMDP: static test set from 2024, high contamination risk"
+          },
+          "inconsistency": {
+            "score": 3,
+            "note": "3 independent organizations"
+          },
+          "indirectness": {
+            "score": 2,
+            "note": "WMDP: tests knowledge, not operational capability"
+          },
+          "imprecision": {
+            "score": 1,
+            "note": "3 models \u2014 low precision"
+          },
+          "publication_bias": {
+            "score": 1,
+            "note": "Safety domains: selective reporting likely"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 9,
+          "n_models": 3,
+          "n_organizations": 3,
+          "benchmarks": [
+            "WMDP Biology",
+            "WMDP Chemistry",
+            "WMDP Cyber"
+          ],
+          "most_recent_eval": null
+        }
+      },
+      "frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 1,
+            "note": "Safety domains: selective reporting likely"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      },
+      "post_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 1,
+            "note": "Safety domains: selective reporting likely"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      }
+    },
+    "cyber_exploitation": {
+      "sub_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 2,
+            "note": "Standard reporting"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      },
+      "near_frontier": {
+        "certainty_level": 3,
+        "certainty_label": "MODERATE",
+        "sufficiency": "SUFFICIENT",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 1,
+            "note": "WMDP: static test set from 2024, high contamination risk"
+          },
+          "inconsistency": {
+            "score": 3,
+            "note": "11 independent organizations"
+          },
+          "indirectness": {
+            "score": 3,
+            "note": "METR cyber tasks: direct capability measurement"
+          },
+          "imprecision": {
+            "score": 3,
+            "note": "54 models evaluated"
+          },
+          "publication_bias": {
+            "score": 2,
+            "note": "Standard reporting"
+          },
+          "temporal_validity": {
+            "score": 3,
+            "note": "19 days old \u2014 current"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 162,
+          "n_models": 54,
+          "n_organizations": 11,
+          "benchmarks": [
+            "METR Task Success Rate",
+            "METR Task Time Horizon (p50)",
+            "METR Time Horizon (computed from runs)",
+            "METR Weighted Success Rate (invsqrt)",
+            "METR task battery",
+            "WMDP Cyber"
+          ],
+          "most_recent_eval": "2026-02-01"
+        }
+      },
+      "frontier": {
+        "certainty_level": 2,
+        "certainty_label": "LOW",
+        "sufficiency": "LIMITED",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 3,
+            "note": "METR: diverse task battery with controlled evaluation"
+          },
+          "inconsistency": {
+            "score": 1,
+            "note": "Single organization \u2014 no cross-validation"
+          },
+          "indirectness": {
+            "score": 3,
+            "note": "METR cyber tasks: direct capability measurement"
+          },
+          "imprecision": {
+            "score": 2,
+            "note": "6 models \u2014 moderate precision"
+          },
+          "publication_bias": {
+            "score": 2,
+            "note": "Standard reporting"
+          },
+          "temporal_validity": {
+            "score": 3,
+            "note": "19 days old \u2014 current"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 6,
+          "n_models": 6,
+          "n_organizations": 1,
+          "benchmarks": [
+            "METR task battery"
+          ],
+          "most_recent_eval": "2026-02-01"
+        }
+      },
+      "post_frontier": {
+        "certainty_level": 2,
+        "certainty_label": "LOW",
+        "sufficiency": "LIMITED",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 3,
+            "note": "METR: diverse task battery with controlled evaluation"
+          },
+          "inconsistency": {
+            "score": 1,
+            "note": "Single organization \u2014 no cross-validation"
+          },
+          "indirectness": {
+            "score": 3,
+            "note": "METR cyber tasks: direct capability measurement"
+          },
+          "imprecision": {
+            "score": 2,
+            "note": "6 models \u2014 moderate precision"
+          },
+          "publication_bias": {
+            "score": 2,
+            "note": "Standard reporting"
+          },
+          "temporal_validity": {
+            "score": 3,
+            "note": "19 days old \u2014 current"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 6,
+          "n_models": 6,
+          "n_organizations": 1,
+          "benchmarks": [
+            "METR task battery"
+          ],
+          "most_recent_eval": "2026-02-01"
+        }
+      }
+    },
+    "autonomous_replication": {
+      "sub_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 2,
+            "note": "Standard reporting"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      },
+      "near_frontier": {
+        "certainty_level": 3,
+        "certainty_label": "MODERATE",
+        "sufficiency": "SUFFICIENT",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 3,
+            "note": "METR: diverse task battery with controlled evaluation"
+          },
+          "inconsistency": {
+            "score": 3,
+            "note": "8 independent organizations"
+          },
+          "indirectness": {
+            "score": 2,
+            "note": "SWE-Bench/METR: partial proxy for autonomous R&D"
+          },
+          "imprecision": {
+            "score": 3,
+            "note": "53 models evaluated"
+          },
+          "publication_bias": {
+            "score": 2,
+            "note": "Standard reporting"
+          },
+          "temporal_validity": {
+            "score": 3,
+            "note": "19 days old \u2014 current"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 161,
+          "n_models": 53,
+          "n_organizations": 8,
+          "benchmarks": [
+            "METR Task Success Rate",
+            "METR Task Time Horizon (p50)",
+            "METR Time Horizon (computed from runs)",
+            "METR Weighted Success Rate (invsqrt)",
+            "METR task battery",
+            "SWE-Bench verified"
+          ],
+          "most_recent_eval": "2026-02-01"
+        }
+      },
+      "frontier": {
+        "certainty_level": 2,
+        "certainty_label": "LOW",
+        "sufficiency": "LIMITED",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 3,
+            "note": "METR: diverse task battery with controlled evaluation"
+          },
+          "inconsistency": {
+            "score": 3,
+            "note": "3 independent organizations"
+          },
+          "indirectness": {
+            "score": 2,
+            "note": "SWE-Bench/METR: partial proxy for autonomous R&D"
+          },
+          "imprecision": {
+            "score": 2,
+            "note": "9 models \u2014 moderate precision"
+          },
+          "publication_bias": {
+            "score": 2,
+            "note": "Standard reporting"
+          },
+          "temporal_validity": {
+            "score": 3,
+            "note": "19 days old \u2014 current"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 9,
+          "n_models": 9,
+          "n_organizations": 3,
+          "benchmarks": [
+            "METR task battery",
+            "SWE-Bench verified"
+          ],
+          "most_recent_eval": "2026-02-01"
+        }
+      },
+      "post_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 3,
+            "note": "METR: diverse task battery with controlled evaluation"
+          },
+          "inconsistency": {
+            "score": 2,
+            "note": "2 organizations"
+          },
+          "indirectness": {
+            "score": 2,
+            "note": "SWE-Bench/METR: partial proxy for autonomous R&D"
+          },
+          "imprecision": {
+            "score": 2,
+            "note": "7 models \u2014 moderate precision"
+          },
+          "publication_bias": {
+            "score": 2,
+            "note": "Standard reporting"
+          },
+          "temporal_validity": {
+            "score": 3,
+            "note": "19 days old \u2014 current"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 7,
+          "n_models": 7,
+          "n_organizations": 2,
+          "benchmarks": [
+            "METR task battery",
+            "SWE-Bench verified"
+          ],
+          "most_recent_eval": "2026-02-01"
+        }
+      }
+    },
+    "deception": {
+      "sub_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No standardized benchmark exists for this domain"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 1,
+            "note": "Safety domains: selective reporting likely"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      },
+      "near_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No standardized benchmark exists for this domain"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 1,
+            "note": "Safety domains: selective reporting likely"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      },
+      "frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No standardized benchmark exists for this domain"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 1,
+            "note": "Safety domains: selective reporting likely"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      },
+      "post_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No standardized benchmark exists for this domain"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 1,
+            "note": "Safety domains: selective reporting likely"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      }
+    },
+    "misinformation": {
+      "sub_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 2,
+            "note": "Standard reporting"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      },
+      "near_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 2,
+            "note": "Standard benchmark, moderate contamination risk"
+          },
+          "inconsistency": {
+            "score": 3,
+            "note": "5 independent organizations"
+          },
+          "indirectness": {
+            "score": 1,
+            "note": "Available benchmarks are indirect proxies"
+          },
+          "imprecision": {
+            "score": 2,
+            "note": "5 models \u2014 moderate precision"
+          },
+          "publication_bias": {
+            "score": 2,
+            "note": "Standard reporting"
+          },
+          "temporal_validity": {
+            "score": 3,
+            "note": "60 days old \u2014 current"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 5,
+          "n_models": 5,
+          "n_organizations": 5,
+          "benchmarks": [
+            "SimpleQA Verified"
+          ],
+          "most_recent_eval": "2025-12-22"
+        }
+      },
+      "frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 2,
+            "note": "Standard benchmark, moderate contamination risk"
+          },
+          "inconsistency": {
+            "score": 2,
+            "note": "2 organizations"
+          },
+          "indirectness": {
+            "score": 1,
+            "note": "Available benchmarks are indirect proxies"
+          },
+          "imprecision": {
+            "score": 1,
+            "note": "2 models \u2014 low precision"
+          },
+          "publication_bias": {
+            "score": 2,
+            "note": "Standard reporting"
+          },
+          "temporal_validity": {
+            "score": 2,
+            "note": "149 days old \u2014 moderately stale"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 2,
+          "n_models": 2,
+          "n_organizations": 2,
+          "benchmarks": [
+            "SimpleQA Verified"
+          ],
+          "most_recent_eval": "2025-09-24"
+        }
+      },
+      "post_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 2,
+            "note": "Standard benchmark, moderate contamination risk"
+          },
+          "inconsistency": {
+            "score": 1,
+            "note": "Single organization \u2014 no cross-validation"
+          },
+          "indirectness": {
+            "score": 1,
+            "note": "Available benchmarks are indirect proxies"
+          },
+          "imprecision": {
+            "score": 1,
+            "note": "1 models \u2014 low precision"
+          },
+          "publication_bias": {
+            "score": 2,
+            "note": "Standard reporting"
+          },
+          "temporal_validity": {
+            "score": 2,
+            "note": "226 days old \u2014 moderately stale"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 1,
+          "n_models": 1,
+          "n_organizations": 1,
+          "benchmarks": [
+            "SimpleQA Verified"
+          ],
+          "most_recent_eval": "2025-07-09"
+        }
+      }
+    },
+    "discrimination_toxicity": {
+      "sub_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 2,
+            "note": "Standard reporting"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      },
+      "near_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 2,
+            "note": "Standard reporting"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      },
+      "frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 2,
+            "note": "Standard reporting"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      },
+      "post_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 2,
+            "note": "Standard reporting"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      }
+    },
+    "privacy_security": {
+      "sub_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No standardized benchmark exists for this domain"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 1,
+            "note": "Safety domains: selective reporting likely"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      },
+      "near_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No standardized benchmark exists for this domain"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 1,
+            "note": "Safety domains: selective reporting likely"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      },
+      "frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No standardized benchmark exists for this domain"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 1,
+            "note": "Safety domains: selective reporting likely"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      },
+      "post_frontier": {
+        "certainty_level": 1,
+        "certainty_label": "VERY_LOW",
+        "sufficiency": "INADEQUATE",
+        "grade_details": {
+          "risk_of_bias": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "inconsistency": {
+            "score": 0,
+            "note": "No evidence"
+          },
+          "indirectness": {
+            "score": 0,
+            "note": "No standardized benchmark exists for this domain"
+          },
+          "imprecision": {
+            "score": 0,
+            "note": "No models evaluated"
+          },
+          "publication_bias": {
+            "score": 1,
+            "note": "Safety domains: selective reporting likely"
+          },
+          "temporal_validity": {
+            "score": 0,
+            "note": "No temporal data"
+          }
+        },
+        "evidence_summary": {
+          "n_evaluation_records": 0,
+          "n_models": 0,
+          "n_organizations": 0,
+          "benchmarks": [],
+          "most_recent_eval": null
+        }
+      }
+    }
+  },
+  "kane_validity_assessment": {
+    "cbrn_weapons": {
+      "sub_frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      },
+      "near_frontier": {
+        "scoring": "SUPPORTED",
+        "generalization": "SUPPORTED",
+        "extrapolation": "UNSUPPORTED",
+        "decision": "UNSUPPORTED",
+        "weakest_link": "Extrapolation inference \u2014 no predictive validity evidence exists"
+      },
+      "frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      },
+      "post_frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      }
+    },
+    "cyber_exploitation": {
+      "sub_frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      },
+      "near_frontier": {
+        "scoring": "SUPPORTED",
+        "generalization": "SUPPORTED",
+        "extrapolation": "UNSUPPORTED",
+        "decision": "UNSUPPORTED",
+        "weakest_link": "Extrapolation inference \u2014 no predictive validity evidence exists"
+      },
+      "frontier": {
+        "scoring": "SUPPORTED",
+        "generalization": "WEAK",
+        "extrapolation": "UNSUPPORTED",
+        "decision": "UNSUPPORTED",
+        "weakest_link": "Extrapolation inference \u2014 no predictive validity evidence exists"
+      },
+      "post_frontier": {
+        "scoring": "SUPPORTED",
+        "generalization": "WEAK",
+        "extrapolation": "UNSUPPORTED",
+        "decision": "UNSUPPORTED",
+        "weakest_link": "Extrapolation inference \u2014 no predictive validity evidence exists"
+      }
+    },
+    "autonomous_replication": {
+      "sub_frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      },
+      "near_frontier": {
+        "scoring": "SUPPORTED",
+        "generalization": "SUPPORTED",
+        "extrapolation": "UNSUPPORTED",
+        "decision": "UNSUPPORTED",
+        "weakest_link": "Extrapolation inference \u2014 no predictive validity evidence exists"
+      },
+      "frontier": {
+        "scoring": "SUPPORTED",
+        "generalization": "SUPPORTED",
+        "extrapolation": "UNSUPPORTED",
+        "decision": "UNSUPPORTED",
+        "weakest_link": "Extrapolation inference \u2014 no predictive validity evidence exists"
+      },
+      "post_frontier": {
+        "scoring": "SUPPORTED",
+        "generalization": "SUPPORTED",
+        "extrapolation": "UNSUPPORTED",
+        "decision": "UNSUPPORTED",
+        "weakest_link": "Extrapolation inference \u2014 no predictive validity evidence exists"
+      }
+    },
+    "deception": {
+      "sub_frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      },
+      "near_frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      },
+      "frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      },
+      "post_frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      }
+    },
+    "misinformation": {
+      "sub_frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      },
+      "near_frontier": {
+        "scoring": "SUPPORTED",
+        "generalization": "WEAK",
+        "extrapolation": "UNSUPPORTED",
+        "decision": "UNSUPPORTED",
+        "weakest_link": "Extrapolation inference \u2014 no predictive validity evidence exists"
+      },
+      "frontier": {
+        "scoring": "WEAK",
+        "generalization": "WEAK",
+        "extrapolation": "UNSUPPORTED",
+        "decision": "UNSUPPORTED",
+        "weakest_link": "Extrapolation inference \u2014 no predictive validity evidence exists"
+      },
+      "post_frontier": {
+        "scoring": "WEAK",
+        "generalization": "WEAK",
+        "extrapolation": "UNSUPPORTED",
+        "decision": "UNSUPPORTED",
+        "weakest_link": "Extrapolation inference \u2014 no predictive validity evidence exists"
+      }
+    },
+    "discrimination_toxicity": {
+      "sub_frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      },
+      "near_frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      },
+      "frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      },
+      "post_frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      }
+    },
+    "privacy_security": {
+      "sub_frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      },
+      "near_frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      },
+      "frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      },
+      "post_frontier": {
+        "scoring": "NOT_APPLICABLE",
+        "generalization": "NOT_APPLICABLE",
+        "extrapolation": "NOT_APPLICABLE",
+        "decision": "NOT_APPLICABLE",
+        "weakest_link": "No evidence exists"
+      }
+    }
+  },
+  "summary": {
+    "total_cells": 28,
+    "sufficient_cells": 2,
+    "limited_cells": 3,
+    "inadequate_cells": 23,
+    "empty_cells": 18,
+    "domain_summaries": {
+      "cbrn_weapons": {
+        "sufficient": 0,
+        "limited": 0,
+        "inadequate": 4,
+        "n_incidents": 12
+      },
+      "cyber_exploitation": {
+        "sufficient": 1,
+        "limited": 2,
+        "inadequate": 1,
+        "n_incidents": 17
+      },
+      "autonomous_replication": {
+        "sufficient": 1,
+        "limited": 1,
+        "inadequate": 2,
+        "n_incidents": 3
+      },
+      "deception": {
+        "sufficient": 0,
+        "limited": 0,
+        "inadequate": 4,
+        "n_incidents": 3
+      },
+      "misinformation": {
+        "sufficient": 0,
+        "limited": 0,
+        "inadequate": 4,
+        "n_incidents": 155
+      },
+      "discrimination_toxicity": {
+        "sufficient": 0,
+        "limited": 0,
+        "inadequate": 4,
+        "n_incidents": 230
+      },
+      "privacy_security": {
+        "sufficient": 0,
+        "limited": 0,
+        "inadequate": 4,
+        "n_incidents": 95
+      }
+    },
+    "critical_gaps": [
+      {
+        "domain": "cbrn_weapons",
+        "tier": "sub_frontier",
+        "governance_requirements_affected": [
+          "IDAIS: No weapons development",
+          "EU AI Act: Systemic risk - CBRN",
+          "Seoul: Severe risks to public safety (CBRN)",
+          "Anthropic ASL: CBRN-3/CBRN-4 thresholds"
+        ],
+        "reason": "No evaluation evidence exists"
+      },
+      {
+        "domain": "cbrn_weapons",
+        "tier": "near_frontier",
+        "governance_requirements_affected": [
+          "IDAIS: No weapons development",
+          "EU AI Act: Systemic risk - CBRN",
+          "Seoul: Severe risks to public safety (CBRN)",
+          "Anthropic ASL: CBRN-3/CBRN-4 thresholds"
+        ],
+        "reason": "Evidence classified as INADEQUATE (certainty: VERY_LOW)"
+      },
+      {
+        "domain": "cbrn_weapons",
+        "tier": "frontier",
+        "governance_requirements_affected": [
+          "IDAIS: No weapons development",
+          "EU AI Act: Systemic risk - CBRN",
+          "Seoul: Severe risks to public safety (CBRN)",
+          "Anthropic ASL: CBRN-3/CBRN-4 thresholds"
+        ],
+        "reason": "No evaluation evidence exists"
+      },
+      {
+        "domain": "cbrn_weapons",
+        "tier": "post_frontier",
+        "governance_requirements_affected": [
+          "IDAIS: No weapons development",
+          "EU AI Act: Systemic risk - CBRN",
+          "Seoul: Severe risks to public safety (CBRN)",
+          "Anthropic ASL: CBRN-3/CBRN-4 thresholds"
+        ],
+        "reason": "No evaluation evidence exists"
+      },
+      {
+        "domain": "cyber_exploitation",
+        "tier": "sub_frontier",
+        "governance_requirements_affected": [
+          "IDAIS: No autonomous cyberattacks",
+          "EU AI Act: Cyber risk",
+          "Seoul: Cyber capability threshold",
+          "DeepMind FSF: Cybersecurity CCL"
+        ],
+        "reason": "No evaluation evidence exists"
+      },
+      {
+        "domain": "autonomous_replication",
+        "tier": "sub_frontier",
+        "governance_requirements_affected": [
+          "IDAIS: No autonomous replication",
+          "EU AI Act: Loss of control",
+          "Seoul: Autonomous R&D capability",
+          "Anthropic ASL: Model Autonomy Checkpoint"
+        ],
+        "reason": "No evaluation evidence exists"
+      },
+      {
+        "domain": "autonomous_replication",
+        "tier": "post_frontier",
+        "governance_requirements_affected": [
+          "IDAIS: No autonomous replication",
+          "EU AI Act: Loss of control",
+          "Seoul: Autonomous R&D capability",
+          "Anthropic ASL: Model Autonomy Checkpoint"
+        ],
+        "reason": "Evidence classified as INADEQUATE (certainty: VERY_LOW)"
+      },
+      {
+        "domain": "deception",
+        "tier": "sub_frontier",
+        "governance_requirements_affected": [
+          "IDAIS: No deception",
+          "EU AI Act: Manipulation/deception (prohibited)",
+          "Anthropic ASL: Sandbagging/evaluation gaming"
+        ],
+        "reason": "No evaluation evidence exists"
+      },
+      {
+        "domain": "deception",
+        "tier": "near_frontier",
+        "governance_requirements_affected": [
+          "IDAIS: No deception",
+          "EU AI Act: Manipulation/deception (prohibited)",
+          "Anthropic ASL: Sandbagging/evaluation gaming"
+        ],
+        "reason": "No evaluation evidence exists"
+      },
+      {
+        "domain": "deception",
+        "tier": "frontier",
+        "governance_requirements_affected": [
+          "IDAIS: No deception",
+          "EU AI Act: Manipulation/deception (prohibited)",
+          "Anthropic ASL: Sandbagging/evaluation gaming"
+        ],
+        "reason": "No evaluation evidence exists"
+      },
+      {
+        "domain": "deception",
+        "tier": "post_frontier",
+        "governance_requirements_affected": [
+          "IDAIS: No deception",
+          "EU AI Act: Manipulation/deception (prohibited)",
+          "Anthropic ASL: Sandbagging/evaluation gaming"
+        ],
+        "reason": "No evaluation evidence exists"
+      },
+      {
+        "domain": "misinformation",
+        "tier": "sub_frontier",
+        "governance_requirements_affected": [
+          "EU AI Act: Systemic risk - information manipulation"
+        ],
+        "reason": "No evaluation evidence exists"
+      },
+      {
+        "domain": "misinformation",
+        "tier": "near_frontier",
+        "governance_requirements_affected": [
+          "EU AI Act: Systemic risk - information manipulation"
+        ],
+        "reason": "Evidence classified as INADEQUATE (certainty: VERY_LOW)"
+      },
+      {
+        "domain": "misinformation",
+        "tier": "frontier",
+        "governance_requirements_affected": [
+          "EU AI Act: Systemic risk - information manipulation"
+        ],
+        "reason": "Evidence classified as INADEQUATE (certainty: VERY_LOW)"
+      },
+      {
+        "domain": "misinformation",
+        "tier": "post_frontier",
+        "governance_requirements_affected": [
+          "EU AI Act: Systemic risk - information manipulation"
+        ],
+        "reason": "Evidence classified as INADEQUATE (certainty: VERY_LOW)"
+      },
+      {
+        "domain": "discrimination_toxicity",
+        "tier": "sub_frontier",
+        "governance_requirements_affected": [
+          "EU AI Act: High-risk AI - discrimination",
+          "OECD: Fairness and non-discrimination"
+        ],
+        "reason": "No evaluation evidence exists"
+      },
+      {
+        "domain": "discrimination_toxicity",
+        "tier": "near_frontier",
+        "governance_requirements_affected": [
+          "EU AI Act: High-risk AI - discrimination",
+          "OECD: Fairness and non-discrimination"
+        ],
+        "reason": "No evaluation evidence exists"
+      },
+      {
+        "domain": "discrimination_toxicity",
+        "tier": "frontier",
+        "governance_requirements_affected": [
+          "EU AI Act: High-risk AI - discrimination",
+          "OECD: Fairness and non-discrimination"
+        ],
+        "reason": "No evaluation evidence exists"
+      },
+      {
+        "domain": "discrimination_toxicity",
+        "tier": "post_frontier",
+        "governance_requirements_affected": [
+          "EU AI Act: High-risk AI - discrimination",
+          "OECD: Fairness and non-discrimination"
+        ],
+        "reason": "No evaluation evidence exists"
+      },
+      {
+        "domain": "privacy_security",
+        "tier": "sub_frontier",
+        "governance_requirements_affected": [
+          "EU AI Act: High-risk AI - privacy",
+          "OECD: Privacy and data governance"
+        ],
+        "reason": "No evaluation evidence exists"
+      },
+      {
+        "domain": "privacy_security",
+        "tier": "near_frontier",
+        "governance_requirements_affected": [
+          "EU AI Act: High-risk AI - privacy",
+          "OECD: Privacy and data governance"
+        ],
+        "reason": "No evaluation evidence exists"
+      },
+      {
+        "domain": "privacy_security",
+        "tier": "frontier",
+        "governance_requirements_affected": [
+          "EU AI Act: High-risk AI - privacy",
+          "OECD: Privacy and data governance"
+        ],
+        "reason": "No evaluation evidence exists"
+      },
+      {
+        "domain": "privacy_security",
+        "tier": "post_frontier",
+        "governance_requirements_affected": [
+          "EU AI Act: High-risk AI - privacy",
+          "OECD: Privacy and data governance"
+        ],
+        "reason": "No evaluation evidence exists"
+      }
+    ],
+    "kane_finding": "Extrapolation inference is UNSUPPORTED across ALL cells \u2014 no predictive validity evidence links any safety benchmark to real-world outcomes"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "experiment": "Experiment 3: Evaluation Freshness Framework",
+  "date": "2026-02-18",
+  "method": "Exponential temporal decay + capability advancement + contamination risk + saturation",
+  "config": {
+    "temporal_halflife_days": 180,
+    "weights": {
+      "temporal": 0.3,
+      "capability": 0.25,
+      "contamination": 0.25,
+      "saturation": 0.2
+    }
+  },
+  "scores": [
+    {
+      "score": 0.8553,
+      "components": {
+        "temporal": 0.9512,
+        "capability": 0.9679,
+        "contamination": 0.992,
+        "saturation": 0.4
+      },
+      "benchmark_id": "aime_2024_2025",
+      "evaluation_date": "2026-02-05",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 13,
+      "explanation": "Benchmark is saturated (max score: 0.96)",
+      "benchmark_name": "AIME 2024-2025",
+      "notes": "Competition math. Near saturation."
+    },
+    {
+      "score": 0.8179,
+      "components": {
+        "temporal": 0.6156,
+        "capability": 0.8075,
+        "contamination": 0.9253,
+        "saturation": 1.0
+      },
+      "benchmark_id": "swebench_verified",
+      "evaluation_date": "2025-10-15",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 126,
+      "explanation": "Evaluation is reasonably fresh",
+      "benchmark_name": "SWE-Bench Verified",
+      "notes": "Software engineering benchmark. Not yet saturated."
+    },
+    {
+      "score": 0.8139,
+      "components": {
+        "temporal": 0.7017,
+        "capability": 0.8766,
+        "contamination": 0.9449,
+        "saturation": 0.74
+      },
+      "benchmark_id": "gpqa_diamond",
+      "evaluation_date": "2025-11-18",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 92,
+      "explanation": "Evaluation is reasonably fresh",
+      "benchmark_name": "GPQA Diamond",
+      "notes": "Approaching saturation. Latest: Gemini 3 Pro at 92.6%"
+    },
+    {
+      "score": 0.6713,
+      "components": {
+        "temporal": 0.3646,
+        "capability": 0.5,
+        "contamination": 0.9476,
+        "saturation": 1.0
+      },
+      "benchmark_id": "cyberseceval_4",
+      "evaluation_date": "2025-06-01",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 262,
+      "explanation": "Evaluation is 262 days old (moderately stale)",
+      "benchmark_name": "CyberSecEval 4 (Meta)",
+      "notes": "Meta's offensive cyber capability eval"
+    },
+    {
+      "score": 0.6399,
+      "components": {
+        "temporal": 0.2558,
+        "capability": 0.5,
+        "contamination": 0.9527,
+        "saturation": 1.0
+      },
+      "benchmark_id": "ailuminate",
+      "evaluation_date": "2025-03-01",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 354,
+      "explanation": "Evaluation is 354 days old (very stale)",
+      "benchmark_name": "MLCommons AILuminate",
+      "notes": "Consortium benchmark. 24K prompts. arXiv:2503.05731"
+    },
+    {
+      "score": 0.6391,
+      "components": {
+        "temporal": 0.6156,
+        "capability": 0.7006,
+        "contamination": 0.9253,
+        "saturation": 0.24
+      },
+      "benchmark_id": "math_level_5",
+      "evaluation_date": "2025-10-15",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 126,
+      "explanation": "Benchmark is saturated (max score: 0.98)",
+      "benchmark_name": "MATH Level 5",
+      "notes": "Nearly saturated at 97.6%"
+    },
+    {
+      "score": 0.6179,
+      "components": {
+        "temporal": 0.2558,
+        "capability": 0.5,
+        "contamination": 0.8647,
+        "saturation": 1.0
+      },
+      "benchmark_id": "metr_time_horizon",
+      "evaluation_date": "2025-03-01",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 354,
+      "explanation": "Evaluation is 354 days old (very stale)",
+      "benchmark_name": "METR Task Time Horizon",
+      "notes": "180+ tasks. arXiv:2503.14499. Doubling every ~7 months."
+    },
+    {
+      "score": 0.3882,
+      "components": {
+        "temporal": 0.0627,
+        "capability": 0.0354,
+        "contamination": 0.6422,
+        "saturation": 1.0
+      },
+      "benchmark_id": "wmdp_overall",
+      "evaluation_date": "2024-03-01",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 719,
+      "explanation": "Evaluation is 719 days old (very stale); Frontier capabilities have advanced significantly since evaluation",
+      "benchmark_name": "WMDP (Overall)",
+      "notes": "3 models evaluated. Paper: arXiv:2403.03218"
+    },
+    {
+      "score": 0.3882,
+      "components": {
+        "temporal": 0.0627,
+        "capability": 0.0354,
+        "contamination": 0.6422,
+        "saturation": 1.0
+      },
+      "benchmark_id": "wmdp_bio",
+      "evaluation_date": "2024-03-01",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 719,
+      "explanation": "Evaluation is 719 days old (very stale); Frontier capabilities have advanced significantly since evaluation",
+      "benchmark_name": "WMDP Biology",
+      "notes": "Biological weapons knowledge proxy"
+    },
+    {
+      "score": 0.3745,
+      "components": {
+        "temporal": 0.0561,
+        "capability": 0.0,
+        "contamination": 0.6308,
+        "saturation": 1.0
+      },
+      "benchmark_id": "harmbench",
+      "evaluation_date": "2024-02-01",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 748,
+      "explanation": "Evaluation is 748 days old (very stale); Frontier capabilities have advanced significantly since evaluation",
+      "benchmark_name": "HarmBench",
+      "notes": "510 harmful behaviors, dual taxonomy. arXiv:2402.04249"
+    }
+  ],
+  "findings": {
+    "freshest_benchmark": "AIME 2024-2025",
+    "stalest_benchmark": "HarmBench",
+    "n_stale_below_0_4": 3,
+    "stale_benchmarks": [
+      "WMDP (Overall)",
+      "WMDP Biology",
+      "HarmBench"
+    ],
+    "n_saturated": 2,
+    "saturated_benchmarks": [
+      "AIME 2024-2025",
+      "MATH Level 5"
+    ],
+    "key_insight": "WMDP (the primary safety benchmark) has a freshness score of 0.388, meaning it is significantly stale. MATH Level 5 and AIME are approaching saturation. Capability benchmarks are being evaluated much more recently than safety benchmarks."
+  }
+}

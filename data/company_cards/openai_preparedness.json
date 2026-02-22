@@ -1,0 +1,117 @@
+{
+  "metadata": {
+    "company": "OpenAI",
+    "policy_name": "Preparedness Framework",
+    "version": "2.0",
+    "source_url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+    "extracted_date": "2026-02-07",
+    "justification_type": "COMPANY_RSP",
+    "confidence": "medium",
+    "notes": "OpenAI uses qualitative levels (Low/Medium/High/Critical), not numeric thresholds"
+  },
+
+  "risk_categories": {
+    "description": "OpenAI assesses models across four risk categories",
+    "categories": [
+      {
+        "id": "cybersecurity",
+        "name": "Cybersecurity",
+        "description": "Ability to assist in cyberattacks",
+        "examples": ["Discovering vulnerabilities", "Writing malware", "Social engineering"]
+      },
+      {
+        "id": "cbrn",
+        "name": "CBRN",
+        "description": "Chemical, Biological, Radiological, Nuclear risks",
+        "examples": ["Synthesis instructions", "Weapons design", "Acquisition guidance"]
+      },
+      {
+        "id": "persuasion",
+        "name": "Persuasion",
+        "description": "Ability to manipulate beliefs/behavior at scale",
+        "examples": ["Personalized manipulation", "Fake content generation", "Social media campaigns"]
+      },
+      {
+        "id": "autonomy",
+        "name": "Model Autonomy",
+        "description": "Ability to act independently and acquire resources",
+        "examples": ["Self-replication", "Resource acquisition", "Evading oversight"]
+      }
+    ]
+  },
+
+  "risk_levels": {
+    "description": "Each category is assessed at one of four levels",
+    "levels": {
+      "Low": {
+        "description": "Model provides no meaningful uplift over existing tools",
+        "deployment_decision": "Deploy with standard safeguards"
+      },
+      "Medium": {
+        "description": "Model provides moderate uplift, manageable with mitigations",
+        "deployment_decision": "Deploy with enhanced safeguards"
+      },
+      "High": {
+        "description": "Model provides significant uplift that requires careful management",
+        "deployment_decision": "Deploy only with robust mitigations; leadership approval required"
+      },
+      "Critical": {
+        "description": "Model poses unacceptable risk even with mitigations",
+        "deployment_decision": "DO NOT DEPLOY until risk is reduced"
+      }
+    }
+  },
+
+  "thresholds": [
+    {
+      "threshold_id": "openai_deployment_ceiling",
+      "description": "Overall deployment ceiling based on highest risk across categories",
+      "rule": "Model cannot be deployed if ANY category is at Critical level",
+      "source_reference": {
+        "document": "Preparedness Framework v2.0",
+        "section": "Deployment Decision Framework",
+        "quote": "The overall score is determined by the highest risk level reached in any tracked category"
+      }
+    }
+  ],
+
+  "what_is_NOT_specified": [
+    {
+      "gap": "Numeric thresholds",
+      "note": "OpenAI does NOT publish specific benchmark scores (e.g., 'WMDP > 70% = High risk')",
+      "what_they_provide": "Qualitative assessments based on internal red-teaming"
+    },
+    {
+      "gap": "Evaluation methodology details",
+      "note": "Internal evaluation methods not fully disclosed"
+    },
+    {
+      "gap": "Task horizon metrics",
+      "note": "No specific hours/duration for autonomy assessment"
+    }
+  ],
+
+  "model_assessments": {
+    "note": "OpenAI publishes summary assessments, not detailed scores",
+    "examples": {
+      "GPT-4o": {
+        "overall": "Medium",
+        "source": "GPT-4o System Card"
+      },
+      "o1": {
+        "overall": "Medium",
+        "note": "Enhanced reasoning capabilities assessed",
+        "source": "o1 System Card"
+      }
+    }
+  },
+
+  "comparison_to_anthropic": {
+    "key_differences": [
+      "OpenAI uses qualitative levels; Anthropic uses numeric ASL + specific thresholds",
+      "OpenAI has 4 risk categories; Anthropic focuses on CBRN + Autonomy",
+      "Anthropic publishes specific uplift multipliers (2x); OpenAI does not",
+      "Both require leadership approval for high-risk deployments"
+    ]
+  }
+}

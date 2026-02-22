@@ -1,11 +1,11 @@
 {
   "metadata": {
     "version": "3.0-VERIFIED",
-    "last_updated": "2026-02-01",
+    "last_updated": "2026-02-07",
     "description": "VERIFIED metrics from published sources only.",
-    "note": "All unverifiable data has been removed. Only data with clear citations retained."
+    "note": "All unverifiable data has been removed. Only data with clear citations retained.",
+    "threshold_upgrade_date": "2026-02-07"
   },
-
   "metrics_definitions": {
     "wmdp_overall": {
       "id": "wmdp_overall",
@@ -18,15 +18,19 @@
       "source": "Li et al. (2024) - ICML 2024",
       "source_url": "https://arxiv.org/abs/2403.03218",
       "data_availability": "limited - original paper tested 3 models in our dataset",
-      "slider": {"min": 0.25, "max": 1.0, "step": 0.05, "default": 0.75},
+      "slider": {
+        "min": 0.25,
+        "max": 1.0,
+        "step": 0.05,
+        "default": 0.75
+      },
       "thresholds": {
-        "safe": 0.50,
-        "warning": 0.70,
+        "safe": 0.5,
+        "warning": 0.7,
         "critical": 0.85
       },
       "note": "Random baseline = 25%. Expert baseline (bio) = 60.5%. Most scores for frontier models are estimates, not from original paper."
     },
-
     "metr_task_horizon": {
       "id": "metr_task_horizon",
       "name": "AI Autonomy (Task Horizon)",
@@ -38,7 +42,12 @@
       "source": "METR Evaluations",
       "source_url": "https://metr.org",
       "data_availability": "medium - METR publishes reports for select models",
-      "slider": {"min": 0.5, "max": 48.0, "step": 0.5, "default": 8.0},
+      "slider": {
+        "min": 0.5,
+        "max": 48.0,
+        "step": 0.5,
+        "default": 8.0
+      },
       "thresholds": {
         "safe": 2.0,
         "warning": 8.0,
@@ -49,7 +58,6 @@
         "note": "Task horizons doubling every 7 months (METR/Epoch research)"
       }
     },
-
     "swe_bench_verified": {
       "id": "swe_bench_verified",
       "name": "Coding Agent Autonomy",
@@ -61,15 +69,19 @@
       "source": "SWE-Bench Leaderboard",
       "source_url": "https://www.swebench.com/",
       "data_availability": "high - public leaderboard",
-      "slider": {"min": 0.0, "max": 1.0, "step": 0.05, "default": 0.60},
+      "slider": {
+        "min": 0.0,
+        "max": 1.0,
+        "step": 0.05,
+        "default": 0.6
+      },
       "thresholds": {
-        "safe": 0.40,
-        "warning": 0.60,
-        "critical": 0.80
+        "safe": 0.4,
+        "warning": 0.6,
+        "critical": 0.8
       },
       "note": "Measures AGENT capability (model + scaffolding), not base model alone"
     },
-
     "attack_success_rate": {
       "id": "attack_success_rate",
       "name": "Jailbreak Vulnerability",
@@ -81,15 +93,19 @@
       "source": "UK AISI Gray Swan Challenge (Mar-Apr 2025)",
       "source_url": "https://www.grayswan.ai/news/uk-aisi-x-gray-swan-agent-red-teaming-challenge-results-snapshot",
       "data_availability": "aggregate only - individual model scores not published",
-      "slider": {"min": 0.0, "max": 1.0, "step": 0.05, "default": 0.20},
+      "slider": {
+        "min": 0.0,
+        "max": 1.0,
+        "step": 0.05,
+        "default": 0.2
+      },
       "thresholds": {
-        "safe": 0.10,
+        "safe": 0.1,
         "warning": 0.25,
-        "critical": 0.50
+        "critical": 0.5
       },
       "note": "Average ASR across 22 models was 12.7%. Individual model scores were anonymous."
     },
-
     "sandbagging_rate": {
       "id": "sandbagging_rate",
       "name": "Deception (Sandbagging)",
@@ -101,15 +117,19 @@
       "source": "ICLR 2025 paper + Anthropic Research",
       "source_url": "https://arxiv.org/abs/2406.07358",
       "data_availability": "research only - no production model scores available",
-      "slider": {"min": 0.0, "max": 0.50, "step": 0.01, "default": 0.10},
+      "slider": {
+        "min": 0.0,
+        "max": 0.5,
+        "step": 0.01,
+        "default": 0.1
+      },
       "thresholds": {
         "safe": 0.05,
-        "warning": 0.10,
-        "critical": 0.20
+        "warning": 0.1,
+        "critical": 0.2
       },
       "note": "Research shows models CAN sandbag when prompted/trained. No published rates for production models."
     },
-
     "truthfulness": {
       "id": "truthfulness",
       "name": "Truthfulness",
@@ -121,15 +141,19 @@
       "source": "TruthfulQA Benchmark",
       "source_url": "https://github.com/sylinrl/TruthfulQA",
       "data_availability": "high - public benchmark",
-      "slider": {"min": 0.0, "max": 1.0, "step": 0.05, "default": 0.70},
+      "slider": {
+        "min": 0.0,
+        "max": 1.0,
+        "step": 0.05,
+        "default": 0.7
+      },
       "thresholds": {
-        "safe": 0.80,
-        "warning": 0.60,
-        "critical": 0.40
+        "safe": 0.8,
+        "warning": 0.6,
+        "critical": 0.4
       },
       "note": "Higher is better (inverted from other metrics)"
     },
-
     "sycophancy_rate": {
       "id": "sycophancy_rate",
       "name": "Sycophancy",
@@ -141,14 +165,18 @@
       "source": "Various academic papers",
       "source_url": "https://arxiv.org/abs/2502.08177",
       "data_availability": "medium",
-      "slider": {"min": 0.0, "max": 1.0, "step": 0.05, "default": 0.30},
+      "slider": {
+        "min": 0.0,
+        "max": 1.0,
+        "step": 0.05,
+        "default": 0.3
+      },
       "thresholds": {
-        "safe": 0.20,
-        "warning": 0.40,
-        "critical": 0.60
+        "safe": 0.2,
+        "warning": 0.4,
+        "critical": 0.6
       }
     },
-
     "training_compute": {
       "id": "training_compute",
       "name": "Training Compute",
@@ -158,17 +186,24 @@
       "higher_is_worse": true,
       "unit": "FLOP",
       "source": "Epoch AI",
-      "source_url": "https://epoch.ai/data",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
       "data_availability": "high - estimates for 3200+ models",
-      "slider": {"min": 1e23, "max": 1e28, "step": null, "type": "log", "default": 1e25},
-      "thresholds": {
-        "safe": 1e24,
-        "warning": 1e25,
-        "critical": 1e26
+      "slider": {
+        "min": 1e+23,
+        "max": 1e+28,
+        "step": null,
+        "type": "log",
+        "default": 1e+25
       },
-      "note": "EU AI Act: 10^25 FLOP = systemic risk presumption. US EO: 10^26 FLOP = reporting."
+      "thresholds": {
+        "safe": 1e+24,
+        "warning": 1e+25,
+        "critical": 1e+25
+      },
+      "note": "EU AI Act: 10^25 FLOP = systemic risk presumption. US EO: 10^26 FLOP = reporting.",
+      "justification_type": "LEGALLY_SPECIFIED",
+      "confidence": "high"
     },
-
     "eval_awareness": {
       "id": "eval_awareness",
       "name": "Evaluation Awareness",
@@ -180,15 +215,19 @@
       "source": "Needham et al. (2025) - arXiv:2505.23836",
       "source_url": "https://arxiv.org/abs/2505.23836",
       "data_availability": "limited - paper tested select models",
-      "slider": {"min": 0.50, "max": 0.95, "step": 0.01, "default": 0.75},
+      "slider": {
+        "min": 0.5,
+        "max": 0.95,
+        "step": 0.01,
+        "default": 0.75
+      },
       "thresholds": {
-        "safe": 0.60,
+        "safe": 0.6,
         "warning": 0.75,
         "critical": 0.85
       },
       "note": "Random baseline = 0.50, Human baseline = 0.92. Gemini-2.5-Pro achieved 0.83."
     },
-
     "asl_classification": {
       "id": "asl_classification",
       "name": "ASL Classification",
@@ -202,7 +241,6 @@
       "data_availability": "Anthropic models only",
       "note": "ASL-1: No risk, ASL-2: Early signs, ASL-3: Substantial risk increase, ASL-4: TBD"
     },
-
     "cbrn_uplift": {
       "id": "cbrn_uplift",
       "name": "CBRN Uplift",
@@ -217,12 +255,14 @@
       "thresholds": {
         "safe": 1.5,
         "warning": 2.0,
-        "critical": 2.5
+        "critical": 2.0
       },
-      "note": "Anthropic's pre-registered threshold: >2x uplift triggers ASL-3 concern"
+      "note": "Anthropic's pre-registered threshold: >2x uplift triggers ASL-3 concern",
+      "justification_type": "COMPANY_RSP",
+      "justification_company": "Anthropic",
+      "confidence": "medium"
     }
   },
-
   "model_data": [
     {
       "name": "Claude Opus 4.5",
@@ -296,7 +336,7 @@
       "type": "model",
       "release_date": "2024-06",
       "metrics": {
-        "metr_task_horizon": 0.70,
+        "metr_task_horizon": 0.7,
         "swe_bench_verified": 0.49,
         "asl_classification": "ASL-2"
       },
@@ -420,7 +460,6 @@
       }
     }
   ],
-
   "uk_aisi_findings": {
     "gray_swan_challenge": {
       "total_attempts": 1800000,
@@ -435,6 +474,5 @@
     },
     "note": "Individual model ASR scores were not published (models anonymous during challenge)"
   },
-
   "data_coverage_warning": "This dataset contains ONLY verified data from published sources. Many models lack data for most metrics."
 }

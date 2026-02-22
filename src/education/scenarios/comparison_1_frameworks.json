@@ -1,0 +1,48 @@
+{
+  "id": "compare_frameworks_compute",
+  "title": "Compare: EU AI Act vs US Executive Order on Compute",
+  "scenario_type": "comparison",
+  "difficulty": "intermediate",
+  "target_roles": ["policy_analyst", "journalist", "general"],
+  "tags": ["eu_ai_act", "us_eo", "compute", "regulation", "comparison"],
+  "time_estimate_minutes": 5,
+  "prerequisite_scenarios": [],
+  "uses_real_data": true,
+  "data_metrics": ["training_compute"],
+  "data_models": [],
+
+  "context": "Different governance frameworks take different approaches to regulating AI based on training compute. Let's compare two major frameworks:\n\n**EU AI Act (2024)**\n- Threshold: 10^25 FLOP (10 septillion operations)\n- Effect: Creates a presumption of 'systemic risk'\n- Models above this must: notify authorities, conduct risk assessments, implement incident monitoring\n\n**US Executive Order 14110 (2023)**\n- Threshold: 10^26 FLOP (10x higher than EU)\n- Effect: Triggers reporting requirements to Department of Commerce\n- Models above this must: report training runs, share safety test results\n\n**For context:**\n- GPT-4 training: ~10^24 FLOP (below both thresholds)\n- Estimated frontier models (2025): ~10^25 - 10^26 FLOP (in the gap)\n\nThe 10x difference creates a 'gap zone' where models may be regulated under EU law but not US law.",
+
+  "question": "A frontier AI model is trained with 5 × 10^25 FLOP (50 septillion operations). Which frameworks would consider it a 'high-risk' or 'reportable' system?",
+
+  "choices": [
+    {
+      "id": "neither",
+      "text": "Neither - both thresholds are higher",
+      "is_correct": false,
+      "explanation": "Incorrect. 5 × 10^25 FLOP exceeds the EU AI Act threshold of 10^25 FLOP.",
+      "partial_credit": 0.0
+    },
+    {
+      "id": "eu_only",
+      "text": "EU AI Act only - it exceeds 10^25 but not 10^26",
+      "is_correct": true,
+      "explanation": "Correct! 5 × 10^25 FLOP is above the EU threshold (10^25) but below the US threshold (10^26). This model would be presumed to have 'systemic risk' under EU law, requiring compliance measures, but would NOT trigger US reporting requirements. This illustrates the regulatory gap between jurisdictions.",
+      "partial_credit": 1.0
+    },
+    {
+      "id": "us_only",
+      "text": "US Executive Order only - the US has stricter AI regulation",
+      "is_correct": false,
+      "explanation": "Incorrect. The US actually has a HIGHER threshold (10^26 vs 10^25), making it less strict for compute-based regulation. The EU's lower threshold catches more models.",
+      "partial_credit": 0.0
+    },
+    {
+      "id": "both",
+      "text": "Both frameworks - any frontier model triggers both",
+      "is_correct": false,
+      "explanation": "Incorrect. The US threshold is 10x higher than the EU's. A model at 5 × 10^25 is above the EU threshold but below the US threshold. This creates what some call a 'regulatory arbitrage zone.'",
+      "partial_credit": 0.2
+    }
+  ]
+}

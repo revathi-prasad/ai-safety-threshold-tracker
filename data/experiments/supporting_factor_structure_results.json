@@ -1,0 +1,595 @@
+{
+  "analysis": "Formal Factor Structure of AI Benchmarks",
+  "date": "2026-02-20T21:31:37.620686",
+  "data": {
+    "full_matrix_shape": [
+      119,
+      9
+    ],
+    "complete_case_shape": [
+      3,
+      9
+    ],
+    "benchmarks": [
+      "Chess Puzzles",
+      "FrontierMath-2025-02-28-Private",
+      "FrontierMath-2025-02-28-Public",
+      "FrontierMath-Tier-4-2025-07-01-Private",
+      "GPQA diamond",
+      "MATH level 5",
+      "OTIS Mock AIME 2024-2025",
+      "SWE-Bench verified",
+      "SimpleQA Verified"
+    ],
+    "complete_case_benchmarks": [
+      "Chess Puzzles",
+      "FrontierMath-2025-02-28-Private",
+      "FrontierMath-2025-02-28-Public",
+      "FrontierMath-Tier-4-2025-07-01-Private",
+      "GPQA diamond",
+      "MATH level 5",
+      "OTIS Mock AIME 2024-2025",
+      "SWE-Bench verified",
+      "SimpleQA Verified"
+    ]
+  },
+  "psychometric_context": {
+    "g_factor_typical_range": "40-50% variance explained (Carroll 1993, Jensen 1998)",
+    "our_pc1_from_experiment_1": "50.2%",
+    "fit_criteria": {
+      "RMSEA": "< 0.06 close fit, < 0.08 adequate (Hu & Bentler 1999)",
+      "Bartlett": "p < 0.05 \u2192 reject identity matrix",
+      "KMO": "> 0.6 acceptable, > 0.7 good, > 0.8 excellent"
+    }
+  },
+  "imputed_analysis": {
+    "method": "mean_imputation",
+    "min_benchmarks_required": 4,
+    "n_models": 50,
+    "n_benchmarks": 9,
+    "benchmarks": [
+      "Chess Puzzles",
+      "FrontierMath-2025-02-28-Private",
+      "FrontierMath-2025-02-28-Public",
+      "FrontierMath-Tier-4-2025-07-01-Private",
+      "GPQA diamond",
+      "MATH level 5",
+      "OTIS Mock AIME 2024-2025",
+      "SWE-Bench verified",
+      "SimpleQA Verified"
+    ],
+    "factorability": {
+      "bartlett": {
+        "chi_square": 320.31590993090157,
+        "p_value": 2.6237266092401746e-47,
+        "significant": "True",
+        "interpretation": "REJECT null hypothesis \u2014 correlation matrix is NOT identity. Factor analysis is appropriate."
+      },
+      "kmo": {
+        "overall": 0.7718896125765452,
+        "per_variable": {
+          "Chess Puzzles": 0.7348349628780977,
+          "FrontierMath-2025-02-28-Private": 0.8130094369811942,
+          "FrontierMath-2025-02-28-Public": 0.8284257348207105,
+          "FrontierMath-Tier-4-2025-07-01-Private": 0.7948124798244223,
+          "GPQA diamond": 0.7829671284416253,
+          "MATH level 5": 0.7841118239286827,
+          "OTIS Mock AIME 2024-2025": 0.6956064976102718,
+          "SWE-Bench verified": 0.9304935658933122,
+          "SimpleQA Verified": 0.628985617891873
+        },
+        "interpretation": "Good"
+      }
+    },
+    "parallel_analysis": {
+      "n_factors_to_retain": 2,
+      "actual_eigenvalues": [
+        4.264453989023328,
+        1.7699021853656454,
+        0.9355777378472392,
+        0.7757691798347455,
+        0.5633644558318484,
+        0.3737936384253308,
+        0.18475747260365258,
+        0.08805957711582356,
+        0.044321763952385844
+      ],
+      "random_threshold": [
+        1.9416097824681007,
+        1.5991727224878025,
+        1.374706521148987,
+        1.2017999366124361,
+        1.0589087292316957,
+        0.9200117219806341,
+        0.8028216329558612,
+        0.6782644314162162,
+        0.5506459200854376
+      ],
+      "exceeds_threshold": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "percentile_used": 95,
+      "n_iterations": 1000,
+      "interpretation": "Parallel analysis suggests retaining 2 factor(s). Factor(s) with eigenvalues above the 95th percentile of random data are retained."
+    },
+    "models": {
+      "1_factor": {
+        "n_factors": 1,
+        "method": "principal_axis_factoring",
+        "rotation": "none",
+        "chi_square": 44.52904556873009,
+        "degrees_of_freedom": 27,
+        "p_value": 0.01822071763071309,
+        "rmsea": 0.11510633149423423,
+        "rmsea_interpretation": "Poor fit",
+        "bic": -61.095575577829855,
+        "loadings": {
+          "Chess Puzzles": {
+            "Factor_1": -0.3653031015992777,
+            "communality": 0.13344635603805222,
+            "uniqueness": 0.8665536439619478
+          },
+          "FrontierMath-2025-02-28-Private": {
+            "Factor_1": -0.9330353790847461,
+            "communality": 0.8705550186238159,
+            "uniqueness": 0.1294449813761841
+          },
+          "FrontierMath-2025-02-28-Public": {
+            "Factor_1": -0.8612959068452644,
+            "communality": 0.7418306391484063,
+            "uniqueness": 0.2581693608515937
+          },
+          "FrontierMath-Tier-4-2025-07-01-Private": {
+            "Factor_1": -0.6052131328830843,
+            "communality": 0.36628293621415786,
+            "uniqueness": 0.6337170637858421
+          },
+          "GPQA diamond": {
+            "Factor_1": -0.8866225726392427,
+            "communality": 0.7860995863134292,
+            "uniqueness": 0.21390041368657076
+          },
+          "MATH level 5": {
+            "Factor_1": -0.5887370888347647,
+            "communality": 0.34661135976963364,
+            "uniqueness": 0.6533886402303664
+          },
+          "OTIS Mock AIME 2024-2025": {
+            "Factor_1": -0.8748798764167595,
+            "communality": 0.7654147981590043,
+            "uniqueness": 0.23458520184099574
+          },
+          "SWE-Bench verified": {
+            "Factor_1": -0.27225356110451127,
+            "communality": 0.07412200153408785,
+            "uniqueness": 0.9258779984659121
+          },
+          "SimpleQA Verified": {
+            "Factor_1": -0.42437164516817216,
+            "communality": 0.180091293222741,
+            "uniqueness": 0.819908706777259
+          }
+        },
+        "variance_explained": {
+          "per_factor": [
+            0.4738282210025921
+          ],
+          "cumulative": [
+            0.4738282210025921
+          ],
+          "total": 0.4738282210025921
+        },
+        "eigenvalues": [
+          4.2644539890233295,
+          1.7699021853656445,
+          0.9355777378472393,
+          0.7757691798347459,
+          0.563364455831848
+        ],
+        "factor_correlations": null,
+        "mean_residual_off_diagonal": 0.1358982264577525
+      },
+      "2_factor": {
+        "n_factors": 2,
+        "method": "principal_axis_factoring",
+        "rotation": "varimax",
+        "chi_square": 11.449934946966495,
+        "degrees_of_freedom": 19,
+        "p_value": 0.9077745970503972,
+        "rmsea": 0.0,
+        "rmsea_interpretation": "Excellent fit",
+        "bic": -62.87850215616828,
+        "loadings": {
+          "Chess Puzzles": {
+            "Factor_1": 0.09207791145372038,
+            "Factor_2": -0.6953852562789863,
+            "communality": 0.49203899642787063,
+            "uniqueness": 0.5079610035721294
+          },
+          "FrontierMath-2025-02-28-Private": {
+            "Factor_1": -0.6258993798488637,
+            "Factor_2": -0.710005853366623,
+            "communality": 0.8958583455100587,
+            "uniqueness": 0.10414165448994128
+          },
+          "FrontierMath-2025-02-28-Public": {
+            "Factor_1": -0.4926792766635062,
+            "Factor_2": -0.7607721624403401,
+            "communality": 0.8215071527978268,
+            "uniqueness": 0.17849284720217318
+          },
+          "FrontierMath-Tier-4-2025-07-01-Private": {
+            "Factor_1": -0.10605441200728115,
+            "Factor_2": -0.8318958551920985,
+            "communality": 0.7032982521920031,
+            "uniqueness": 0.29670174780799685
+          },
+          "GPQA diamond": {
+            "Factor_1": -0.89704926374266,
+            "Factor_2": -0.300427704870685,
+            "communality": 0.8949541874351159,
+            "uniqueness": 0.1050458125648841
+          },
+          "MATH level 5": {
+            "Factor_1": -0.8465361844375995,
+            "Factor_2": 0.11111932668309428,
+            "communality": 0.7289710163246736,
+            "uniqueness": 0.27102898367532635
+          },
+          "OTIS Mock AIME 2024-2025": {
+            "Factor_1": -0.9372764178731893,
+            "Factor_2": -0.23193369792727236,
+            "communality": 0.9322803237354166,
+            "uniqueness": 0.06771967626458342
+          },
+          "SWE-Bench verified": {
+            "Factor_1": -0.46648345897531157,
+            "Factor_2": 0.14426097799895168,
+            "communality": 0.2384180472707852,
+            "uniqueness": 0.7615819527292148
+          },
+          "SimpleQA Verified": {
+            "Factor_1": -0.08928038666053359,
+            "Factor_2": -0.5648529589662865,
+            "communality": 0.3270298526952237,
+            "uniqueness": 0.6729701473047762
+          }
+        },
+        "variance_explained": {
+          "per_factor": [
+            0.364399396113022,
+            0.3060846232635307
+          ],
+          "cumulative": [
+            0.364399396113022,
+            0.6704840193765527
+          ],
+          "total": 0.6704840193765527
+        },
+        "eigenvalues": [
+          4.2644539890233295,
+          1.7699021853656445,
+          0.9355777378472393,
+          0.7757691798347459,
+          0.563364455831848
+        ],
+        "factor_correlations": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "mean_residual_off_diagonal": 0.06026606604249867
+      },
+      "3_factor": {
+        "n_factors": 3,
+        "method": "principal_axis_factoring",
+        "rotation": "varimax",
+        "chi_square": 12.694772727410944,
+        "degrees_of_freedom": 12,
+        "p_value": 0.39161066311258064,
+        "rmsea": 0.03437420938882883,
+        "rmsea_interpretation": "Excellent fit",
+        "bic": -34.24950333772681,
+        "loadings": {
+          "Chess Puzzles": {
+            "Factor_1": 0.0939277900461556,
+            "Factor_2": -0.8130665147264658,
+            "Factor_3": -0.13244964592242423,
+            "communality": 0.6874424958173725,
+            "uniqueness": 0.3125575041826275
+          },
+          "FrontierMath-2025-02-28-Private": {
+            "Factor_1": -0.6883206826515395,
+            "Factor_2": -0.6453499575316597,
+            "Factor_3": 0.08062087220639526,
+            "communality": 0.8967616548873162,
+            "uniqueness": 0.10323834511268382
+          },
+          "FrontierMath-2025-02-28-Public": {
+            "Factor_1": -0.5834200846055445,
+            "Factor_2": -0.66300983699684,
+            "Factor_3": 0.21319779355542784,
+            "communality": 0.82541433825262,
+            "uniqueness": 0.17458566174738
+          },
+          "FrontierMath-Tier-4-2025-07-01-Private": {
+            "Factor_1": -0.16803606796705764,
+            "Factor_2": -0.8334401844768021,
+            "Factor_3": 0.1097832371766141,
+            "communality": 0.7349110204035323,
+            "uniqueness": 0.2650889795964677
+          },
+          "GPQA diamond": {
+            "Factor_1": -0.9344694155099693,
+            "Factor_2": -0.1956036697789257,
+            "Factor_3": 0.017603740087550074,
+            "communality": 0.9118037758195967,
+            "uniqueness": 0.0881962241804033
+          },
+          "MATH level 5": {
+            "Factor_1": -0.8170858166787327,
+            "Factor_2": 0.14932966586124632,
+            "Factor_3": -0.20101118197828036,
+            "communality": 0.7303340762040884,
+            "uniqueness": 0.2696659237959116
+          },
+          "OTIS Mock AIME 2024-2025": {
+            "Factor_1": -0.9567969032474186,
+            "Factor_2": -0.14644852666865654,
+            "Factor_3": -0.054572723222732204,
+            "communality": 0.9398856671472152,
+            "uniqueness": 0.06011433285278478
+          },
+          "SWE-Bench verified": {
+            "Factor_1": -0.30444423040542223,
+            "Factor_2": -0.09407736444344793,
+            "Factor_3": -0.7556376566424683,
+            "communality": 0.672525108063896,
+            "uniqueness": 0.327474891936104
+          },
+          "SimpleQA Verified": {
+            "Factor_1": -0.2537376184478978,
+            "Factor_2": -0.3360333764911136,
+            "Factor_3": 0.6273392754394924,
+            "communality": 0.5708557756405768,
+            "uniqueness": 0.42914422435942323
+          }
+        },
+        "variance_explained": {
+          "per_factor": [
+            0.3849571788906125,
+            0.2683927340475709,
+            0.12108718842139593
+          ],
+          "cumulative": [
+            0.3849571788906125,
+            0.6533499129381835,
+            0.7744371013595794
+          ],
+          "total": 0.7744371013595794
+        },
+        "eigenvalues": [
+          4.2644539890233295,
+          1.7699021853656445,
+          0.9355777378472393,
+          0.7757691798347459,
+          0.563364455831848
+        ],
+        "factor_correlations": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mean_residual_off_diagonal": 0.059008540209677066
+      }
+    }
+  },
+  "complete_case_note": "Only 3 complete cases, insufficient for factor analysis",
+  "best_model_by_rmsea": "2_factor",
+  "domain_specificity": {
+    "factor_1": {
+      "label": "general_reasoning_plus_applied",
+      "benchmarks": {
+        "GPQA diamond": {
+          "Factor_1_loading": -0.89704926374266,
+          "Factor_2_loading": -0.300427704870685,
+          "primary_factor": 1,
+          "communality": 0.8949541874351159,
+          "abs_difference": 0.596621558871975,
+          "cross_loading": true
+        },
+        "MATH level 5": {
+          "Factor_1_loading": -0.8465361844375995,
+          "Factor_2_loading": 0.11111932668309428,
+          "primary_factor": 1,
+          "communality": 0.7289710163246736,
+          "abs_difference": 0.7354168577545052,
+          "cross_loading": false
+        },
+        "OTIS Mock AIME 2024-2025": {
+          "Factor_1_loading": -0.9372764178731893,
+          "Factor_2_loading": -0.23193369792727236,
+          "primary_factor": 1,
+          "communality": 0.9322803237354166,
+          "abs_difference": 0.7053427199459169,
+          "cross_loading": false
+        },
+        "SWE-Bench verified": {
+          "Factor_1_loading": -0.46648345897531157,
+          "Factor_2_loading": 0.14426097799895168,
+          "primary_factor": 1,
+          "communality": 0.2384180472707852,
+          "abs_difference": 0.32222248097635986,
+          "cross_loading": false
+        }
+      },
+      "variance_explained": 0.364399396113022
+    },
+    "factor_2": {
+      "label": "specialized_frontier",
+      "benchmarks": {
+        "Chess Puzzles": {
+          "Factor_1_loading": 0.09207791145372038,
+          "Factor_2_loading": -0.6953852562789863,
+          "primary_factor": 2,
+          "communality": 0.49203899642787063,
+          "abs_difference": 0.6033073448252659,
+          "cross_loading": false
+        },
+        "FrontierMath-2025-02-28-Private": {
+          "Factor_1_loading": -0.6258993798488637,
+          "Factor_2_loading": -0.710005853366623,
+          "primary_factor": 2,
+          "communality": 0.8958583455100587,
+          "abs_difference": 0.08410647351775935,
+          "cross_loading": true
+        },
+        "FrontierMath-2025-02-28-Public": {
+          "Factor_1_loading": -0.4926792766635062,
+          "Factor_2_loading": -0.7607721624403401,
+          "primary_factor": 2,
+          "communality": 0.8215071527978268,
+          "abs_difference": 0.2680928857768339,
+          "cross_loading": true
+        },
+        "FrontierMath-Tier-4-2025-07-01-Private": {
+          "Factor_1_loading": -0.10605441200728115,
+          "Factor_2_loading": -0.8318958551920985,
+          "primary_factor": 2,
+          "communality": 0.7032982521920031,
+          "abs_difference": 0.7258414431848174,
+          "cross_loading": false
+        },
+        "SimpleQA Verified": {
+          "Factor_1_loading": -0.08928038666053359,
+          "Factor_2_loading": -0.5648529589662865,
+          "primary_factor": 2,
+          "communality": 0.3270298526952237,
+          "abs_difference": 0.4755725723057529,
+          "cross_loading": false
+        }
+      },
+      "variance_explained": 0.3060846232635307
+    },
+    "all_benchmarks": {
+      "Chess Puzzles": {
+        "Factor_1_loading": 0.09207791145372038,
+        "Factor_2_loading": -0.6953852562789863,
+        "primary_factor": 2,
+        "communality": 0.49203899642787063,
+        "abs_difference": 0.6033073448252659,
+        "cross_loading": false
+      },
+      "FrontierMath-2025-02-28-Private": {
+        "Factor_1_loading": -0.6258993798488637,
+        "Factor_2_loading": -0.710005853366623,
+        "primary_factor": 2,
+        "communality": 0.8958583455100587,
+        "abs_difference": 0.08410647351775935,
+        "cross_loading": true
+      },
+      "FrontierMath-2025-02-28-Public": {
+        "Factor_1_loading": -0.4926792766635062,
+        "Factor_2_loading": -0.7607721624403401,
+        "primary_factor": 2,
+        "communality": 0.8215071527978268,
+        "abs_difference": 0.2680928857768339,
+        "cross_loading": true
+      },
+      "FrontierMath-Tier-4-2025-07-01-Private": {
+        "Factor_1_loading": -0.10605441200728115,
+        "Factor_2_loading": -0.8318958551920985,
+        "primary_factor": 2,
+        "communality": 0.7032982521920031,
+        "abs_difference": 0.7258414431848174,
+        "cross_loading": false
+      },
+      "GPQA diamond": {
+        "Factor_1_loading": -0.89704926374266,
+        "Factor_2_loading": -0.300427704870685,
+        "primary_factor": 1,
+        "communality": 0.8949541874351159,
+        "abs_difference": 0.596621558871975,
+        "cross_loading": true
+      },
+      "MATH level 5": {
+        "Factor_1_loading": -0.8465361844375995,
+        "Factor_2_loading": 0.11111932668309428,
+        "primary_factor": 1,
+        "communality": 0.7289710163246736,
+        "abs_difference": 0.7354168577545052,
+        "cross_loading": false
+      },
+      "OTIS Mock AIME 2024-2025": {
+        "Factor_1_loading": -0.9372764178731893,
+        "Factor_2_loading": -0.23193369792727236,
+        "primary_factor": 1,
+        "communality": 0.9322803237354166,
+        "abs_difference": 0.7053427199459169,
+        "cross_loading": false
+      },
+      "SWE-Bench verified": {
+        "Factor_1_loading": -0.46648345897531157,
+        "Factor_2_loading": 0.14426097799895168,
+        "primary_factor": 1,
+        "communality": 0.2384180472707852,
+        "abs_difference": 0.32222248097635986,
+        "cross_loading": false
+      },
+      "SimpleQA Verified": {
+        "Factor_1_loading": -0.08928038666053359,
+        "Factor_2_loading": -0.5648529589662865,
+        "primary_factor": 2,
+        "communality": 0.3270298526952237,
+        "abs_difference": 0.4755725723057529,
+        "cross_loading": false
+      }
+    },
+    "n_cross_loading": 3,
+    "factor_correlations": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "governance_implication": "Two-factor structure confirmed (parallel analysis, RMSEA=0.0). Factor 1 (general_reasoning_plus_applied): GPQA diamond, MATH level 5, OTIS Mock AIME 2024-2025, SWE-Bench verified. Factor 2 (specialized_frontier): Chess Puzzles, FrontierMath-2025-02-28-Private, FrontierMath-2025-02-28-Public, FrontierMath-Tier-4-2025-07-01-Private, SimpleQA Verified. 3 benchmark(s) cross-load substantially. This confirms that a single aggregate score obscures meaningful capability differences. Governance assessments must consider domain-specific performance profiles."
+  },
+  "summary": {
+    "parallel_analysis_suggests": "2 factor(s)",
+    "one_factor_variance": "47.4%",
+    "one_factor_rmsea": "0.1151",
+    "two_factor_variance": "67.0%",
+    "two_factor_rmsea": "N/A",
+    "comparison_with_psychometric_g": "1-factor model explains 47.4% of variance, within the 40-50% g-factor norm (Carroll 1993, Jensen 1998)",
+    "key_finding": "AI benchmarks exhibit a factor structure with both a general capability factor (analogous to psychometric g) and domain-specific factors. This motivates domain-specific safety assessment rather than aggregate leaderboard rankings."
+  }
+}

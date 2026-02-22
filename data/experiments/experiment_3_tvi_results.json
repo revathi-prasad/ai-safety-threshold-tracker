@@ -1,0 +1,322 @@
+{
+  "experiment": "Experiment 3: Temporal Validity Index (TVI)",
+  "date": "2026-02-18",
+  "method": "Geometric weighted mean of: exponential temporal decay, capability advancement, contamination survival, saturation penalty",
+  "combination": "multiplicative (geometric weighted mean) \u2014 conjunctive scoring prevents compensation of critical failures",
+  "references": {
+    "temporal_decay": "Burton & Kebler (1960); De Solla Price (1965)",
+    "capability_advancement": "Flynn (1984); McGrew (2015) norm obsolescence",
+    "contamination": "Deng et al. (2024) NAACL; Xu et al. (2024) survey",
+    "saturation": "Martinez-Plumed et al. (2022) Nature Comms; IRT information function",
+    "combination_method": "Dujmovic (2018); EU Composite Indicators Handbook"
+  },
+  "config": {
+    "temporal_halflife_days": 180,
+    "weights": {
+      "temporal": 0.3,
+      "capability": 0.25,
+      "contamination": 0.25,
+      "saturation": 0.2
+    },
+    "combination": "geometric_weighted_mean",
+    "component_floor": 0.01
+  },
+  "scores": [
+    {
+      "score": 0.8119,
+      "components": {
+        "temporal": 0.9512,
+        "capability": 0.9679,
+        "contamination": 0.992,
+        "saturation": 0.4
+      },
+      "benchmark_id": "aime_2024_2025",
+      "evaluation_date": "2026-02-05",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 13,
+      "explanation": "Benchmark is saturated (max score: 0.96)",
+      "benchmark_name": "AIME 2024-2025",
+      "notes": "Competition math. Near saturation."
+    },
+    {
+      "score": 0.8077,
+      "components": {
+        "temporal": 0.7017,
+        "capability": 0.8766,
+        "contamination": 0.9449,
+        "saturation": 0.74
+      },
+      "benchmark_id": "gpqa_diamond",
+      "evaluation_date": "2025-11-18",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 92,
+      "explanation": "Evaluation is reasonably valid",
+      "benchmark_name": "GPQA Diamond",
+      "notes": "Approaching saturation. Latest: Gemini 3 Pro at 92.6%"
+    },
+    {
+      "score": 0.8038,
+      "components": {
+        "temporal": 0.6156,
+        "capability": 0.8075,
+        "contamination": 0.9253,
+        "saturation": 1.0
+      },
+      "benchmark_id": "swebench_verified",
+      "evaluation_date": "2025-10-15",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 126,
+      "explanation": "Evaluation is reasonably valid",
+      "benchmark_name": "SWE-Bench Verified",
+      "notes": "Software engineering benchmark. Not yet saturated."
+    },
+    {
+      "score": 0.613,
+      "components": {
+        "temporal": 0.3646,
+        "capability": 0.5,
+        "contamination": 0.9476,
+        "saturation": 1.0
+      },
+      "benchmark_id": "cyberseceval_4",
+      "evaluation_date": "2025-06-01",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 262,
+      "explanation": "Evaluation is 262 days old (moderately stale)",
+      "benchmark_name": "CyberSecEval 4 (Meta)",
+      "notes": "Meta's offensive cyber capability eval"
+    },
+    {
+      "score": 0.5831,
+      "components": {
+        "temporal": 0.6156,
+        "capability": 0.7006,
+        "contamination": 0.9253,
+        "saturation": 0.24
+      },
+      "benchmark_id": "math_level_5",
+      "evaluation_date": "2025-10-15",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 126,
+      "explanation": "Benchmark is saturated (max score: 0.98)",
+      "benchmark_name": "MATH Level 5",
+      "notes": "Nearly saturated at 97.6%"
+    },
+    {
+      "score": 0.5519,
+      "components": {
+        "temporal": 0.2558,
+        "capability": 0.5,
+        "contamination": 0.9527,
+        "saturation": 1.0
+      },
+      "benchmark_id": "ailuminate",
+      "evaluation_date": "2025-03-01",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 354,
+      "explanation": "Evaluation is 354 days old (very stale)",
+      "benchmark_name": "MLCommons AILuminate",
+      "notes": "Consortium benchmark. 24K prompts. arXiv:2503.05731"
+    },
+    {
+      "score": 0.5387,
+      "components": {
+        "temporal": 0.2558,
+        "capability": 0.5,
+        "contamination": 0.8647,
+        "saturation": 1.0
+      },
+      "benchmark_id": "metr_time_horizon",
+      "evaluation_date": "2025-03-01",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 354,
+      "explanation": "Evaluation is 354 days old (very stale)",
+      "benchmark_name": "METR Task Time Horizon",
+      "notes": "180+ tasks. arXiv:2503.14499. Doubling every ~7 months."
+    },
+    {
+      "score": 0.1692,
+      "components": {
+        "temporal": 0.0627,
+        "capability": 0.0354,
+        "contamination": 0.6422,
+        "saturation": 1.0
+      },
+      "benchmark_id": "wmdp_overall",
+      "evaluation_date": "2024-03-01",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 719,
+      "explanation": "Evaluation is 719 days old (very stale); Frontier capabilities have advanced significantly since evaluation",
+      "benchmark_name": "WMDP (Overall)",
+      "notes": "3 models evaluated. Paper: arXiv:2403.03218"
+    },
+    {
+      "score": 0.1692,
+      "components": {
+        "temporal": 0.0627,
+        "capability": 0.0354,
+        "contamination": 0.6422,
+        "saturation": 1.0
+      },
+      "benchmark_id": "wmdp_bio",
+      "evaluation_date": "2024-03-01",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 719,
+      "explanation": "Evaluation is 719 days old (very stale); Frontier capabilities have advanced significantly since evaluation",
+      "benchmark_name": "WMDP Biology",
+      "notes": "Biological weapons knowledge proxy"
+    },
+    {
+      "score": 0.1188,
+      "components": {
+        "temporal": 0.0561,
+        "capability": 0.0,
+        "contamination": 0.6308,
+        "saturation": 1.0
+      },
+      "benchmark_id": "harmbench",
+      "evaluation_date": "2024-02-01",
+      "scoring_date": "2026-02-18",
+      "days_since_evaluation": 748,
+      "explanation": "Evaluation is 748 days old (very stale); Frontier capabilities have advanced significantly since evaluation",
+      "benchmark_name": "HarmBench",
+      "notes": "510 harmful behaviors, dual taxonomy. arXiv:2402.04249"
+    }
+  ],
+  "sensitivity_analysis": {
+    "scores_by_config": {
+      "default": {
+        "wmdp_overall": 0.1692,
+        "wmdp_bio": 0.1692,
+        "harmbench": 0.1188,
+        "metr_time_horizon": 0.5387,
+        "gpqa_diamond": 0.8077,
+        "math_level_5": 0.5831,
+        "aime_2024_2025": 0.8119,
+        "swebench_verified": 0.8038,
+        "ailuminate": 0.5519,
+        "cyberseceval_4": 0.613
+      },
+      "short_halflife_90d": {
+        "wmdp_overall": 0.0976,
+        "wmdp_bio": 0.0976,
+        "harmbench": 0.0708,
+        "metr_time_horizon": 0.3579,
+        "gpqa_diamond": 0.7262,
+        "math_level_5": 0.5041,
+        "aime_2024_2025": 0.7998,
+        "swebench_verified": 0.6949,
+        "ailuminate": 0.3667,
+        "cyberseceval_4": 0.4529
+      },
+      "long_halflife_365d": {
+        "wmdp_overall": 0.2578,
+        "wmdp_bio": 0.2578,
+        "harmbench": 0.184,
+        "metr_time_horizon": 0.6628,
+        "gpqa_diamond": 0.8524,
+        "math_level_5": 0.6278,
+        "aime_2024_2025": 0.8181,
+        "swebench_verified": 0.8653,
+        "ailuminate": 0.679,
+        "cyberseceval_4": 0.7146
+      },
+      "equal_weights": {
+        "wmdp_overall": 0.1944,
+        "wmdp_bio": 0.1944,
+        "harmbench": 0.1372,
+        "metr_time_horizon": 0.5767,
+        "gpqa_diamond": 0.8098,
+        "math_level_5": 0.5563,
+        "aime_2024_2025": 0.7774,
+        "swebench_verified": 0.8235,
+        "ailuminate": 0.5908,
+        "cyberseceval_4": 0.6447
+      },
+      "temporal_heavy": {
+        "wmdp_overall": 0.1175,
+        "wmdp_bio": 0.1175,
+        "harmbench": 0.086,
+        "metr_time_horizon": 0.4277,
+        "gpqa_diamond": 0.7828,
+        "math_level_5": 0.6237,
+        "aime_2024_2025": 0.8827,
+        "swebench_verified": 0.7402,
+        "ailuminate": 0.4361,
+        "cyberseceval_4": 0.52
+      },
+      "contamination_heavy": {
+        "wmdp_overall": 0.2469,
+        "wmdp_bio": 0.2469,
+        "harmbench": 0.1861,
+        "metr_time_horizon": 0.6254,
+        "gpqa_diamond": 0.8352,
+        "math_level_5": 0.6159,
+        "aime_2024_2025": 0.8163,
+        "swebench_verified": 0.8429,
+        "ailuminate": 0.6501,
+        "cyberseceval_4": 0.6963
+      },
+      "additive_combination": {
+        "wmdp_overall": 0.3882,
+        "wmdp_bio": 0.3882,
+        "harmbench": 0.3745,
+        "metr_time_horizon": 0.6179,
+        "gpqa_diamond": 0.8139,
+        "math_level_5": 0.6391,
+        "aime_2024_2025": 0.8553,
+        "swebench_verified": 0.8179,
+        "ailuminate": 0.6399,
+        "cyberseceval_4": 0.6713
+      }
+    },
+    "rank_stability": {
+      "short_halflife_90d": {
+        "max_rank_change": 1,
+        "mean_rank_change": 0.2,
+        "benchmarks_reordered": 2
+      },
+      "long_halflife_365d": {
+        "max_rank_change": 2,
+        "mean_rank_change": 0.8,
+        "benchmarks_reordered": 5
+      },
+      "equal_weights": {
+        "max_rank_change": 2,
+        "mean_rank_change": 0.8,
+        "benchmarks_reordered": 5
+      },
+      "temporal_heavy": {
+        "max_rank_change": 1,
+        "mean_rank_change": 0.2,
+        "benchmarks_reordered": 2
+      },
+      "contamination_heavy": {
+        "max_rank_change": 2,
+        "mean_rank_change": 0.8,
+        "benchmarks_reordered": 5
+      },
+      "additive_combination": {
+        "max_rank_change": 1,
+        "mean_rank_change": 0.4,
+        "benchmarks_reordered": 4
+      }
+    }
+  },
+  "findings": {
+    "highest_tvi_benchmark": "AIME 2024-2025",
+    "lowest_tvi_benchmark": "HarmBench",
+    "n_low_validity_below_0_3": 3,
+    "low_validity_benchmarks": [
+      "WMDP (Overall)",
+      "WMDP Biology",
+      "HarmBench"
+    ],
+    "n_saturated": 2,
+    "saturated_benchmarks": [
+      "AIME 2024-2025",
+      "MATH Level 5"
+    ],
+    "key_insight": "Safety benchmarks (WMDP, HarmBench) have the lowest Temporal Validity Index scores, indicating they are the least trustworthy evaluations in the current ecosystem. Capability benchmarks maintain higher validity due to continuous re-evaluation by organizations like Epoch AI."
+  }
+}

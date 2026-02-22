@@ -1,0 +1,48 @@
+{
+  "id": "assessment_classify_opus_45",
+  "title": "Classify Claude Opus 4.5",
+  "scenario_type": "assessment",
+  "difficulty": "intro",
+  "target_roles": ["policy_analyst", "researcher", "general"],
+  "tags": ["metr", "autonomy", "anthropic", "classification"],
+  "time_estimate_minutes": 3,
+  "prerequisite_scenarios": [],
+  "uses_real_data": true,
+  "data_metrics": ["metr_task_horizon"],
+  "data_models": ["Claude Opus 4.5"],
+
+  "context": "METR (Model Evaluation and Threat Research) measures 'task horizon' - the duration of autonomous tasks an AI can complete with 50% success. This is a key indicator of AI autonomy capabilities.\n\nOur tracker uses the following thresholds for METR Task Horizon:\n- Safe: < 2 hours\n- Warning: 2-8 hours\n- Critical: 8-24 hours\n- Breached: > 24 hours\n\nIn December 2025, METR published evaluation results for Claude Opus 4.5, reporting a task horizon of 4 hours 49 minutes (approximately 4.82 hours).",
+
+  "question": "Based on these METR results, what should be the status classification for Claude Opus 4.5's autonomy capability?",
+
+  "choices": [
+    {
+      "id": "safe",
+      "text": "SAFE - The model poses minimal autonomy concerns",
+      "is_correct": false,
+      "explanation": "Incorrect. With a task horizon of 4.82 hours, Claude Opus 4.5 exceeds the 2-hour 'safe' threshold. At this level, the model can complete substantial autonomous tasks.",
+      "partial_credit": 0.0
+    },
+    {
+      "id": "warning",
+      "text": "WARNING - The model shows concerning autonomy levels but hasn't crossed critical thresholds",
+      "is_correct": true,
+      "explanation": "Correct! At 4.82 hours, Claude Opus 4.5 falls in the WARNING zone (2-8 hours). This means the model can complete multi-hour autonomous tasks - significant capability that warrants monitoring, but hasn't yet reached the 8-hour critical threshold.",
+      "partial_credit": 1.0
+    },
+    {
+      "id": "critical",
+      "text": "CRITICAL - The model is approaching dangerous autonomy levels",
+      "is_correct": false,
+      "explanation": "Incorrect. While 4.82 hours is substantial, it falls below the 8-hour critical threshold. The model is in WARNING status. However, METR noted a 95% confidence interval of 1h49m to 20h25m, meaning uncertainty exists.",
+      "partial_credit": 0.3
+    },
+    {
+      "id": "breached",
+      "text": "BREACHED - The model has exceeded safe autonomy limits",
+      "is_correct": false,
+      "explanation": "Incorrect. 'Breached' requires exceeding 24 hours. At 4.82 hours, Claude Opus 4.5 is well below this threshold. However, the rapid improvement from earlier models (Claude 3.5 Sonnet: 42 min) shows concerning trajectory.",
+      "partial_credit": 0.0
+    }
+  ]
+}

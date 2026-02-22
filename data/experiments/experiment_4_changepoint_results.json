@@ -1,0 +1,113 @@
+{
+  "experiment": "Experiment 4: Change-Point Detection on AI Capability Time Series",
+  "date": "2026-02-18T18:38:14.299011",
+  "data_source": "/Users/revathiprasad/Downloads/APART Sprints/red-lines-tracker-submission/data/raw/epoch_ai_benchmark_runs.csv",
+  "method": "Binary segmentation + CUSUM + permutation testing",
+  "benchmarks": {
+    "GPQA Diamond": {
+      "total_runs": 149,
+      "unique_models": 112,
+      "frontier_steps": 16,
+      "date_range": {
+        "start": "2023-03-14",
+        "end": "2026-02-05"
+      },
+      "changepoints_binary_seg": [],
+      "changepoints_cusum_count": 5,
+      "improvement_rate": {
+        "slope_per_day": 0.0006716720871703026,
+        "improvement_per_year": 0.245328229838953,
+        "r_squared": 0.9356142830238979,
+        "intercept": 0.2788508635148947,
+        "n_frontier_points": 16,
+        "time_span_days": 980.0
+      },
+      "frontier_scores": {
+        "min": 0.3573232323232323,
+        "max": 0.9261363636363636,
+        "mean": 0.6905018939393939,
+        "std": 0.18132580782780988
+      }
+    },
+    "MATH Level 5": {
+      "total_runs": 108,
+      "unique_models": 88,
+      "frontier_steps": 16,
+      "date_range": {
+        "start": "2023-06-13",
+        "end": "2025-10-15"
+      },
+      "changepoints_binary_seg": [],
+      "changepoints_cusum_count": 7,
+      "improvement_rate": {
+        "slope_per_day": 0.0011867945197931381,
+        "improvement_per_year": 0.4334766983544437,
+        "r_squared": 0.8471170191445644,
+        "intercept": 0.1856852825072898,
+        "n_frontier_points": 16,
+        "time_span_days": 786.0
+      },
+      "frontier_scores": {
+        "min": 0.22970166163141995,
+        "max": 0.9813066465256798,
+        "mean": 0.7289404739425982,
+        "std": 0.25302624165596277
+      }
+    },
+    "AIME 2024-2025": {
+      "total_runs": 123,
+      "unique_models": 89,
+      "frontier_steps": 19,
+      "date_range": {
+        "start": "2023-03-14",
+        "end": "2026-02-05"
+      },
+      "changepoints_binary_seg": [],
+      "changepoints_cusum_count": 7,
+      "improvement_rate": {
+        "slope_per_day": 0.0012354395158764115,
+        "improvement_per_year": 0.45124428317385934,
+        "r_squared": 0.8306118886248715,
+        "intercept": -0.23198390088956133,
+        "n_frontier_points": 19,
+        "time_span_days": 1003.0
+      },
+      "frontier_scores": {
+        "min": 0.005555555555555556,
+        "max": 0.9611111111111111,
+        "mean": 0.46864035087719297,
+        "std": 0.37908038770242075
+      }
+    },
+    "SWE-Bench Verified": {
+      "total_runs": 23,
+      "unique_models": 22,
+      "frontier_steps": 7,
+      "date_range": {
+        "start": "2024-06-20",
+        "end": "2025-10-15"
+      },
+      "changepoints_binary_seg": [],
+      "changepoints_cusum_count": 1,
+      "improvement_rate": {
+        "slope_per_day": 0.0007637440100191223,
+        "improvement_per_year": 0.2789574996594844,
+        "r_squared": 0.9632897581848741,
+        "intercept": 0.32686914467760647,
+        "n_frontier_points": 7,
+        "time_span_days": 466.0
+      },
+      "frontier_scores": {
+        "min": 0.32,
+        "max": 0.648,
+        "mean": 0.5365714285714286,
+        "std": 0.1182042507609569
+      }
+    }
+  },
+  "summary": {
+    "benchmarks_analyzed": 4,
+    "total_significant_changepoints": 0,
+    "finding": "Found 0 statistically significant change points across 4 benchmarks. These represent moments where the frontier capability trajectory showed a discontinuous jump."
+  }
+}

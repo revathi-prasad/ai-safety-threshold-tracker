@@ -1,0 +1,626 @@
+{
+  "experiment": "Power Analysis for Change-Point Detection (Supplement to Experiment 4)",
+  "date": "2026-02-20T00:48:31.154064",
+  "method": "Monte Carlo simulation with binary segmentation (L2 cost, BIC penalty)",
+  "n_simulations_per_condition": 10000,
+  "jump_sizes_tested": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3
+  ],
+  "detection_algorithm": "custom binary segmentation (matching Experiment 4)",
+  "penalty": "BIC: penalty_multiplier * log(n), penalty_multiplier=2.0",
+  "min_segment": 2,
+  "benchmark_analyses": {
+    "GPQA Diamond": {
+      "n": 16,
+      "jump_location": 8,
+      "conditions": [
+        {
+          "jump_size": 0.05,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.1,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.15,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.2,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.25,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.3,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        }
+      ],
+      "false_positive_rate": 0.0,
+      "mde_any_detection_80pct": null,
+      "mde_near_location_80pct": null,
+      "benchmark_config": {
+        "slope_per_year": 0.245,
+        "total_slope": 0.6573579739904175,
+        "noise_std": 0.045789780519238106,
+        "r_squared": 0.936,
+        "time_span_years": 2.68
+      }
+    },
+    "MATH Level 5": {
+      "n": 16,
+      "jump_location": 8,
+      "conditions": [
+        {
+          "jump_size": 0.05,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.1,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.15,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.2,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.25,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.3,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        }
+      ],
+      "false_positive_rate": 0.0,
+      "mde_any_detection_80pct": null,
+      "mde_near_location_80pct": null,
+      "benchmark_config": {
+        "slope_per_year": 0.433,
+        "total_slope": 0.9317946611909651,
+        "noise_std": 0.09896149251097622,
+        "r_squared": 0.847,
+        "time_span_years": 2.15
+      }
+    },
+    "AIME 2024-2025": {
+      "n": 19,
+      "jump_location": 9,
+      "conditions": [
+        {
+          "jump_size": 0.05,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.1,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.15,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.2,
+          "power_any_detection": 0.0001,
+          "power_near_true_location": 0.0001,
+          "power_exact_location": 0.0001,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.25,
+          "power_any_detection": 0.0023,
+          "power_near_true_location": 0.0023,
+          "power_exact_location": 0.0019,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.3,
+          "power_any_detection": 0.014,
+          "power_near_true_location": 0.0136,
+          "power_exact_location": 0.0125,
+          "n_simulations": 10000
+        }
+      ],
+      "false_positive_rate": 0.0,
+      "mde_any_detection_80pct": null,
+      "mde_near_location_80pct": null,
+      "benchmark_config": {
+        "slope_per_year": 0.451,
+        "total_slope": 1.2384750171115675,
+        "noise_std": 0.15580542031649608,
+        "r_squared": 0.831,
+        "time_span_years": 2.75
+      }
+    },
+    "SWE-Bench Verified": {
+      "n": 7,
+      "jump_location": 3,
+      "conditions": [
+        {
+          "jump_size": 0.05,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.1,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.15,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.2,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.25,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.3,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        }
+      ],
+      "false_positive_rate": 0.0,
+      "mde_any_detection_80pct": null,
+      "mde_near_location_80pct": null,
+      "benchmark_config": {
+        "slope_per_year": 0.279,
+        "total_slope": 0.355958932238193,
+        "noise_std": 0.022697753192772195,
+        "r_squared": 0.963,
+        "time_span_years": 1.28
+      }
+    }
+  },
+  "general_sample_size_analysis": {
+    "n=7": {
+      "n": 7,
+      "jump_location": 3,
+      "conditions": [
+        {
+          "jump_size": 0.05,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.1,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.15,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.2,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.25,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.3,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        }
+      ],
+      "false_positive_rate": 0.0,
+      "mde_any_detection_80pct": null,
+      "mde_near_location_80pct": null
+    },
+    "n=10": {
+      "n": 10,
+      "jump_location": 5,
+      "conditions": [
+        {
+          "jump_size": 0.05,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.1,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.15,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.2,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.25,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.3,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        }
+      ],
+      "false_positive_rate": 0.0,
+      "mde_any_detection_80pct": null,
+      "mde_near_location_80pct": null
+    },
+    "n=16": {
+      "n": 16,
+      "jump_location": 8,
+      "conditions": [
+        {
+          "jump_size": 0.05,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.1,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.15,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.2,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.25,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.3,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        }
+      ],
+      "false_positive_rate": 0.0,
+      "mde_any_detection_80pct": null,
+      "mde_near_location_80pct": null
+    },
+    "n=19": {
+      "n": 19,
+      "jump_location": 9,
+      "conditions": [
+        {
+          "jump_size": 0.05,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.1,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.15,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.2,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.25,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.3,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        }
+      ],
+      "false_positive_rate": 0.0,
+      "mde_any_detection_80pct": null,
+      "mde_near_location_80pct": null
+    },
+    "n=25": {
+      "n": 25,
+      "jump_location": 12,
+      "conditions": [
+        {
+          "jump_size": 0.05,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.1,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.15,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.2,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.25,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.3,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        }
+      ],
+      "false_positive_rate": 0.0,
+      "mde_any_detection_80pct": null,
+      "mde_near_location_80pct": null
+    },
+    "n=50": {
+      "n": 50,
+      "jump_location": 25,
+      "conditions": [
+        {
+          "jump_size": 0.05,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.1,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.15,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.2,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.25,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.3,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        }
+      ],
+      "false_positive_rate": 0.0,
+      "mde_any_detection_80pct": null,
+      "mde_near_location_80pct": null
+    },
+    "n=100": {
+      "n": 100,
+      "jump_location": 50,
+      "conditions": [
+        {
+          "jump_size": 0.05,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.1,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.15,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.2,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.25,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        },
+        {
+          "jump_size": 0.3,
+          "power_any_detection": 0.0,
+          "power_near_true_location": 0.0,
+          "power_exact_location": 0.0,
+          "n_simulations": 10000
+        }
+      ],
+      "false_positive_rate": 0.0,
+      "mde_any_detection_80pct": null,
+      "mde_near_location_80pct": null
+    }
+  },
+  "methodological_insight": {
+    "issue": "Binary segmentation with raw BIC penalty (2 * log(n)) has essentially ZERO statistical power at n=7-19 when data contains a strong linear trend.",
+    "explanation": "The penalty threshold is 2*log(n) = 5.5 for n=16, while the maximum possible cost reduction from a single split is bounded by the total sum of squares (~1.15 for GPQA). The penalty exceeds the maximum possible improvement, making detection impossible regardless of jump size.",
+    "root_cause": "This is a methodological limitation of applying binary segmentation with a global L2 cost model to TRENDED data. The method is designed for piecewise-constant signals, not piecewise-linear. On trended data, the method interprets the entire linear progression as the best single-segment fit and cannot be improved upon by splitting.",
+    "implication_for_experiment_4": "Our Experiment 4 null result (zero change points) is NOT evidence of absence. The method was incapable of detecting change points at these sample sizes with these trend strengths. The proper approach would be: (1) detrend before testing, (2) use piecewise-linear models instead of piecewise-constant, or (3) use much larger samples (composite indices, as Epoch AI did).",
+    "epoch_ai_comparison": "Epoch AI found a breakpoint on their composite Capabilities Index by aggregating across benchmarks (boosting n and averaging out noise). Our per-benchmark analysis lacked both the sample size and the appropriate model specification to detect such breakpoints."
+  },
+  "diagnostic": {
+    "gpqa_example": {
+      "total_cost": 1.15,
+      "penalty_threshold": 5.55,
+      "best_improvement": 0.99,
+      "ratio_improvement_to_penalty": 0.18,
+      "conclusion": "Penalty exceeds all possible improvements by ~6x"
+    }
+  }
+}

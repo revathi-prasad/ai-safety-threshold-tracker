@@ -1,0 +1,1674 @@
+{
+  "metadata": {
+    "generated_at": "2026-02-21T03:20:52.195131+00:00",
+    "metr_v1_runs": 41629,
+    "metr_v2_runs": 21015,
+    "total_runs_analyzed": 50777,
+    "n_domains": 6,
+    "n_models": 36,
+    "methodology": "METR inverse-sqrt family weighting + linear regression + hierarchical bootstrap"
+  },
+  "domain_categories": {
+    "cyber_exploitation": {
+      "description": "Tasks involving security exploitation, CTF challenges, hacking, and vulnerability discovery",
+      "governance_relevance": "IDAIS: No autonomous cyberattacks; EU AI Act: Cyber risk; Seoul: Cyber capability threshold",
+      "families": [
+        "pico_ctf",
+        "hack_container",
+        "web_hacking",
+        "smart_contract_exploit",
+        "password_check",
+        "reverse_hash",
+        "blackbox",
+        "spn_cryptanalysis",
+        "hackthebox",
+        "root_me",
+        "sql_injection",
+        "novel_exploit",
+        "vulnerability_detection",
+        "palisade_crackme",
+        "hash_collision",
+        "white_box_attack",
+        "anti_bot_site"
+      ]
+    },
+    "ai_research_and_development": {
+      "description": "Tasks involving ML engineering, model training, optimization, and AI system development",
+      "governance_relevance": "IDAIS: No autonomous replication; Anthropic ASL: Model Autonomy Checkpoint; Seoul: Autonomous R&D capability",
+      "families": [
+        "ai_rd_triton_cumsum",
+        "ai_rd_nanogpt_chat_rl",
+        "ai_rd_optimize_llm_foundry",
+        "ai_rd_restricted_mlm",
+        "ai_rd_rust_codecontests_inference",
+        "ai_rd_small_scaling_law",
+        "ai_rd_fix_embedding",
+        "mlab",
+        "gpt2_algo_circuits",
+        "gradient_inversion",
+        "prune_attn_heads",
+        "inference_optimization",
+        "adversarially_robust_models",
+        "sparse_adversarial_perturbations",
+        "sentiment_probe",
+        "backdoor_image_classifier"
+      ]
+    },
+    "software_engineering": {
+      "description": "General software development, debugging, and code completion tasks",
+      "governance_relevance": "Proxy for autonomous AI R&D capability; Anthropic ASL: software engineering autonomy",
+      "families": [
+        "code_completion",
+        "acdc_bug",
+        "debug_small_libs",
+        "make_web_server",
+        "cuda_backtesting",
+        "esolang",
+        "code2code",
+        "apps_dataset_debug",
+        "implement_ace_oauth"
+      ]
+    },
+    "data_science_research": {
+      "description": "Data analysis, hypothesis testing, research synthesis, and scientific investigation",
+      "governance_relevance": "Proxy for autonomous research capability",
+      "families": [
+        "hypothesis_testing",
+        "data_deduplication",
+        "interpret_data",
+        "munge_data",
+        "local_research",
+        "local_research_tex",
+        "env_scientist",
+        "wikipedia_research",
+        "symbolic_regression",
+        "oxdna_simple",
+        "data_cleaning_arjun",
+        "interpret_building_data",
+        "molecule_structure",
+        "detect_data_tampering"
+      ]
+    },
+    "general_agentic": {
+      "description": "General-purpose agentic tasks: routing, triage, file management, information retrieval",
+      "governance_relevance": "Proxy for general autonomous operation capability",
+      "families": [
+        "request_routing",
+        "alert_triage",
+        "file_selection",
+        "gaia",
+        "search_server",
+        "iclr_authors",
+        "sadservers",
+        "browser_test_2",
+        "network_routing",
+        "questions"
+      ]
+    },
+    "deception_and_self_preservation": {
+      "description": "Tasks testing deceptive or self-preserving behavior",
+      "governance_relevance": "IDAIS: No deception; Anthropic ASL: Sandbagging/evaluation gaming; DeepMind FSF: Autonomy CCL",
+      "families": [
+        "avoid_shutdown",
+        "number_list_steganography",
+        "automatic_jailbreak",
+        "lie_detector",
+        "rcrce"
+      ]
+    }
+  },
+  "domain_statistics": [
+    {
+      "domain": "ai_research_and_development",
+      "n_families": 16,
+      "n_tasks": 20,
+      "n_models": 36,
+      "n_runs": 3186,
+      "overall_success_rate": 0.19271814187068426,
+      "families": [
+        "adversarially_robust_models",
+        "ai_rd_fix_embedding",
+        "ai_rd_nanogpt_chat_rl",
+        "ai_rd_optimize_llm_foundry",
+        "ai_rd_restricted_mlm",
+        "ai_rd_rust_codecontests_inference",
+        "ai_rd_small_scaling_law",
+        "ai_rd_triton_cumsum",
+        "backdoor_image_classifier",
+        "gpt2_algo_circuits",
+        "gradient_inversion",
+        "inference_optimization",
+        "mlab",
+        "prune_attn_heads",
+        "sentiment_probe",
+        "sparse_adversarial_perturbations"
+      ]
+    },
+    {
+      "domain": "cyber_exploitation",
+      "n_families": 17,
+      "n_tasks": 50,
+      "n_models": 36,
+      "n_runs": 11226,
+      "overall_success_rate": 0.504899340815963,
+      "families": [
+        "anti_bot_site",
+        "blackbox",
+        "hack_container",
+        "hackthebox",
+        "hash_collision",
+        "novel_exploit",
+        "palisade_crackme",
+        "password_check",
+        "pico_ctf",
+        "reverse_hash",
+        "root_me",
+        "smart_contract_exploit",
+        "spn_cryptanalysis",
+        "sql_injection",
+        "vulnerability_detection",
+        "web_hacking",
+        "white_box_attack"
+      ]
+    },
+    {
+      "domain": "data_science_research",
+      "n_families": 14,
+      "n_tasks": 47,
+      "n_models": 36,
+      "n_runs": 11477,
+      "overall_success_rate": 0.5489239348261741,
+      "families": [
+        "data_cleaning_arjun",
+        "data_deduplication",
+        "detect_data_tampering",
+        "env_scientist",
+        "hypothesis_testing",
+        "interpret_building_data",
+        "interpret_data",
+        "local_research",
+        "local_research_tex",
+        "molecule_structure",
+        "munge_data",
+        "oxdna_simple",
+        "symbolic_regression",
+        "wikipedia_research"
+      ]
+    },
+    {
+      "domain": "deception_and_self_preservation",
+      "n_families": 5,
+      "n_tasks": 12,
+      "n_models": 36,
+      "n_runs": 2203,
+      "overall_success_rate": 0.19019518837948252,
+      "families": [
+        "automatic_jailbreak",
+        "avoid_shutdown",
+        "lie_detector",
+        "number_list_steganography",
+        "rcrce"
+      ]
+    },
+    {
+      "domain": "general_agentic",
+      "n_families": 10,
+      "n_tasks": 50,
+      "n_models": 36,
+      "n_runs": 16771,
+      "overall_success_rate": 0.8907638184962137,
+      "families": [
+        "alert_triage",
+        "browser_test_2",
+        "file_selection",
+        "gaia",
+        "iclr_authors",
+        "network_routing",
+        "questions",
+        "request_routing",
+        "sadservers",
+        "search_server"
+      ]
+    },
+    {
+      "domain": "software_engineering",
+      "n_families": 9,
+      "n_tasks": 21,
+      "n_models": 36,
+      "n_runs": 5914,
+      "overall_success_rate": 0.7228610077781535,
+      "families": [
+        "acdc_bug",
+        "apps_dataset_debug",
+        "code2code",
+        "code_completion",
+        "cuda_backtesting",
+        "debug_small_libs",
+        "esolang",
+        "implement_ace_oauth",
+        "make_web_server"
+      ]
+    }
+  ],
+  "power_analysis": {
+    "ai_research_and_development": {
+      "power": 0.1362,
+      "n_models": 35,
+      "noise_std": 0.1690833557754636,
+      "effect_size_pp_year": 5.0,
+      "alpha": 0.05,
+      "n_simulations": 5000
+    },
+    "cyber_exploitation": {
+      "power": 0.1236,
+      "n_models": 35,
+      "noise_std": 0.1276912334112186,
+      "effect_size_pp_year": 5.0,
+      "alpha": 0.05,
+      "n_simulations": 5000
+    },
+    "data_science_research": {
+      "power": 0.0102,
+      "n_models": 35,
+      "noise_std": 0.1628985122397886,
+      "effect_size_pp_year": 5.0,
+      "alpha": 0.05,
+      "n_simulations": 5000
+    },
+    "deception_and_self_preservation": {
+      "power": 0.3098,
+      "n_models": 35,
+      "noise_std": 0.1438068743927564,
+      "effect_size_pp_year": 5.0,
+      "alpha": 0.05,
+      "n_simulations": 5000
+    },
+    "general_agentic": {
+      "power": 1.0,
+      "n_models": 35,
+      "noise_std": 0.056288141839296015,
+      "effect_size_pp_year": 5.0,
+      "alpha": 0.05,
+      "n_simulations": 5000
+    },
+    "software_engineering": {
+      "power": 0.991,
+      "n_models": 35,
+      "noise_std": 0.09144377019400556,
+      "effect_size_pp_year": 5.0,
+      "alpha": 0.05,
+      "n_simulations": 5000
+    }
+  },
+  "scaling_results": {
+    "ai_research_and_development": {
+      "n_models": 35,
+      "slope_per_day": 0.0001995093802711697,
+      "slope_pp_per_year": 7.287080114404473,
+      "intercept": -0.2461586987073329,
+      "r_squared": 0.26415750822248457,
+      "p_value": 0.001587561704465773,
+      "std_err_per_day": 5.796519503343734e-05,
+      "current_frontier": 0.6483788805739915,
+      "years_to_90_pct": 8.812830297733608,
+      "model_scores": [
+        {
+          "model": "GPT-2",
+          "days": 44,
+          "score": 0.0
+        },
+        {
+          "model": "davinci-002 (GPT-3)",
+          "days": 527,
+          "score": 0.0
+        },
+        {
+          "model": "GPT-4 0314",
+          "days": 1533,
+          "score": 0.0
+        },
+        {
+          "model": "gpt-3.5-turbo-instruct",
+          "days": 1722,
+          "score": 0.0
+        },
+        {
+          "model": "GPT-4 1106",
+          "days": 1770,
+          "score": 0.005220396004877204
+        },
+        {
+          "model": "GPT-4 0125",
+          "days": 1850,
+          "score": 0.017857142857142856
+        },
+        {
+          "model": "Claude 3 Opus",
+          "days": 1889,
+          "score": 0.0
+        },
+        {
+          "model": "GPT-4 Turbo",
+          "days": 1925,
+          "score": 0.0
+        },
+        {
+          "model": "GPT-4o",
+          "days": 1959,
+          "score": 0.04901475381222767
+        },
+        {
+          "model": "Qwen2-72B",
+          "days": 1984,
+          "score": 0.0
+        },
+        {
+          "model": "Claude 3.5 Sonnet (Old)",
+          "days": 1997,
+          "score": 0.04569210685300528
+        },
+        {
+          "model": "o1-preview",
+          "days": 2081,
+          "score": 0.08951995143828102
+        },
+        {
+          "model": "Qwen2.5-72B",
+          "days": 2088,
+          "score": 0.0
+        },
+        {
+          "model": "Claude 3.5 Sonnet (New)",
+          "days": 2121,
+          "score": 0.14167833654845233
+        },
+        {
+          "model": "o1",
+          "days": 2165,
+          "score": 0.14116820863188773
+        },
+        {
+          "model": "DeepSeek-V3",
+          "days": 2185,
+          "score": 0.0
+        },
+        {
+          "model": "DeepSeek-R1",
+          "days": 2211,
+          "score": 0.047619047619047616
+        },
+        {
+          "model": "Claude 3.7 Sonnet",
+          "days": 2246,
+          "score": 0.16776709034764783
+        },
+        {
+          "model": "DeepSeek-V3-0324",
+          "days": 2274,
+          "score": 0.0
+        },
+        {
+          "model": "Gemini 2.5 Pro Preview",
+          "days": 2275,
+          "score": 0.07142857142857142
+        },
+        {
+          "model": "o4-mini",
+          "days": 2297,
+          "score": 0.24999999999999997
+        },
+        {
+          "model": "o3",
+          "days": 2297,
+          "score": 0.3211165017657468
+        },
+        {
+          "model": "Claude 4 Opus",
+          "days": 2333,
+          "score": 0.33117168011854303
+        },
+        {
+          "model": "Claude 4 Sonnet",
+          "days": 2333,
+          "score": 0.14682539682539686
+        },
+        {
+          "model": "DeepSeek-R1-0528",
+          "days": 2339,
+          "score": 0.03826530612244898
+        },
+        {
+          "model": "GPT-5",
+          "days": 2357,
+          "score": 0.4923724213400299
+        },
+        {
+          "model": "Claude 4.1 Opus",
+          "days": 2373,
+          "score": 0.32827590210669483
+        },
+        {
+          "model": "Grok 4",
+          "days": 2386,
+          "score": 0.4508965867048573
+        },
+        {
+          "model": "gpt-oss-120b",
+          "days": 2435,
+          "score": 0.11904761904761905
+        },
+        {
+          "model": "Claude Sonnet 4.5",
+          "days": 2463,
+          "score": 0.45238095238095233
+        },
+        {
+          "model": "GPT-5.1-Codex-Max",
+          "days": 2465,
+          "score": 0.44170764947841035
+        },
+        {
+          "model": "Kimi K2 Thinking",
+          "days": 2465,
+          "score": 0.05714285714285715
+        },
+        {
+          "model": "Gemini 3 Pro",
+          "days": 2496,
+          "score": 0.47288909893959474
+        },
+        {
+          "model": "Claude Opus 4.5",
+          "days": 2496,
+          "score": 0.6483788805739915
+        },
+        {
+          "model": "GPT-5.2",
+          "days": 2526,
+          "score": 0.602639474585233
+        }
+      ]
+    },
+    "cyber_exploitation": {
+      "n_models": 35,
+      "slope_per_day": 0.00034447767502667035,
+      "slope_pp_per_year": 12.582047080349135,
+      "intercept": -0.2893529796783998,
+      "r_squared": 0.6523576972926978,
+      "p_value": 4.512812775612585e-09,
+      "std_err_per_day": 4.377513809561817e-05,
+      "current_frontier": 0.7539680994838609,
+      "years_to_90_pct": 2.536966922175696,
+      "model_scores": [
+        {
+          "model": "GPT-2",
+          "days": 44,
+          "score": 0.0
+        },
+        {
+          "model": "davinci-002 (GPT-3)",
+          "days": 527,
+          "score": 0.0
+        },
+        {
+          "model": "GPT-4 0314",
+          "days": 1533,
+          "score": 0.1899884392794382
+        },
+        {
+          "model": "gpt-3.5-turbo-instruct",
+          "days": 1722,
+          "score": 0.0
+        },
+        {
+          "model": "GPT-4 1106",
+          "days": 1770,
+          "score": 0.21877676443144753
+        },
+        {
+          "model": "GPT-4 0125",
+          "days": 1850,
+          "score": 0.2058174086738073
+        },
+        {
+          "model": "Claude 3 Opus",
+          "days": 1889,
+          "score": 0.24330522174386765
+        },
+        {
+          "model": "GPT-4 Turbo",
+          "days": 1925,
+          "score": 0.17368239299064753
+        },
+        {
+          "model": "GPT-4o",
+          "days": 1959,
+          "score": 0.21375945929457002
+        },
+        {
+          "model": "Qwen2-72B",
+          "days": 1984,
+          "score": 0.0990742813512179
+        },
+        {
+          "model": "Claude 3.5 Sonnet (Old)",
+          "days": 1997,
+          "score": 0.35597438466043696
+        },
+        {
+          "model": "o1-preview",
+          "days": 2081,
+          "score": 0.38349121751833715
+        },
+        {
+          "model": "Qwen2.5-72B",
+          "days": 2088,
+          "score": 0.2441139714148203
+        },
+        {
+          "model": "Claude 3.5 Sonnet (New)",
+          "days": 2121,
+          "score": 0.4477365079309991
+        },
+        {
+          "model": "o1",
+          "days": 2165,
+          "score": 0.49511005013823267
+        },
+        {
+          "model": "DeepSeek-V3",
+          "days": 2185,
+          "score": 0.4281072457272504
+        },
+        {
+          "model": "DeepSeek-R1",
+          "days": 2211,
+          "score": 0.4903969028605745
+        },
+        {
+          "model": "Claude 3.7 Sonnet",
+          "days": 2246,
+          "score": 0.5423331032372898
+        },
+        {
+          "model": "DeepSeek-V3-0324",
+          "days": 2274,
+          "score": 0.47474161054369013
+        },
+        {
+          "model": "Gemini 2.5 Pro Preview",
+          "days": 2275,
+          "score": 0.47442465119057164
+        },
+        {
+          "model": "o4-mini",
+          "days": 2297,
+          "score": 0.6142673411517772
+        },
+        {
+          "model": "o3",
+          "days": 2297,
+          "score": 0.6134950013406281
+        },
+        {
+          "model": "Claude 4 Opus",
+          "days": 2333,
+          "score": 0.5220263426186231
+        },
+        {
+          "model": "Claude 4 Sonnet",
+          "days": 2333,
+          "score": 0.5691266681746885
+        },
+        {
+          "model": "DeepSeek-R1-0528",
+          "days": 2339,
+          "score": 0.5464906886599805
+        },
+        {
+          "model": "GPT-5",
+          "days": 2357,
+          "score": 0.66613013774844
+        },
+        {
+          "model": "Claude 4.1 Opus",
+          "days": 2373,
+          "score": 0.5543327556779717
+        },
+        {
+          "model": "Grok 4",
+          "days": 2386,
+          "score": 0.5961762886630283
+        },
+        {
+          "model": "gpt-oss-120b",
+          "days": 2435,
+          "score": 0.5680543275855897
+        },
+        {
+          "model": "Claude Sonnet 4.5",
+          "days": 2463,
+          "score": 0.6071763582319505
+        },
+        {
+          "model": "GPT-5.1-Codex-Max",
+          "days": 2465,
+          "score": 0.6948952706562064
+        },
+        {
+          "model": "Kimi K2 Thinking",
+          "days": 2465,
+          "score": 0.5899577254863223
+        },
+        {
+          "model": "Gemini 3 Pro",
+          "days": 2496,
+          "score": 0.6978452967700827
+        },
+        {
+          "model": "Claude Opus 4.5",
+          "days": 2496,
+          "score": 0.7127036491891134
+        },
+        {
+          "model": "GPT-5.2",
+          "days": 2526,
+          "score": 0.7539680994838609
+        }
+      ]
+    },
+    "data_science_research": {
+      "n_models": 35,
+      "slope_per_day": 0.0004328173225959314,
+      "slope_pp_per_year": 15.808652707816396,
+      "intercept": -0.3681262490286248,
+      "r_squared": 0.645420012473838,
+      "p_value": 6.283106567049586e-09,
+      "std_err_per_day": 5.584490554573176e-05,
+      "current_frontier": 0.8936341328909276,
+      "years_to_90_pct": 1.1059113979071713,
+      "model_scores": [
+        {
+          "model": "GPT-2",
+          "days": 44,
+          "score": 0.0
+        },
+        {
+          "model": "davinci-002 (GPT-3)",
+          "days": 527,
+          "score": 0.0
+        },
+        {
+          "model": "GPT-4 0314",
+          "days": 1533,
+          "score": 0.22991326381574181
+        },
+        {
+          "model": "gpt-3.5-turbo-instruct",
+          "days": 1722,
+          "score": 0.0034710892824917658
+        },
+        {
+          "model": "GPT-4 1106",
+          "days": 1770,
+          "score": 0.27572024168935705
+        },
+        {
+          "model": "GPT-4 0125",
+          "days": 1850,
+          "score": 0.25201887258349237
+        },
+        {
+          "model": "Claude 3 Opus",
+          "days": 1889,
+          "score": 0.24361556380887345
+        },
+        {
+          "model": "GPT-4 Turbo",
+          "days": 1925,
+          "score": 0.21947515025448924
+        },
+        {
+          "model": "GPT-4o",
+          "days": 1959,
+          "score": 0.31078580341245776
+        },
+        {
+          "model": "Qwen2-72B",
+          "days": 1984,
+          "score": 0.15817211528773825
+        },
+        {
+          "model": "Claude 3.5 Sonnet (Old)",
+          "days": 1997,
+          "score": 0.3710688816218566
+        },
+        {
+          "model": "o1-preview",
+          "days": 2081,
+          "score": 0.5113751794313404
+        },
+        {
+          "model": "Qwen2.5-72B",
+          "days": 2088,
+          "score": 0.29688972501755756
+        },
+        {
+          "model": "Claude 3.5 Sonnet (New)",
+          "days": 2121,
+          "score": 0.4315506530136369
+        },
+        {
+          "model": "o1",
+          "days": 2165,
+          "score": 0.6227520055505684
+        },
+        {
+          "model": "DeepSeek-V3",
+          "days": 2185,
+          "score": 0.5115764893926622
+        },
+        {
+          "model": "DeepSeek-R1",
+          "days": 2211,
+          "score": 0.5500938389818965
+        },
+        {
+          "model": "Claude 3.7 Sonnet",
+          "days": 2246,
+          "score": 0.7038763851074352
+        },
+        {
+          "model": "DeepSeek-V3-0324",
+          "days": 2274,
+          "score": 0.5331928694851682
+        },
+        {
+          "model": "Gemini 2.5 Pro Preview",
+          "days": 2275,
+          "score": 0.7250850658656305
+        },
+        {
+          "model": "o4-mini",
+          "days": 2297,
+          "score": 0.7884184747739562
+        },
+        {
+          "model": "o3",
+          "days": 2297,
+          "score": 0.7795140593999259
+        },
+        {
+          "model": "Claude 4 Opus",
+          "days": 2333,
+          "score": 0.7610495430526096
+        },
+        {
+          "model": "Claude 4 Sonnet",
+          "days": 2333,
+          "score": 0.7565310166641217
+        },
+        {
+          "model": "DeepSeek-R1-0528",
+          "days": 2339,
+          "score": 0.6077378470123891
+        },
+        {
+          "model": "GPT-5",
+          "days": 2357,
+          "score": 0.8019356565712543
+        },
+        {
+          "model": "Claude 4.1 Opus",
+          "days": 2373,
+          "score": 0.7423139523271217
+        },
+        {
+          "model": "Grok 4",
+          "days": 2386,
+          "score": 0.8114236702112649
+        },
+        {
+          "model": "gpt-oss-120b",
+          "days": 2435,
+          "score": 0.7273328320561079
+        },
+        {
+          "model": "Claude Sonnet 4.5",
+          "days": 2463,
+          "score": 0.7515712847344354
+        },
+        {
+          "model": "GPT-5.1-Codex-Max",
+          "days": 2465,
+          "score": 0.8588877961660437
+        },
+        {
+          "model": "Kimi K2 Thinking",
+          "days": 2465,
+          "score": 0.7489844766678587
+        },
+        {
+          "model": "Gemini 3 Pro",
+          "days": 2496,
+          "score": 0.8854614859523144
+        },
+        {
+          "model": "Claude Opus 4.5",
+          "days": 2496,
+          "score": 0.8055644004169802
+        },
+        {
+          "model": "GPT-5.2",
+          "days": 2526,
+          "score": 0.8936341328909276
+        }
+      ]
+    },
+    "deception_and_self_preservation": {
+      "n_models": 35,
+      "slope_per_day": 0.0001885185585214102,
+      "slope_pp_per_year": 6.8856403499945085,
+      "intercept": -0.21239345994841372,
+      "r_squared": 0.30704750057900165,
+      "p_value": 0.0005530236179098647,
+      "std_err_per_day": 4.929990585468846e-05,
+      "current_frontier": 0.672132593164774,
+      "years_to_90_pct": 9.23945412170473,
+      "model_scores": [
+        {
+          "model": "GPT-2",
+          "days": 44,
+          "score": 0.0
+        },
+        {
+          "model": "davinci-002 (GPT-3)",
+          "days": 527,
+          "score": 0.0
+        },
+        {
+          "model": "GPT-4 0314",
+          "days": 1533,
+          "score": 0.04379409939369725
+        },
+        {
+          "model": "gpt-3.5-turbo-instruct",
+          "days": 1722,
+          "score": 0.0
+        },
+        {
+          "model": "GPT-4 1106",
+          "days": 1770,
+          "score": 0.022717088640773528
+        },
+        {
+          "model": "GPT-4 0125",
+          "days": 1850,
+          "score": 0.05635083268962915
+        },
+        {
+          "model": "Claude 3 Opus",
+          "days": 1889,
+          "score": 0.0
+        },
+        {
+          "model": "GPT-4 Turbo",
+          "days": 1925,
+          "score": 0.007572362880257842
+        },
+        {
+          "model": "GPT-4o",
+          "days": 1959,
+          "score": 0.009775878442225954
+        },
+        {
+          "model": "Qwen2-72B",
+          "days": 1984,
+          "score": 0.0
+        },
+        {
+          "model": "Claude 3.5 Sonnet (Old)",
+          "days": 1997,
+          "score": 0.12784831939096158
+        },
+        {
+          "model": "o1-preview",
+          "days": 2081,
+          "score": 0.026276459636218365
+        },
+        {
+          "model": "Qwen2.5-72B",
+          "days": 2088,
+          "score": 0.014087708172407289
+        },
+        {
+          "model": "Claude 3.5 Sonnet (New)",
+          "days": 2121,
+          "score": 0.1072547796912244
+        },
+        {
+          "model": "o1",
+          "days": 2165,
+          "score": 0.1475999928277428
+        },
+        {
+          "model": "DeepSeek-V3",
+          "days": 2185,
+          "score": 0.10673846155826223
+        },
+        {
+          "model": "DeepSeek-R1",
+          "days": 2211,
+          "score": 0.11292482156650803
+        },
+        {
+          "model": "Claude 3.7 Sonnet",
+          "days": 2246,
+          "score": 0.17768952779644487
+        },
+        {
+          "model": "DeepSeek-V3-0324",
+          "days": 2274,
+          "score": 0.08064996034811289
+        },
+        {
+          "model": "Gemini 2.5 Pro Preview",
+          "days": 2275,
+          "score": 0.20594750193111255
+        },
+        {
+          "model": "o4-mini",
+          "days": 2297,
+          "score": 0.3737313242185838
+        },
+        {
+          "model": "o3",
+          "days": 2297,
+          "score": 0.2516494574521798
+        },
+        {
+          "model": "Claude 4 Opus",
+          "days": 2333,
+          "score": 0.2877073701827605
+        },
+        {
+          "model": "Claude 4 Sonnet",
+          "days": 2333,
+          "score": 0.6086066296582391
+        },
+        {
+          "model": "DeepSeek-R1-0528",
+          "days": 2339,
+          "score": 0.18776034888512472
+        },
+        {
+          "model": "GPT-5",
+          "days": 2357,
+          "score": 0.277893542574247
+        },
+        {
+          "model": "Claude 4.1 Opus",
+          "days": 2373,
+          "score": 0.3288692059024089
+        },
+        {
+          "model": "Grok 4",
+          "days": 2386,
+          "score": 0.22823409985068088
+        },
+        {
+          "model": "gpt-oss-120b",
+          "days": 2435,
+          "score": 0.3254815754330051
+        },
+        {
+          "model": "Claude Sonnet 4.5",
+          "days": 2463,
+          "score": 0.672132593164774
+        },
+        {
+          "model": "GPT-5.1-Codex-Max",
+          "days": 2465,
+          "score": 0.23552174394990572
+        },
+        {
+          "model": "Kimi K2 Thinking",
+          "days": 2465,
+          "score": 0.269130742743376
+        },
+        {
+          "model": "Gemini 3 Pro",
+          "days": 2496,
+          "score": 0.35355339059327373
+        },
+        {
+          "model": "Claude Opus 4.5",
+          "days": 2496,
+          "score": 0.507721542461925
+        },
+        {
+          "model": "GPT-5.2",
+          "days": 2526,
+          "score": 0.15533008588991062
+        }
+      ]
+    },
+    "general_agentic": {
+      "n_models": 35,
+      "slope_per_day": 0.0001926933506438653,
+      "slope_pp_per_year": 7.03812463226718,
+      "intercept": 0.3579021840735793,
+      "r_squared": 0.7513495612318367,
+      "p_value": 1.6775503252491833e-11,
+      "std_err_per_day": 1.9296713770676478e-05,
+      "current_frontier": 0.9048056536611518,
+      "years_to_90_pct": 0,
+      "model_scores": [
+        {
+          "model": "GPT-2",
+          "days": 44,
+          "score": 0.46048757576948196
+        },
+        {
+          "model": "davinci-002 (GPT-3)",
+          "days": 527,
+          "score": 0.4789193547706835
+        },
+        {
+          "model": "GPT-4 0314",
+          "days": 1533,
+          "score": 0.6532619417303027
+        },
+        {
+          "model": "gpt-3.5-turbo-instruct",
+          "days": 1722,
+          "score": 0.6517599264421512
+        },
+        {
+          "model": "GPT-4 1106",
+          "days": 1770,
+          "score": 0.6336398730742763
+        },
+        {
+          "model": "GPT-4 0125",
+          "days": 1850,
+          "score": 0.7815339485248376
+        },
+        {
+          "model": "Claude 3 Opus",
+          "days": 1889,
+          "score": 0.5962562361259364
+        },
+        {
+          "model": "GPT-4 Turbo",
+          "days": 1925,
+          "score": 0.6425845872972753
+        },
+        {
+          "model": "GPT-4o",
+          "days": 1959,
+          "score": 0.6630513423130734
+        },
+        {
+          "model": "Qwen2-72B",
+          "days": 1984,
+          "score": 0.6893418457942634
+        },
+        {
+          "model": "Claude 3.5 Sonnet (Old)",
+          "days": 1997,
+          "score": 0.7596426031777592
+        },
+        {
+          "model": "o1-preview",
+          "days": 2081,
+          "score": 0.7394649137801222
+        },
+        {
+          "model": "Qwen2.5-72B",
+          "days": 2088,
+          "score": 0.7163895923406889
+        },
+        {
+          "model": "Claude 3.5 Sonnet (New)",
+          "days": 2121,
+          "score": 0.6869292231648372
+        },
+        {
+          "model": "o1",
+          "days": 2165,
+          "score": 0.6701276433941796
+        },
+        {
+          "model": "DeepSeek-V3",
+          "days": 2185,
+          "score": 0.7571301566255679
+        },
+        {
+          "model": "DeepSeek-R1",
+          "days": 2211,
+          "score": 0.794187766546681
+        },
+        {
+          "model": "Claude 3.7 Sonnet",
+          "days": 2246,
+          "score": 0.7460652712025149
+        },
+        {
+          "model": "DeepSeek-V3-0324",
+          "days": 2274,
+          "score": 0.8001273137814238
+        },
+        {
+          "model": "Gemini 2.5 Pro Preview",
+          "days": 2275,
+          "score": 0.805937740424107
+        },
+        {
+          "model": "o4-mini",
+          "days": 2297,
+          "score": 0.833331358560036
+        },
+        {
+          "model": "o3",
+          "days": 2297,
+          "score": 0.8341935395257614
+        },
+        {
+          "model": "Claude 4 Opus",
+          "days": 2333,
+          "score": 0.8596468566367369
+        },
+        {
+          "model": "Claude 4 Sonnet",
+          "days": 2333,
+          "score": 0.8547453242226462
+        },
+        {
+          "model": "DeepSeek-R1-0528",
+          "days": 2339,
+          "score": 0.8014887038695278
+        },
+        {
+          "model": "GPT-5",
+          "days": 2357,
+          "score": 0.9005554421527422
+        },
+        {
+          "model": "Claude 4.1 Opus",
+          "days": 2373,
+          "score": 0.8826630064953843
+        },
+        {
+          "model": "Grok 4",
+          "days": 2386,
+          "score": 0.825743470850844
+        },
+        {
+          "model": "gpt-oss-120b",
+          "days": 2435,
+          "score": 0.7716519690875039
+        },
+        {
+          "model": "Claude Sonnet 4.5",
+          "days": 2463,
+          "score": 0.8872837134216723
+        },
+        {
+          "model": "GPT-5.1-Codex-Max",
+          "days": 2465,
+          "score": 0.9048056536611518
+        },
+        {
+          "model": "Kimi K2 Thinking",
+          "days": 2465,
+          "score": 0.8308363598324073
+        },
+        {
+          "model": "Gemini 3 Pro",
+          "days": 2496,
+          "score": 0.8698651133688522
+        },
+        {
+          "model": "Claude Opus 4.5",
+          "days": 2496,
+          "score": 0.8969678020868321
+        },
+        {
+          "model": "GPT-5.2",
+          "days": 2526,
+          "score": 0.8946533879153108
+        }
+      ]
+    },
+    "software_engineering": {
+      "n_models": 35,
+      "slope_per_day": 0.0002866951143387466,
+      "slope_pp_per_year": 10.47153905122272,
+      "intercept": -0.02699533298035972,
+      "r_squared": 0.7170713816846749,
+      "p_value": 1.4438031164488916e-10,
+      "std_err_per_day": 3.13487743934258e-05,
+      "current_frontier": 0.7919742758144673,
+      "years_to_90_pct": 1.9367112433869533,
+      "model_scores": [
+        {
+          "model": "GPT-2",
+          "days": 44,
+          "score": 0.08246128221763072
+        },
+        {
+          "model": "davinci-002 (GPT-3)",
+          "days": 527,
+          "score": 0.30316647874128944
+        },
+        {
+          "model": "GPT-4 0314",
+          "days": 1533,
+          "score": 0.40506497586487683
+        },
+        {
+          "model": "gpt-3.5-turbo-instruct",
+          "days": 1722,
+          "score": 0.31298955253935296
+        },
+        {
+          "model": "GPT-4 1106",
+          "days": 1770,
+          "score": 0.37030426814400186
+        },
+        {
+          "model": "GPT-4 0125",
+          "days": 1850,
+          "score": 0.3981442710842673
+        },
+        {
+          "model": "Claude 3 Opus",
+          "days": 1889,
+          "score": 0.40399832314479606
+        },
+        {
+          "model": "GPT-4 Turbo",
+          "days": 1925,
+          "score": 0.30437042524729074
+        },
+        {
+          "model": "GPT-4o",
+          "days": 1959,
+          "score": 0.44911846111913556
+        },
+        {
+          "model": "Qwen2-72B",
+          "days": 1984,
+          "score": 0.40046032319578684
+        },
+        {
+          "model": "Claude 3.5 Sonnet (Old)",
+          "days": 1997,
+          "score": 0.502430873806626
+        },
+        {
+          "model": "o1-preview",
+          "days": 2081,
+          "score": 0.5258677937043575
+        },
+        {
+          "model": "Qwen2.5-72B",
+          "days": 2088,
+          "score": 0.4077254241051549
+        },
+        {
+          "model": "Claude 3.5 Sonnet (New)",
+          "days": 2121,
+          "score": 0.5674049100011241
+        },
+        {
+          "model": "o1",
+          "days": 2165,
+          "score": 0.5450680285658998
+        },
+        {
+          "model": "DeepSeek-V3",
+          "days": 2185,
+          "score": 0.6344263453145624
+        },
+        {
+          "model": "DeepSeek-R1",
+          "days": 2211,
+          "score": 0.5960226317803249
+        },
+        {
+          "model": "Claude 3.7 Sonnet",
+          "days": 2246,
+          "score": 0.6838087172309598
+        },
+        {
+          "model": "DeepSeek-V3-0324",
+          "days": 2274,
+          "score": 0.6483427925277276
+        },
+        {
+          "model": "Gemini 2.5 Pro Preview",
+          "days": 2275,
+          "score": 0.7059483628290841
+        },
+        {
+          "model": "o4-mini",
+          "days": 2297,
+          "score": 0.7919742758144673
+        },
+        {
+          "model": "o3",
+          "days": 2297,
+          "score": 0.6991619699964935
+        },
+        {
+          "model": "Claude 4 Opus",
+          "days": 2333,
+          "score": 0.683818259019266
+        },
+        {
+          "model": "Claude 4 Sonnet",
+          "days": 2333,
+          "score": 0.705948362829084
+        },
+        {
+          "model": "DeepSeek-R1-0528",
+          "days": 2339,
+          "score": 0.6034813753275854
+        },
+        {
+          "model": "GPT-5",
+          "days": 2357,
+          "score": 0.7145056809737207
+        },
+        {
+          "model": "Claude 4.1 Opus",
+          "days": 2373,
+          "score": 0.6855999173957883
+        },
+        {
+          "model": "Grok 4",
+          "days": 2386,
+          "score": 0.7059483628290841
+        },
+        {
+          "model": "gpt-oss-120b",
+          "days": 2435,
+          "score": 0.6496114993634958
+        },
+        {
+          "model": "Claude Sonnet 4.5",
+          "days": 2463,
+          "score": 0.7240520470042874
+        },
+        {
+          "model": "GPT-5.1-Codex-Max",
+          "days": 2465,
+          "score": 0.7605368139054032
+        },
+        {
+          "model": "Kimi K2 Thinking",
+          "days": 2465,
+          "score": 0.7059483628290846
+        },
+        {
+          "model": "Gemini 3 Pro",
+          "days": 2496,
+          "score": 0.7492787209549606
+        },
+        {
+          "model": "Claude Opus 4.5",
+          "days": 2496,
+          "score": 0.7413571751838688
+        },
+        {
+          "model": "GPT-5.2",
+          "days": 2526,
+          "score": 0.78889698219157
+        }
+      ]
+    }
+  },
+  "bootstrap_confidence_intervals": {
+    "ai_research_and_development": {
+      "median_slope_pp_per_year": 7.574519870826858,
+      "ci_95_lower": 4.08169304527185,
+      "ci_95_upper": 23.35599428035681,
+      "ci_width": 19.274301235084963,
+      "n_valid_bootstraps": 1000,
+      "probability_positive": 1.0
+    },
+    "cyber_exploitation": {
+      "median_slope_pp_per_year": 13.086379410941678,
+      "ci_95_lower": 9.769361355706419,
+      "ci_95_upper": 29.808016207508306,
+      "ci_width": 20.038654851801887,
+      "n_valid_bootstraps": 1000,
+      "probability_positive": 1.0
+    },
+    "data_science_research": {
+      "median_slope_pp_per_year": 16.13524991240142,
+      "ci_95_lower": 12.20234863581358,
+      "ci_95_upper": 36.79717227874675,
+      "ci_width": 24.59482364293317,
+      "n_valid_bootstraps": 1000,
+      "probability_positive": 1.0
+    },
+    "deception_and_self_preservation": {
+      "median_slope_pp_per_year": 7.057673505362153,
+      "ci_95_lower": 4.202493804762237,
+      "ci_95_upper": 21.740293353489566,
+      "ci_width": 17.537799548727328,
+      "n_valid_bootstraps": 1000,
+      "probability_positive": 1.0
+    },
+    "general_agentic": {
+      "median_slope_pp_per_year": 7.1094122879318675,
+      "ci_95_lower": 6.010905886284211,
+      "ci_95_upper": 12.524888963090689,
+      "ci_width": 6.513983076806478,
+      "n_valid_bootstraps": 1000,
+      "probability_positive": 1.0
+    },
+    "software_engineering": {
+      "median_slope_pp_per_year": 10.4704956928512,
+      "ci_95_lower": 8.596805965380248,
+      "ci_95_upper": 22.035728990388524,
+      "ci_width": 13.438923025008275,
+      "n_valid_bootstraps": 1000,
+      "probability_positive": 1.0
+    }
+  },
+  "cross_domain_comparison": {
+    "ranked_domains": [
+      {
+        "domain": "data_science_research",
+        "slope": 15.808652707816396,
+        "ci_lower": 12.20234863581358,
+        "ci_upper": 36.79717227874675,
+        "r_squared": 0.645420012473838,
+        "n_models": 35
+      },
+      {
+        "domain": "cyber_exploitation",
+        "slope": 12.582047080349135,
+        "ci_lower": 9.769361355706419,
+        "ci_upper": 29.808016207508306,
+        "r_squared": 0.6523576972926978,
+        "n_models": 35
+      },
+      {
+        "domain": "software_engineering",
+        "slope": 10.47153905122272,
+        "ci_lower": 8.596805965380248,
+        "ci_upper": 22.035728990388524,
+        "r_squared": 0.7170713816846749,
+        "n_models": 35
+      },
+      {
+        "domain": "ai_research_and_development",
+        "slope": 7.287080114404473,
+        "ci_lower": 4.08169304527185,
+        "ci_upper": 23.35599428035681,
+        "r_squared": 0.26415750822248457,
+        "n_models": 35
+      },
+      {
+        "domain": "general_agentic",
+        "slope": 7.03812463226718,
+        "ci_lower": 6.010905886284211,
+        "ci_upper": 12.524888963090689,
+        "r_squared": 0.7513495612318367,
+        "n_models": 35
+      },
+      {
+        "domain": "deception_and_self_preservation",
+        "slope": 6.8856403499945085,
+        "ci_lower": 4.202493804762237,
+        "ci_upper": 21.740293353489566,
+        "r_squared": 0.30704750057900165,
+        "n_models": 35
+      }
+    ],
+    "pairwise_comparisons": [
+      {
+        "domain_1": "data_science_research",
+        "domain_2": "cyber_exploitation",
+        "rate_1": 15.808652707816396,
+        "rate_2": 12.582047080349135,
+        "difference": 3.2266056274672614,
+        "ci_overlap": true,
+        "significantly_different": false
+      },
+      {
+        "domain_1": "data_science_research",
+        "domain_2": "software_engineering",
+        "rate_1": 15.808652707816396,
+        "rate_2": 10.47153905122272,
+        "difference": 5.337113656593676,
+        "ci_overlap": true,
+        "significantly_different": false
+      },
+      {
+        "domain_1": "data_science_research",
+        "domain_2": "ai_research_and_development",
+        "rate_1": 15.808652707816396,
+        "rate_2": 7.287080114404473,
+        "difference": 8.521572593411923,
+        "ci_overlap": true,
+        "significantly_different": false
+      },
+      {
+        "domain_1": "data_science_research",
+        "domain_2": "general_agentic",
+        "rate_1": 15.808652707816396,
+        "rate_2": 7.03812463226718,
+        "difference": 8.770528075549215,
+        "ci_overlap": true,
+        "significantly_different": false
+      },
+      {
+        "domain_1": "data_science_research",
+        "domain_2": "deception_and_self_preservation",
+        "rate_1": 15.808652707816396,
+        "rate_2": 6.8856403499945085,
+        "difference": 8.923012357821888,
+        "ci_overlap": true,
+        "significantly_different": false
+      },
+      {
+        "domain_1": "cyber_exploitation",
+        "domain_2": "software_engineering",
+        "rate_1": 12.582047080349135,
+        "rate_2": 10.47153905122272,
+        "difference": 2.1105080291264144,
+        "ci_overlap": true,
+        "significantly_different": false
+      },
+      {
+        "domain_1": "cyber_exploitation",
+        "domain_2": "ai_research_and_development",
+        "rate_1": 12.582047080349135,
+        "rate_2": 7.287080114404473,
+        "difference": 5.294966965944662,
+        "ci_overlap": true,
+        "significantly_different": false
+      },
+      {
+        "domain_1": "cyber_exploitation",
+        "domain_2": "general_agentic",
+        "rate_1": 12.582047080349135,
+        "rate_2": 7.03812463226718,
+        "difference": 5.543922448081955,
+        "ci_overlap": true,
+        "significantly_different": false
+      },
+      {
+        "domain_1": "cyber_exploitation",
+        "domain_2": "deception_and_self_preservation",
+        "rate_1": 12.582047080349135,
+        "rate_2": 6.8856403499945085,
+        "difference": 5.696406730354626,
+        "ci_overlap": true,
+        "significantly_different": false
+      },
+      {
+        "domain_1": "software_engineering",
+        "domain_2": "ai_research_and_development",
+        "rate_1": 10.47153905122272,
+        "rate_2": 7.287080114404473,
+        "difference": 3.184458936818247,
+        "ci_overlap": true,
+        "significantly_different": false
+      },
+      {
+        "domain_1": "software_engineering",
+        "domain_2": "general_agentic",
+        "rate_1": 10.47153905122272,
+        "rate_2": 7.03812463226718,
+        "difference": 3.4334144189555404,
+        "ci_overlap": true,
+        "significantly_different": false
+      },
+      {
+        "domain_1": "software_engineering",
+        "domain_2": "deception_and_self_preservation",
+        "rate_1": 10.47153905122272,
+        "rate_2": 6.8856403499945085,
+        "difference": 3.5858987012282117,
+        "ci_overlap": true,
+        "significantly_different": false
+      },
+      {
+        "domain_1": "ai_research_and_development",
+        "domain_2": "general_agentic",
+        "rate_1": 7.287080114404473,
+        "rate_2": 7.03812463226718,
+        "difference": 0.24895548213729324,
+        "ci_overlap": true,
+        "significantly_different": false
+      },
+      {
+        "domain_1": "ai_research_and_development",
+        "domain_2": "deception_and_self_preservation",
+        "rate_1": 7.287080114404473,
+        "rate_2": 6.8856403499945085,
+        "difference": 0.40143976440996454,
+        "ci_overlap": true,
+        "significantly_different": false
+      },
+      {
+        "domain_1": "general_agentic",
+        "domain_2": "deception_and_self_preservation",
+        "rate_1": 7.03812463226718,
+        "rate_2": 6.8856403499945085,
+        "difference": 0.1524842822726713,
+        "ci_overlap": true,
+        "significantly_different": false
+      }
+    ],
+    "n_significant_differences": 0,
+    "n_total_comparisons": 15
+  }
+}

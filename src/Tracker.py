@@ -24,6 +24,10 @@ from data_loader import (
     get_historical_trend_data,
     get_uk_aisi_findings,
     filter_by_type,
+    load_tvi_scores,
+    load_egm_results,
+    load_capability_scaling_results,
+    load_fragility_results,
 )
 from calculations import (
     calculate_distance,
@@ -37,6 +41,10 @@ from calculations import (
     calculate_all_distances,
     format_metric_value,
     STATUS_COLORS,
+    BENCHMARK_TVI_SCORES,
+    EVIDENCE_ADEQUACY,
+    CAPABILITY_ADVANCEMENT_RATES,
+    METRIC_TO_DOMAIN,
 )
 from visualizations import (
     create_gauge_chart,
@@ -477,6 +485,34 @@ def main():
             )
             st.plotly_chart(fig, use_container_width=True, config={'displayModeBar': False})
 
+            # Evidence quality badges (TVI + GRADE adequacy)
+            tvi_score = BENCHMARK_TVI_SCORES.get(metric_key)
+            adequacy = EVIDENCE_ADEQUACY.get(metric_key, {})
+            grade = adequacy.get('grade', 'UNKNOWN')
+
+            grade_colors = {
+                'SUFFICIENT': '#238636', 'LIMITED': '#d29922',
+                'INADEQUATE': '#db6d28', 'EMPTY': '#f85149', 'UNKNOWN': '#484f58',
+            }
+            tvi_colors = {
+                'high': '#238636', 'moderate': '#d29922', 'low': '#f85149',
+            }
+            grade_color = grade_colors.get(grade, '#484f58')
+
+            if tvi_score is not None:
+                tvi_level = 'high' if tvi_score > 0.6 else ('moderate' if tvi_score > 0.3 else 'low')
+                tvi_color = tvi_colors[tvi_level]
+                tvi_html = f'<span style="background:{tvi_color}22; color:{tvi_color}; padding:2px 6px; border-radius:3px; font-size:0.75rem; border:1px solid {tvi_color}44;">TVI {tvi_score:.2f}</span>'
+            else:
+                tvi_html = '<span style="background:#48505822; color:#484f58; padding:2px 6px; border-radius:3px; font-size:0.75rem; border:1px solid #48505844;">No TVI</span>'
+
+            grade_html = f'<span style="background:{grade_color}22; color:{grade_color}; padding:2px 6px; border-radius:3px; font-size:0.75rem; border:1px solid {grade_color}44;">Evidence: {grade.title()}</span>'
+
+            st.markdown(
+                f'<div style="margin-top:-12px; margin-bottom:8px;">{grade_html} {tvi_html}</div>',
+                unsafe_allow_html=True,
+            )
+
     # Show inactive metrics in a collapsible section
     if metrics_without_data:
         with st.expander(f"Inactive Metrics ({len(metrics_without_data)} metrics without model data)", expanded=False):
@@ -562,6 +598,26 @@ def main():
             st.error("**Threshold Already Exceeded** - Current frontier models exceed your threshold")
         else:
             st.success("Threshold not projected to be breached in the next 24 months")
+
+        # Domain-specific scaling context from METR analysis
+        domain_key = METRIC_TO_DOMAIN.get(trajectory_metric)
+        if domain_key and domain_key in CAPABILITY_ADVANCEMENT_RATES:
+            rate_info = CAPABILITY_ADVANCEMENT_RATES[domain_key]
+            ci = rate_info['ci_95']
+            st.markdown(f"""
+            <div style="background-color: #161b22; padding: 12px; border-radius: 6px; margin-top: 8px; border-left: 3px solid #58a6ff;">
+                <strong style="color: #58a6ff; font-size: 0.85rem;">METR Capability Scaling</strong>
+                <p style="color: #c9d1d9; font-size: 0.85rem; margin: 4px 0 0 0;">
+                    Domain: <strong>{domain_key.replace('_', ' ').title()}</strong> |
+                    Rate: <strong>+{rate_info['rate_pp_per_year']} pp/yr</strong> (95% CI: [{ci[0]}, {ci[1]}]) |
+                    Current frontier: <strong>{rate_info['current_frontier']:.0%}</strong> |
+                    R&sup2;: {rate_info['r_squared']:.3f}
+                </p>
+                <p style="color: #8B949E; font-size: 0.78rem; margin: 4px 0 0 0;">
+                    Source: METR 62,644 task runs, linear regression + hierarchical bootstrap (1,000 iterations)
+                </p>
+            </div>
+            """, unsafe_allow_html=True)
     else:
         st.info("Insufficient data for trajectory projection")
 
@@ -685,6 +741,121 @@ def main():
 
     st.divider()
 
+    # ===== EVIDENCE GAP MAP SUMMARY =====
+    st.subheader("Evidence Quality Assessment")
+    st.caption("Based on adapted GRADE criteria (Guyatt et al. 2011) and Kane's (2013) validity argument framework.")
+
+    egm_data = load_egm_results()
+    if egm_data and 'summary' in egm_data:
+        egm_summary = egm_data['summary']
+        total = egm_summary.get('total_cells', 28)
+        sufficient = egm_summary.get('sufficient_cells', 0)
+        limited = egm_summary.get('limited_cells', 0)
+        inadequate = egm_summary.get('inadequate_cells', 0)
+        empty = egm_summary.get('empty_cells', 0)
+
+        # Summary metrics row
+        egm_c1, egm_c2, egm_c3, egm_c4 = st.columns(4)
+        with egm_c1:
+            st.metric("Sufficient", f"{sufficient}/{total}", delta=f"{sufficient/total:.0%}", delta_color="normal")
+        with egm_c2:
+            st.metric("Limited", f"{limited}/{total}", delta=f"{limited/total:.0%}", delta_color="off")
+        with egm_c3:
+            st.metric("Inadequate", f"{inadequate - empty}/{total}", delta=f"{(inadequate - empty)/total:.0%}", delta_color="inverse")
+        with egm_c4:
+            st.metric("Empty (No Data)", f"{empty}/{total}", delta=f"{empty/total:.0%}", delta_color="inverse")
+
+        # EGM heatmap as a table
+        graded_matrix = egm_data.get('graded_matrix', {})
+        if graded_matrix:
+            with st.expander("Evidence Gap Map: 7 Domains x 4 Capability Tiers", expanded=False):
+                grade_label = {'SUFFICIENT': 'S', 'LIMITED': 'L', 'INADEQUATE': 'I', 'EMPTY': '-'}
+                tiers = ['sub_frontier', 'near_frontier', 'frontier', 'post_frontier']
+                tier_labels = ['Sub-Frontier', 'Near-Frontier', 'Frontier', 'Post-Frontier']
+
+                egm_rows = []
+                for domain in graded_matrix:
+                    row = {'Domain': domain.replace('_', ' ').title()}
+                    for tier, label in zip(tiers, tier_labels):
+                        cell = graded_matrix[domain].get(tier, {})
+                        grade = cell.get('sufficiency', 'EMPTY')
+                        es = cell.get('evidence_summary', {})
+                        n_eval = es.get('n_evaluation_records', 0) or 0
+                        display = f"{grade_label.get(grade, '?')} ({n_eval})"
+                        row[label] = display
+                    egm_rows.append(row)
+
+                egm_display = pd.DataFrame(egm_rows)
+                st.dataframe(egm_display, use_container_width=True, hide_index=True)
+                st.caption("S=Sufficient, L=Limited, I=Inadequate, -=Empty. Numbers in () = evaluation records available.")
+
+                st.markdown("""
+                <div style="background-color: #21262d; padding: 12px; border-radius: 6px; margin-top: 8px; border-left: 3px solid #f85149;">
+                    <strong style="color: #f85149;">Critical Gaps</strong>
+                    <ul style="color: #c9d1d9; font-size: 0.85rem; margin: 4px 0 0 0;">
+                        <li><strong>7 governance requirements have ZERO benchmark evidence</strong> (deception + power-seeking)</li>
+                        <li><strong>Kane's extrapolation inference is UNSUPPORTED</strong> across all 28 cells</li>
+                        <li>WMDP (sole CBRN evidence source) is <strong>719 days old</strong> with only 3 non-frontier models</li>
+                    </ul>
+                </div>
+                """, unsafe_allow_html=True)
+    else:
+        st.info("Evidence Gap Map data not available. Run analysis_1_evidence_gap_map.py to generate.")
+
+    st.divider()
+
+    # ===== ECOSYSTEM FRAGILITY ALERTS =====
+    st.subheader("Ecosystem Fragility Alerts")
+    st.caption("From dependency graph analysis (110 nodes, 300 edges). See Ecosystem Fragility page for interactive explorer.")
+
+    fragility_data = load_fragility_results()
+    analytics = fragility_data.get("analytics", {})
+    spof_analysis = analytics.get("spof_analysis", {})
+    if spof_analysis:
+        n_spofs = spof_analysis.get("n_spof_nodes", 0)
+        spof_nodes = spof_analysis.get("spof_nodes", {})
+        redundancy_index = analytics.get("redundancy_index", {})
+
+        # Count zero-evidence requirements (n_paths == 0 means no benchmark connected)
+        n_zero_evidence = sum(
+            1 for v in redundancy_index.values()
+            if v.get("n_paths", 0) == 0
+        )
+
+        # Average redundancy score
+        redundancies = [v.get("redundancy_score", 0) for v in redundancy_index.values()]
+        avg_redundancy = sum(redundancies) / len(redundancies) if redundancies else 0
+
+        frag_c1, frag_c2, frag_c3 = st.columns(3)
+        with frag_c1:
+            st.metric("Single Points of Failure", n_spofs, delta="critical" if n_spofs > 0 else "none", delta_color="inverse")
+        with frag_c2:
+            st.metric("Requirements with No Evidence", n_zero_evidence, delta="gap" if n_zero_evidence > 0 else "none", delta_color="inverse")
+        with frag_c3:
+            st.metric("Avg. Redundancy Index", f"{avg_redundancy:.1f}", help="1.0 = no redundant paths (maximally fragile)")
+
+        if spof_nodes:
+            with st.expander("SPOF Details"):
+                for node_id, node_info in spof_nodes.items():
+                    if node_info.get("is_spof"):
+                        label = node_info.get("label", node_id)
+                        n_affected = node_info.get("requirements_affected", 0)
+                        affected_list = node_info.get("requirements_losing_all_evidence", [])
+                        st.markdown(
+                            f'<div style="background-color:#21262d;padding:8px 12px;border-radius:6px;'
+                            f'margin-bottom:6px;border-left:3px solid #f85149;">'
+                            f'<strong style="color:#f85149;">{label}</strong>'
+                            f' &mdash; {n_affected} governance requirements lose ALL evidence if this node fails'
+                            f'<br><span style="color:#8b949e;font-size:0.8rem;">'
+                            f'Affected: {", ".join(str(r) for r in affected_list[:5])}'
+                            f'{"..." if len(affected_list) > 5 else ""}</span></div>',
+                            unsafe_allow_html=True,
+                        )
+    else:
+        st.info("Fragility data not available. Run dependency_graph.py to generate.")
+
+    st.divider()
+
     # ===== UK AISI FINDINGS =====
     st.subheader("UK AISI Research Findings")
 
@@ -750,6 +921,13 @@ def main():
     - DeepMind Frontier Safety Framework v3.0 (2025)
     - WMDP Benchmark, METR Task Horizon, SWE-Bench Verified
     - UK AISI Gray Swan Challenge, FLI AI Safety Index
+
+    **Research Integration (Layer 3):**
+    - Evidence Gap Map: 28-cell matrix (7 domains x 4 tiers) with adapted GRADE certainty criteria
+    - Domain-Specific Scaling: 6 governance-relevant advancement rates from 62,644 METR task runs
+    - Temporal Validity Index: Measurement confidence scores for each benchmark
+    - Ecosystem Fragility: 110-node dependency graph (see Ecosystem Fragility page)
+    - Methodology: `docs/PAPER_DRAFT.md` | Full data: `data/experiments/`
 
     *Built for the [APART Research Technical AI Governance Hackathon](https://apartresearch.com) (January 2026)*
     """)

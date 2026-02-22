@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    
+    <meta charset="utf-8">
+    <meta content="ie=edge" http-equiv="x-ua-compatible">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+
+    
+
+<title>404 - METR</title>
+
+  <script type="application/ld+json">
+    {
+      "@context" : "https://schema.org",
+      "@type" : "WebSite",
+      "name" : "METR",
+      "url" : "https://metr.org/"
+    }
+  </script>
+
+
+
+
+  <meta property="og:title" content="404"/>
+  <meta property="twitter:title" content="404"/>
+
+
+
+  <meta property="og:type" content="website">
+
+
+
+
+
+  <meta property="og:image" content="https://metr.org/assets/images/logo/logo.png">
+  <meta property="twitter:image" content="https://metr.org/assets/images/logo/logo.png">
+
+
+
+  <meta property="twitter:card" name="twitter:card" content="summary_large_image">
+
+
+
+
+
+
+
+
+    
+      <link rel="icon" href="/assets/images/favicon/favicon.png">
+    
+    <link
+      rel="stylesheet"
+      href="/assets/css/littlefoot.css"
+    />
+    <link href="/assets/css/main.css?v=1771064551" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600;700&family=Instrument+Sans:ital,wght@0,400..700;1,300..700&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cabin+Sketch&display=swap" rel="stylesheet">
+    <script src="/assets/js/tocbot.js"></script>
+    <link rel="preload" href="/assets/js/substackapi_widget.js" as="script">
+
+    
+
+    
+  <script>
+    if (window.location.hostname === 'evals.alignment.org') {
+      window.location.href = 'http://metr.org' + window.location.pathname;
+    }
+  </script>
+</head>
+
+<body class="page  page-projects 404-html-page">
+
+<div id="wrapper" class="wrapper">
+  <div>
+    <style>
+  .menu-main-mobile {
+    visibility: hidden;
+  }
+</style>
+<div class="menu-main-mobile " id="menu-main-mobile">
+  
+  <div class="menu-main-mobile-top">
+    <div id="close-overlay" class="menu-main-close">
+      <div class="hamburger"></div>
+    </div>
+  </div>
+
+  <div class="menu-main-mobile-center">
+    
+      <ul class="menu">
+        
+          <li class="menu-item-research ">
+            <a href="/research">Research</a>
+          </li>
+        
+          <li class="menu-item-notes ">
+            <a href="/notes">Notes</a>
+          </li>
+        
+          <li class="menu-item-updates ">
+            <a href="/blog">Updates</a>
+          </li>
+        
+          <li class="menu-item-about ">
+            <a href="/about">About</a>
+          </li>
+        
+          <li class="menu-item-donate ">
+            <a href="/donate">Donate</a>
+          </li>
+        
+          <li class="menu-item-careers ">
+            <a href="/careers">Careers</a>
+          </li>
+        
+
+        
+        <li class=" menu-mobile-search">
+          <a href="/search">
+            Search
+            <svg width="24px" height="24px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M15.7955 15.8111L21 21M18 10.5C18 14.6421 14.6421 18 10.5 18C6.35786 18 3 14.6421 3 10.5C3 6.35786 6.35786 3 10.5 3C14.6421 3 18 6.35786 18 10.5Z" stroke="#fdfcf9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    
+  </div>
+
+  <div class="menu-main-mobile-bottom">
+    
+      
+
+
+    
+    
+  </div>
+
+</div>
+
+
+    <div class="nav-container ">
+  <div class="container-xxl metr-gutter d-flex">
+    <style>
+  .logo-slideable-text {
+    opacity: 0;
+  }
+</style>
+<div class="logos">
+  <div class="logo logo-desktop">
+    <div class="logo-image">
+      <a href="/">
+        
+        
+        <img height="34" alt="METR Logo" src="/assets/images/logo/logo.svg" class="logo-slideable-image " />
+        <!--<div height="28px" alt="METR Logo text"
+          class="logo-slideable-text">
+          &nbsp;
+        </div> -->
+      </a>
+    </div>
+  </div>
+</div>
+
+    <div class="menu-main">
+  <ul>
+    
+      
+        
+        
+        <li class="  ">
+          <a href="/research">Research</a>
+        </li>
+      
+    
+      
+        
+        
+        <li class="  ">
+          <a href="/notes">Notes</a>
+        </li>
+      
+    
+      
+        
+        
+        <li class="  ">
+          <a href="/blog">Updates</a>
+        </li>
+      
+    
+      
+        
+        
+        <li class="  ">
+          <a href="/about">About</a>
+        </li>
+      
+    
+      
+        
+        
+        <li class="  ">
+          <a href="/donate">Donate</a>
+        </li>
+      
+    
+      
+        
+        
+        <li class="  ">
+          <a href="/careers">Careers</a>
+        </li>
+      
+    
+
+    
+    <li class="menu-item-dropdown menu-item-search ">
+      <div class="searchbar-container">
+        <a href="#" class="search-trigger">
+          <svg width="24px" height="24px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15.7955 15.8111L21 21M18 10.5C18 14.6421 14.6421 18 10.5 18C6.35786 18 3 14.6421 3 10.5C3 6.35786 6.35786 3 10.5 3C14.6421 3 18 6.35786 18 10.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <form role="search" action="/search" class="search-form search-form-top-bar">
+          <div>
+            <input name="q" type="text" placeholder="Search..." maxlength="240" value="">
+          </div>
+        </form>
+      </div>
+    </li>
+  </ul>
+</div>
+
+    
+    <div class="hamburger-trigger" id="toggle-menu-main-mobile">
+  <button class="hamburger">Menu</button>
+</div>
+  </div>
+</div>
+
+
+
+
+  <div class="header">
+    <div class="header-title ">404</div>
+    <div class="header-subtitle"><span class="header-text "></span></div>
+    <div class="container-xxl">
+      
+    </div>
+  </div>
+
+
+
+
+    <div class="section section-content pb-0 404-html-page ">
+  <div class="container-xxl metr-gutter">
+    
+
+    <div class="content">
+      <nav class="toc-sidebar">
+        <div class="toc-container"></div>
+      </nav>
+      <h1>Page not found</h1>
+
+    </div>
+  </div>
+</div>
+
+  </div>
+  <div class="footer-container">
+    <footer class="footer">
+  <div class="container-xxl metr-gutter">
+    <div class="row footer-bottom-section">
+      <div class="col-12 col-lg-5">
+        <div class="logo-image mb-2">
+          <a href="/">
+            <img height="34" alt="METR Logo" src="/assets/images/gen/home/evals-logo-slideable.svg" class="logo-slideable-image ">
+          </a>
+        </div>
+        <p>METR (pronounced 'meter') is a research nonprofit that scientifically measures whether and when AI systems might threaten catastrophic harm to society.</p>
+        <div id="custom-substack-embed"></div>
+        <script>
+          window.CustomSubstackWidget = {
+            substackUrl: "metr.substack.com",
+            placeholder: "Join our newsletter",
+            buttonText: "Subscribe",
+            theme: "custom",
+            colors: {
+              primary: "var(--color-bg-alt4)",
+              input: "#FFFFFF",
+              email: "#353535",
+              text: "#000000",
+            }
+          };
+        </script>
+        <script src="/assets/js/substackapi_widget.js"></script>
+      </div>
+      <div class="col-12 col-lg-6 offset-lg-1 mt-4">
+        <div class="row">
+          <div class="col-12 col-sm-4 mb-4">
+            <h4>Research</h4>
+            <ul>
+              <li><a href="/research">Research</a></li>
+              <li><a href="/notes">Notes</a></li>
+              <li><a href="/blog">Updates</a></li>
+            </ul>
+          </div>
+          <div class="col-12 col-sm-4 mb-4">
+            <h4>Follow METR</h4>
+            <ul>
+              <li><a href="https://metr.substack.com">
+              <svg class="social-icon" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" height="1em" width="1em">
+                <title>Substack</title>
+                <path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z" fill="#666" stroke-width="1"></path>
+              </svg>
+              Substack</a></li>
+              <li><a href="https://x.com/METR_Evals">
+                <svg class="social-icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none">
+                  <title>twitter</title><path d="M14.094 10.317 22.28 1H20.34l-7.11 8.088L7.557 1H1.01l8.583 12.231L1.01 23H2.95l7.503-8.543L16.446 23h6.546M3.649 2.432h2.978L20.34 21.639h-2.98" fill="currentColor"></path>
+                </svg> X (Twitter)</a></li>
+              <li><a href="https://www.linkedin.com/company/metr-evals/">
+                <svg class="social-icon" height="1em" width="1em" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+                  viewBox="0 0 382 382" xml:space="preserve">
+                <path style="fill:#0077B7;" d="M347.445,0H34.555C15.471,0,0,15.471,0,34.555v312.889C0,366.529,15.471,382,34.555,382h312.889
+                  C366.529,382,382,366.529,382,347.444V34.555C382,15.471,366.529,0,347.445,0z M118.207,329.844c0,5.554-4.502,10.056-10.056,10.056
+                  H65.345c-5.554,0-10.056-4.502-10.056-10.056V150.403c0-5.554,4.502-10.056,10.056-10.056h42.806
+                  c5.554,0,10.056,4.502,10.056,10.056V329.844z M86.748,123.432c-22.459,0-40.666-18.207-40.666-40.666S64.289,42.1,86.748,42.1
+                  s40.666,18.207,40.666,40.666S109.208,123.432,86.748,123.432z M341.91,330.654c0,5.106-4.14,9.246-9.246,9.246H286.73
+                  c-5.106,0-9.246-4.14-9.246-9.246v-84.168c0-12.556,3.683-55.021-32.813-55.021c-28.309,0-34.051,29.066-35.204,42.11v97.079
+                  c0,5.106-4.139,9.246-9.246,9.246h-44.426c-5.106,0-9.246-4.14-9.246-9.246V149.593c0-5.106,4.14-9.246,9.246-9.246h44.426
+                  c5.106,0,9.246,4.14,9.246,9.246v15.655c10.497-15.753,26.097-27.912,59.312-27.912c73.552,0,73.131,68.716,73.131,106.472
+                  L341.91,330.654L341.91,330.654z"/>
+                </svg>
+              LinkedIn</a></li>
+              <li><a href="https://github.com/METR/">
+                <svg class="social-icon" width="1em" height="1em" viewBox="0 0 98 96" xmlns="http://www.w3.org/2000/svg">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M48.854 0C21.839 0 0 22 0 49.217c0 21.756 13.993 40.172 33.405 46.69 2.427.49 3.316-1.059 3.316-2.362 0-1.141-.08-5.052-.08-9.127-13.59 2.934-16.42-5.867-16.42-5.867-2.184-5.704-5.42-7.17-5.42-7.17-4.448-3.015.324-3.015.324-3.015 4.934.326 7.523 5.052 7.523 5.052 4.367 7.496 11.404 5.378 14.235 4.074.404-3.178 1.699-5.378 3.074-6.6-10.839-1.141-22.243-5.378-22.243-24.283 0-5.378 1.94-9.778 5.014-13.2-.485-1.222-2.184-6.275.486-13.038 0 0 4.125-1.304 13.426 5.052a46.97 46.97 0 0 1 12.214-1.63c4.125 0 8.33.571 12.213 1.63 9.302-6.356 13.427-5.052 13.427-5.052 2.67 6.763.97 11.816.485 13.038 3.155 3.422 5.015 7.822 5.015 13.2 0 18.905-11.404 23.06-22.324 24.283 1.78 1.548 3.316 4.481 3.316 9.126 0 6.6-.08 11.897-.08 13.526 0 1.304.89 2.853 3.316 2.364 19.412-6.52 33.405-24.935 33.405-46.691C97.707 22 75.788 0 48.854 0z" fill="#666"></path>
+                </svg>
+                GitHub</a></li>
+            </ul>
+          </div>
+          <div class="col-12 col-sm-4 mb-4">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="/about">About Us</a></li>
+              <li><a href="/careers">Careers</a></li>
+              <li><a href="/donate">Donate</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-copyright">
+        © 2026 METR. All rights reserved.
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+    
+  </div>
+</div>
+<script src="/assets/js/scripts.js"></script>
+
+
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MMLYWX6QCN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-MMLYWX6QCN');
+</script>
+
+
+
+
+
+<script>
+  document.addEventListener("DOMContentLoaded", function(event) {
+    addIdsToHeaders();
+
+    const postContent = document.querySelector(".content");
+    if (!postContent) return;
+    const headings = postContent.querySelectorAll('h1, h2, h3, h4, h5').length;
+    if (headings >= 4) {
+      const tocSidebar = document.querySelector('.toc-sidebar');
+      if (tocSidebar) {
+        tocSidebar.classList.add('display-toc');
+      }
+      tocbot.init({
+        // Where to render the table of contents.
+        tocSelector: '.toc-container',
+        // Where to grab the headings to build the table of contents.
+        contentSelector: '.content',
+        // Which headings to grab inside of the contentSelector element.
+        headingSelector: 'h1, h2, h3, h4, h5',
+        // Ensure correct positioning
+        hasInnerContainers: true,
+        ignoreSelector: '.hoverover *',
+        scrollSmoothOffset: -72,
+        collapseDepth: 6,
+        disableTocScrollSync: false,
+        positionFixedSelector: '.toc-sidebar',
+        positionFixedClass: 'is-position-fixed',
+        fixedSidebarOffset: 440,
+        onClick: function(e) {
+          const headerId = e.target.getAttribute('href').replace('#', '');
+          openContentByHeaderId(headerId);
+        }
+      });
+
+      // Make TOC sidebar stop before the featured research section
+      function handleTocSidebarPosition() {
+        const tocSidebar = document.querySelector('.toc-sidebar');
+        const featuredResearch = document.querySelector('.featured-research-section');
+        const content = document.querySelector('.content');
+
+        if (!tocSidebar || !featuredResearch || !content) return;
+
+        const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+        const sidebarHeight = tocSidebar.offsetHeight;
+        const featuredResearchTop = featuredResearch.getBoundingClientRect().top + scrollTop;
+        const contentTop = content.getBoundingClientRect().top + scrollTop;
+
+        // The point where the sidebar bottom would hit the featured research section
+        const stopPoint = featuredResearchTop - sidebarHeight - 160;
+
+        if (scrollTop > stopPoint && tocSidebar.classList.contains('is-position-fixed')) {
+          // Switch to absolute positioning, anchored at the stop point
+          tocSidebar.classList.add('is-stopped');
+          tocSidebar.style.top = (stopPoint - contentTop + 70) + 'px'; // 70px matches the original top offset
+        } else {
+          tocSidebar.classList.remove('is-stopped');
+          tocSidebar.style.top = '';
+        }
+      }
+
+      window.addEventListener('scroll', handleTocSidebarPosition);
+      window.addEventListener('resize', handleTocSidebarPosition);
+
+      // Make TOC fade when overlapping with tables, images, or figures
+      function handleTocOverlap() {
+        const tocSidebar = document.querySelector('.toc-sidebar');
+        if (!tocSidebar) return;
+        const isVisible = tocSidebar.offsetWidth > 0 || tocSidebar.offsetHeight > 0;
+        if (!isVisible) return;
+
+        const tocRect = tocSidebar.getBoundingClientRect();
+        const content = document.querySelector('.content');
+        if (!content) return;
+
+        const elements = content.querySelectorAll('table, img, figure');
+        let isOverlapping = false;
+
+        for (const el of elements) {
+          const elRect = el.getBoundingClientRect();
+          const horizontalOverlap = elRect.left < tocRect.right && elRect.right > tocRect.left;
+          const verticalOverlap = elRect.top < tocRect.bottom && elRect.bottom > tocRect.top;
+
+          if (horizontalOverlap && verticalOverlap) {
+            isOverlapping = true;
+            break;
+          }
+        }
+
+        if (isOverlapping) {
+          tocSidebar.classList.add('toc-faded');
+        } else {
+          tocSidebar.classList.remove('toc-faded');
+        }
+      }
+
+      window.addEventListener('scroll', handleTocOverlap);
+      window.addEventListener('resize', handleTocOverlap);
+
+      handleTocOverlap();
+
+      
+        function adjustMainMargin() {
+          // For browsers that don't support the :has selector:
+          if (window.innerWidth >= 992 && window.innerWidth <= 1470 && document.querySelector('.toc-list')) {
+            if (window.innerWidth > 1220) {
+              document.querySelector('.content').style.margin = '0 -8rem 0 10rem';
+            } else {
+              document.querySelector('.content').style.margin = '0 -8rem 0 8rem';
+            }
+          } else {
+            document.querySelector('.content').style.margin = '0 auto';
+          }
+        }
+
+        window.addEventListener("resize", function(event) {
+          adjustMainMargin();
+        });
+
+        adjustMainMargin();
+      
+
+      window.setTimeout(() => {
+        /* Solves a bug where the TOC links don't land on the right place
+        https://github.com/tscanlin/tocbot/issues/254 */
+        tocbot.refresh();
+      }, 100);
+    }
+  });
+</script>
+
+
+<script type="application/javascript">
+  document.addEventListener('DOMContentLoaded', () => {
+    littlefoot.littlefoot({
+      activateOnHover: true,
+      dismissOnUnhover: true,
+      activateCallback: function(tooltip, button) {
+        const match = button.id.match(/lf-fnref:(\d+):?\d*/);
+        if (match) {
+          const downLink = tooltip.querySelector('.littlefoot__content .a-fn-ref-raw');
+          // move it inside the tag before it (i.e., the paragraph tag)
+          if (downLink) {
+            downLink.setAttribute('href', `#fn:${match[1]}`);
+            const content = tooltip.querySelector('.littlefoot__content');
+            const tags = content.children;
+            if (tags.length > 0) {
+              // find the last tag that isn't this link itself
+              let lastTag = tags[tags.length - 1];
+              if (lastTag === downLink) {
+                lastTag = tags[tags.length - 2];
+              }
+              lastTag.appendChild(downLink);
+            }
+          }
+        }
+      },
+      buttonTemplate: `<button
+        aria-label="Footnote <% number %>"
+        class="littlefoot__button"
+        id="<% reference %>"
+        />
+        <span class="fn-ref-raw">[<% reference %>]</span>
+      </button>`,
+      contentTemplate: `<aside
+          alt="Footnote <% number %>"
+          class="littlefoot__popover"
+          id="fncontent:<% id %>"
+        >
+          <div class="littlefoot__wrapper">
+            <div class="littlefoot__content">
+              <% content %>
+              <a data-footnote-ref="<% reference %>" class="a-fn-ref-raw"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" style="height: 1rem">
+                <path d="M297.4 566.6C309.9 579.1 330.2 579.1 342.7 566.6L502.7 406.6C515.2 394.1 515.2 373.8 502.7 361.3C490.2 348.8 469.9 348.8 457.4 361.3L352 466.7L352 96C352 78.3 337.7 64 320 64C302.3 64 288 78.3 288 96L288 466.7L182.6 361.3C170.1 348.8 149.8 348.8 137.3 361.3C124.8 373.8 124.8 394.1 137.3 406.6L297.3 566.6z"/>
+              </svg></a>
+            </div>
+          </div>
+          <div class="littlefoot__tooltip"></div>
+        </aside>`
+    });
+    // Down arrow from: Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc. */
+    transformFootnoteReferences();
+    markLastFootnotesInGroupsByParagraph();
+    wrapFootnotesPrecedingCommasInNoWrapSpans();
+    addSpacesBetweenFootnotes();
+    scrollDownToFootnotesOnClick();
+  });
+</script>
+
+
+
+</body>
+</html>

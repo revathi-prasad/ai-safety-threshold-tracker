@@ -1,0 +1,555 @@
+{
+  "experiment": "Experiment 1: IRT-Inspired Analysis of AI Benchmarks",
+  "date": "2026-02-18T18:41:41.469146",
+  "data_source": "/Users/revathiprasad/Downloads/APART Sprints/red-lines-tracker-submission/data/raw/epoch_ai_benchmark_runs.csv",
+  "method": "Cross-benchmark correlation + PCA latent ability + residual analysis + rank reordering",
+  "note": "Adapted IRT concepts to aggregate benchmark scores (not individual items)",
+  "data": {
+    "total_models": 113,
+    "benchmarks": [
+      "Chess Puzzles",
+      "FrontierMath-2025-02-28-Private",
+      "FrontierMath-2025-02-28-Public",
+      "FrontierMath-Tier-4-2025-07-01-Private",
+      "FrontierMath-Tier-4-2025-07-01-Public",
+      "GPQA diamond",
+      "MATH level 5",
+      "OTIS Mock AIME 2024-2025",
+      "SWE-Bench verified",
+      "SimpleQA Verified"
+    ]
+  },
+  "rank_correlations": [
+    {
+      "benchmark_a": "MATH level 5",
+      "benchmark_b": "OTIS Mock AIME 2024-2025",
+      "rho": 0.9818556790922471,
+      "n_shared": 68
+    },
+    {
+      "benchmark_a": "GPQA diamond",
+      "benchmark_b": "OTIS Mock AIME 2024-2025",
+      "rho": 0.9593708615143867,
+      "n_shared": 88
+    },
+    {
+      "benchmark_a": "GPQA diamond",
+      "benchmark_b": "MATH level 5",
+      "rho": 0.940407789483726,
+      "n_shared": 88
+    },
+    {
+      "benchmark_a": "FrontierMath-2025-02-28-Private",
+      "benchmark_b": "OTIS Mock AIME 2024-2025",
+      "rho": 0.9358601153509156,
+      "n_shared": 47
+    },
+    {
+      "benchmark_a": "FrontierMath-2025-02-28-Private",
+      "benchmark_b": "MATH level 5",
+      "rho": 0.9065215927405725,
+      "n_shared": 32
+    },
+    {
+      "benchmark_a": "FrontierMath-2025-02-28-Private",
+      "benchmark_b": "GPQA diamond",
+      "rho": 0.8926435433574696,
+      "n_shared": 46
+    },
+    {
+      "benchmark_a": "FrontierMath-Tier-4-2025-07-01-Private",
+      "benchmark_b": "MATH level 5",
+      "rho": 0.8676665700538074,
+      "n_shared": 14
+    },
+    {
+      "benchmark_a": "FrontierMath-2025-02-28-Private",
+      "benchmark_b": "FrontierMath-2025-02-28-Public",
+      "rho": 0.8115681897487121,
+      "n_shared": 42
+    },
+    {
+      "benchmark_a": "FrontierMath-2025-02-28-Public",
+      "benchmark_b": "OTIS Mock AIME 2024-2025",
+      "rho": 0.8051340897333434,
+      "n_shared": 43
+    },
+    {
+      "benchmark_a": "FrontierMath-2025-02-28-Private",
+      "benchmark_b": "FrontierMath-Tier-4-2025-07-01-Private",
+      "rho": 0.7858396963738031,
+      "n_shared": 31
+    },
+    {
+      "benchmark_a": "FrontierMath-2025-02-28-Public",
+      "benchmark_b": "FrontierMath-Tier-4-2025-07-01-Private",
+      "rho": 0.7215190941290683,
+      "n_shared": 25
+    },
+    {
+      "benchmark_a": "FrontierMath-2025-02-28-Public",
+      "benchmark_b": "GPQA diamond",
+      "rho": 0.7147699264362379,
+      "n_shared": 45
+    },
+    {
+      "benchmark_a": "FrontierMath-Tier-4-2025-07-01-Private",
+      "benchmark_b": "OTIS Mock AIME 2024-2025",
+      "rho": 0.660911962579774,
+      "n_shared": 29
+    },
+    {
+      "benchmark_a": "Chess Puzzles",
+      "benchmark_b": "FrontierMath-2025-02-28-Private",
+      "rho": 0.6443107423065908,
+      "n_shared": 17
+    },
+    {
+      "benchmark_a": "FrontierMath-2025-02-28-Public",
+      "benchmark_b": "SimpleQA Verified",
+      "rho": 0.6370257782584932,
+      "n_shared": 18
+    },
+    {
+      "benchmark_a": "FrontierMath-2025-02-28-Public",
+      "benchmark_b": "MATH level 5",
+      "rho": 0.6327742758369421,
+      "n_shared": 35
+    },
+    {
+      "benchmark_a": "FrontierMath-Tier-4-2025-07-01-Private",
+      "benchmark_b": "GPQA diamond",
+      "rho": 0.6077391265838391,
+      "n_shared": 28
+    },
+    {
+      "benchmark_a": "GPQA diamond",
+      "benchmark_b": "SimpleQA Verified",
+      "rho": 0.6013675213675214,
+      "n_shared": 26
+    },
+    {
+      "benchmark_a": "GPQA diamond",
+      "benchmark_b": "SWE-Bench verified",
+      "rho": 0.5627030539311241,
+      "n_shared": 21
+    },
+    {
+      "benchmark_a": "Chess Puzzles",
+      "benchmark_b": "FrontierMath-2025-02-28-Public",
+      "rho": 0.5556126608049636,
+      "n_shared": 12
+    },
+    {
+      "benchmark_a": "MATH level 5",
+      "benchmark_b": "SimpleQA Verified",
+      "rho": 0.5363636363636364,
+      "n_shared": 11
+    },
+    {
+      "benchmark_a": "FrontierMath-2025-02-28-Private",
+      "benchmark_b": "SWE-Bench verified",
+      "rho": 0.5244730402615113,
+      "n_shared": 20
+    },
+    {
+      "benchmark_a": "Chess Puzzles",
+      "benchmark_b": "OTIS Mock AIME 2024-2025",
+      "rho": 0.5127785148098012,
+      "n_shared": 19
+    },
+    {
+      "benchmark_a": "FrontierMath-2025-02-28-Private",
+      "benchmark_b": "SimpleQA Verified",
+      "rho": 0.5090190419788589,
+      "n_shared": 23
+    },
+    {
+      "benchmark_a": "Chess Puzzles",
+      "benchmark_b": "FrontierMath-Tier-4-2025-07-01-Private",
+      "rho": 0.4872298146256537,
+      "n_shared": 17
+    },
+    {
+      "benchmark_a": "OTIS Mock AIME 2024-2025",
+      "benchmark_b": "SWE-Bench verified",
+      "rho": 0.4821312540610786,
+      "n_shared": 21
+    },
+    {
+      "benchmark_a": "MATH level 5",
+      "benchmark_b": "SWE-Bench verified",
+      "rho": 0.4663407625765354,
+      "n_shared": 20
+    },
+    {
+      "benchmark_a": "OTIS Mock AIME 2024-2025",
+      "benchmark_b": "SimpleQA Verified",
+      "rho": 0.4658799997525445,
+      "n_shared": 26
+    },
+    {
+      "benchmark_a": "Chess Puzzles",
+      "benchmark_b": "GPQA diamond",
+      "rho": 0.42800864506606795,
+      "n_shared": 19
+    },
+    {
+      "benchmark_a": "FrontierMath-Tier-4-2025-07-01-Private",
+      "benchmark_b": "SWE-Bench verified",
+      "rho": 0.31832892122797735,
+      "n_shared": 14
+    },
+    {
+      "benchmark_a": "Chess Puzzles",
+      "benchmark_b": "SimpleQA Verified",
+      "rho": 0.27254120147008215,
+      "n_shared": 18
+    },
+    {
+      "benchmark_a": "FrontierMath-Tier-4-2025-07-01-Private",
+      "benchmark_b": "SimpleQA Verified",
+      "rho": 0.23457619507515698,
+      "n_shared": 21
+    },
+    {
+      "benchmark_a": "FrontierMath-2025-02-28-Public",
+      "benchmark_b": "SWE-Bench verified",
+      "rho": 0.05663178136732697,
+      "n_shared": 20
+    }
+  ],
+  "pca": {
+    "explained_variance": [
+      0.5015955473822711,
+      0.23947668201291275,
+      0.07900533989269858,
+      0.04779736114082807,
+      0.03849097403293862
+    ],
+    "pc1_explained": 0.5015955473822711,
+    "pc2_explained": 0.23947668201291275,
+    "loadings": {
+      "Chess Puzzles": -0.035091323889716586,
+      "FrontierMath-2025-02-28-Private": -0.2266099597328914,
+      "FrontierMath-2025-02-28-Public": -0.19782157575396345,
+      "FrontierMath-Tier-4-2025-07-01-Private": -0.08105525837034,
+      "FrontierMath-Tier-4-2025-07-01-Public": 0.0,
+      "GPQA diamond": -0.6409344361958991,
+      "MATH level 5": -0.44037056306985434,
+      "OTIS Mock AIME 2024-2025": -0.5393610952375715,
+      "SWE-Bench verified": -0.0507524172568298,
+      "SimpleQA Verified": -0.059192999254654634
+    }
+  },
+  "extreme_residuals": [
+    {
+      "model": "GPT-5 Pro",
+      "benchmark": "FrontierMath-2025-02-28-Public",
+      "residual": 0.4994652984938751,
+      "direction": "overperforms"
+    },
+    {
+      "model": "Claude Opus 4.6",
+      "benchmark": "FrontierMath-2025-02-28-Public",
+      "residual": 0.4032523503715656,
+      "direction": "overperforms"
+    },
+    {
+      "model": "GPT-5",
+      "benchmark": "MATH level 5",
+      "residual": -0.3918111663598042,
+      "direction": "underperforms"
+    },
+    {
+      "model": "Qwen3-Max",
+      "benchmark": "SimpleQA Verified",
+      "residual": 0.32725691938564244,
+      "direction": "overperforms"
+    },
+    {
+      "model": "Grok-3 mini",
+      "benchmark": "SWE-Bench verified",
+      "residual": -0.30158075914765214,
+      "direction": "underperforms"
+    },
+    {
+      "model": "Gemini 2.5 Flash",
+      "benchmark": "OTIS Mock AIME 2024-2025",
+      "residual": 0.2996370051242072,
+      "direction": "overperforms"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "benchmark": "OTIS Mock AIME 2024-2025",
+      "residual": 0.24988793153874478,
+      "direction": "overperforms"
+    },
+    {
+      "model": "Gemini 2.5 Deep Think",
+      "benchmark": "FrontierMath-2025-02-28-Private",
+      "residual": 0.2201541623781307,
+      "direction": "overperforms"
+    },
+    {
+      "model": "GLM-4.7",
+      "benchmark": "OTIS Mock AIME 2024-2025",
+      "residual": 0.20981804316416752,
+      "direction": "overperforms"
+    },
+    {
+      "model": "Qwen3-235B-A22B (Jul 2025)",
+      "benchmark": "OTIS Mock AIME 2024-2025",
+      "residual": 0.20415989795688083,
+      "direction": "overperforms"
+    },
+    {
+      "model": "Claude Opus 4.6",
+      "benchmark": "Chess Puzzles",
+      "residual": -0.18103954635167321,
+      "direction": "underperforms"
+    },
+    {
+      "model": "Yi-34B",
+      "benchmark": "GPQA diamond",
+      "residual": -0.14704840181522502,
+      "direction": "underperforms"
+    },
+    {
+      "model": "GPT-5",
+      "benchmark": "GPQA diamond",
+      "residual": -0.14618428495028846,
+      "direction": "underperforms"
+    },
+    {
+      "model": "Mistral 7B",
+      "benchmark": "GPQA diamond",
+      "residual": -0.14172227590161687,
+      "direction": "underperforms"
+    },
+    {
+      "model": "GPT-5 mini",
+      "benchmark": "GPQA diamond",
+      "residual": -0.13045209579936157,
+      "direction": "underperforms"
+    },
+    {
+      "model": "GPT-5 Pro",
+      "benchmark": "FrontierMath-Tier-4-2025-07-01-Private",
+      "residual": 0.12557096478545654,
+      "direction": "overperforms"
+    },
+    {
+      "model": "DeepSeek-R1-Distill-Qwen-14B",
+      "benchmark": "GPQA diamond",
+      "residual": -0.12366550103818535,
+      "direction": "underperforms"
+    },
+    {
+      "model": "Claude Opus 4.6",
+      "benchmark": "FrontierMath-Tier-4-2025-07-01-Private",
+      "residual": 0.12133422928079307,
+      "direction": "overperforms"
+    }
+  ],
+  "discrimination": {
+    "Chess Puzzles": {
+      "n_models": 19,
+      "mean": 0.21433941997851771,
+      "std": 0.11874515204730147,
+      "min": 0.04,
+      "max": 0.49,
+      "range": 0.45,
+      "cv": 0.5540051944677408,
+      "iqr": 0.17377551020408166
+    },
+    "FrontierMath-2025-02-28-Private": {
+      "n_models": 49,
+      "mean": 0.11610688494264677,
+      "std": 0.12592742554316716,
+      "min": 0.0,
+      "max": 0.407,
+      "range": 0.407,
+      "cv": 1.0845818971490917,
+      "iqr": 0.1896551724137931
+    },
+    "FrontierMath-2025-02-28-Public": {
+      "n_models": 48,
+      "mean": 0.14791666666666667,
+      "std": 0.2509467887424381,
+      "min": 0.0,
+      "max": 0.9,
+      "range": 0.9,
+      "cv": 1.6965416703714125,
+      "iqr": 0.225
+    },
+    "FrontierMath-Tier-4-2025-07-01-Private": {
+      "n_models": 32,
+      "mean": 0.054076351950354616,
+      "std": 0.06191627662343637,
+      "min": 0.0,
+      "max": 0.229,
+      "range": 0.229,
+      "cv": 1.1449788010899715,
+      "iqr": 0.046875
+    },
+    "FrontierMath-Tier-4-2025-07-01-Public": {
+      "n_models": 26,
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "range": 0.0,
+      "cv": 0,
+      "iqr": 0.0
+    },
+    "GPQA diamond": {
+      "n_models": 108,
+      "mean": 0.5552936985410195,
+      "std": 0.20445548159387986,
+      "min": 0.14741161616161616,
+      "max": 0.9261363636363636,
+      "range": 0.7787247474747475,
+      "cv": 0.3681934121187884,
+      "iqr": 0.37152777777777773
+    },
+    "MATH level 5": {
+      "n_models": 88,
+      "mean": 0.5549942041218018,
+      "std": 0.31048406896201186,
+      "min": 0.032854984894259816,
+      "max": 0.9813066465256798,
+      "range": 0.9484516616314199,
+      "cv": 0.5594365970961951,
+      "iqr": 0.6012792673716012
+    },
+    "OTIS Mock AIME 2024-2025": {
+      "n_models": 89,
+      "mean": 0.38117861601569464,
+      "std": 0.3470002954871175,
+      "min": 0.0,
+      "max": 0.9611111111111111,
+      "range": 0.9611111111111111,
+      "cv": 0.9103351576071365,
+      "iqr": 0.6805555555555555
+    },
+    "SWE-Bench verified": {
+      "n_models": 21,
+      "mean": 0.4328351941979197,
+      "std": 0.15403838505563414,
+      "min": 0.152,
+      "max": 0.648,
+      "range": 0.496,
+      "cv": 0.3558823014405756,
+      "iqr": 0.27799999999999997
+    },
+    "SimpleQA Verified": {
+      "n_models": 26,
+      "mean": 0.3678667737089883,
+      "std": 0.1859126868568196,
+      "min": 0.059,
+      "max": 0.729,
+      "range": 0.6699999999999999,
+      "cv": 0.5053804804994192,
+      "iqr": 0.26125150300601196
+    }
+  },
+  "rank_reordering": {
+    "Chess Puzzles": {
+      "n_models": 19,
+      "n_reordered": 18,
+      "pct_reordered": 94.73684210526315,
+      "mean_rank_change": 8.263157894736842,
+      "max_rank_change": 17.0,
+      "kendall_tau": -0.4180017122750109,
+      "kendall_p": 0.013832804328629371
+    },
+    "FrontierMath-2025-02-28-Private": {
+      "n_models": 49,
+      "n_reordered": 48,
+      "pct_reordered": 97.95918367346938,
+      "mean_rank_change": 23.755102040816325,
+      "max_rank_change": 46.5,
+      "kendall_tau": -0.7683287144185166,
+      "kendall_p": 1.0096758385573166e-14
+    },
+    "FrontierMath-2025-02-28-Public": {
+      "n_models": 48,
+      "n_reordered": 48,
+      "pct_reordered": 100.0,
+      "mean_rank_change": 20.5,
+      "max_rank_change": 46.0,
+      "kendall_tau": -0.6197170020378678,
+      "kendall_p": 3.782298693810063e-08
+    },
+    "FrontierMath-Tier-4-2025-07-01-Private": {
+      "n_models": 32,
+      "n_reordered": 32,
+      "pct_reordered": 100.0,
+      "mean_rank_change": 13.8125,
+      "max_rank_change": 30.0,
+      "kendall_tau": -0.4709488946900682,
+      "kendall_p": 0.00031484086656420905
+    },
+    "FrontierMath-Tier-4-2025-07-01-Public": {
+      "n_models": 26,
+      "n_reordered": 26,
+      "pct_reordered": 100.0,
+      "mean_rank_change": 6.5,
+      "max_rank_change": 12.5,
+      "kendall_tau": NaN,
+      "kendall_p": NaN
+    },
+    "GPQA diamond": {
+      "n_models": 108,
+      "n_reordered": 108,
+      "pct_reordered": 100.0,
+      "mean_rank_change": 53.5,
+      "max_rank_change": 105.0,
+      "kendall_tau": -0.8183156166139948,
+      "kendall_p": 4.000104221200002e-36
+    },
+    "MATH level 5": {
+      "n_models": 88,
+      "n_reordered": 88,
+      "pct_reordered": 100.0,
+      "mean_rank_change": 43.68181818181818,
+      "max_rank_change": 87.0,
+      "kendall_tau": -0.8364681295715779,
+      "kendall_p": 8.26306008850976e-31
+    },
+    "OTIS Mock AIME 2024-2025": {
+      "n_models": 89,
+      "n_reordered": 88,
+      "pct_reordered": 98.87640449438202,
+      "mean_rank_change": 44.449438202247194,
+      "max_rank_change": 88.0,
+      "kendall_tau": -0.8712590303280173,
+      "kendall_p": 1.6204681371680998e-33
+    },
+    "SWE-Bench verified": {
+      "n_models": 21,
+      "n_reordered": 20,
+      "pct_reordered": 95.23809523809523,
+      "mean_rank_change": 8.857142857142858,
+      "max_rank_change": 18.0,
+      "kendall_tau": -0.29117028033189307,
+      "kendall_p": 0.06535052792417691
+    },
+    "SimpleQA Verified": {
+      "n_models": 26,
+      "n_reordered": 25,
+      "pct_reordered": 96.15384615384616,
+      "mean_rank_change": 10.923076923076923,
+      "max_rank_change": 24.0,
+      "kendall_tau": -0.37230769230769234,
+      "kendall_p": 0.007246760676529504
+    }
+  },
+  "summary": {
+    "average_rank_reordering_pct": 98.2964371665056,
+    "pc1_variance_explained": 0.5015955473822711,
+    "n_extreme_residuals": 18,
+    "key_finding": "Average rank reordering: 98.3% when using latent ability vs raw scores. PC1 explains 50.2% of variance across benchmarks. Found 18 extreme residuals (potential measurement anomalies)."
+  }
+}

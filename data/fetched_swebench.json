@@ -1,0 +1,13 @@
+{
+  "source_id": "swebench_leaderboard",
+  "status": "network_error",
+  "fetch_timestamp": "2026-02-07T16:47:15.813600",
+  "source_url": "https://www.swebench.com/",
+  "method": "scrape",
+  "record_count": 0,
+  "errors": [
+    "Network error: <urlopen error Tunnel connection failed: 403 Forbidden>"
+  ],
+  "warnings": [],
+  "data": []
+}

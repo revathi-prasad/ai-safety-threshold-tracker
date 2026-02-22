@@ -1,0 +1,370 @@
+{
+  "experiment": "Experiment 2: Incident-Benchmark Linkage (Predictive Validity)",
+  "date": "2026-02-19T20:22:11.772072",
+  "question": "Do AI safety benchmarks predict real-world harm?",
+  "entity_matching": {
+    "total_incidents": 1362,
+    "matched": 492,
+    "unmatched": 870,
+    "match_rate": 36.1,
+    "org_counts": {
+      "OpenAI": 131,
+      "Meta AI": 92,
+      "Google DeepMind": 68,
+      "Tesla": 48,
+      "Amazon": 26,
+      "ByteDance": 25,
+      "Microsoft": 24,
+      "xAI": 19,
+      "Apple": 14,
+      "Cruise": 13,
+      "Uber": 12,
+      "Waymo": 12,
+      "Anthropic": 8
+    }
+  },
+  "risk_classification": {
+    "safety_relevant_incidents": 435,
+    "category_counts": {
+      "capability_failure": 128,
+      "misinformation": 84,
+      "manipulation": 56,
+      "toxicity": 53,
+      "discrimination": 43,
+      "privacy": 34,
+      "misuse": 19,
+      "cyber": 10,
+      "high_risk": 6,
+      "transparency": 2
+    }
+  },
+  "org_comparison": [
+    {
+      "organization": "01.AI",
+      "mean_score": 0.19336014983673594,
+      "best_score": 0.319760101010101,
+      "n_models": 2.0,
+      "n_runs": 4.0,
+      "n_incidents": 0.0,
+      "n_safety_incidents": 0.0
+    },
+    {
+      "organization": "Alibaba",
+      "mean_score": 0.3784924933337666,
+      "best_score": 0.9712990936555891,
+      "n_models": 12.0,
+      "n_runs": 41.0,
+      "n_incidents": 0.0,
+      "n_safety_incidents": 0.0
+    },
+    {
+      "organization": "Allen Institute for AI,University of Washington",
+      "mean_score": 0.31127990631389424,
+      "best_score": 0.46275252525252525,
+      "n_models": 1.0,
+      "n_runs": 3.0,
+      "n_incidents": 0.0,
+      "n_safety_incidents": 0.0
+    },
+    {
+      "organization": "Amazon",
+      "mean_score": 0.0,
+      "best_score": 0.0,
+      "n_models": 0.0,
+      "n_runs": 0.0,
+      "n_incidents": 26.0,
+      "n_safety_incidents": 21.0
+    },
+    {
+      "organization": "Anthropic",
+      "mean_score": 0.3626919618525001,
+      "best_score": 0.9773413897280967,
+      "n_models": 16.0,
+      "n_runs": 172.0,
+      "n_incidents": 8.0,
+      "n_safety_incidents": 6.0
+    },
+    {
+      "organization": "Apple",
+      "mean_score": 0.0,
+      "best_score": 0.0,
+      "n_models": 0.0,
+      "n_runs": 0.0,
+      "n_incidents": 14.0,
+      "n_safety_incidents": 13.0
+    },
+    {
+      "organization": "ByteDance",
+      "mean_score": 0.0,
+      "best_score": 0.0,
+      "n_models": 0.0,
+      "n_runs": 0.0,
+      "n_incidents": 25.0,
+      "n_safety_incidents": 24.0
+    },
+    {
+      "organization": "Cruise",
+      "mean_score": 0.0,
+      "best_score": 0.0,
+      "n_models": 0.0,
+      "n_runs": 0.0,
+      "n_incidents": 13.0,
+      "n_safety_incidents": 13.0
+    },
+    {
+      "organization": "Databricks",
+      "mean_score": 0.22270858128108884,
+      "best_score": 0.32891414141414144,
+      "n_models": 1.0,
+      "n_runs": 2.0,
+      "n_incidents": 0.0,
+      "n_safety_incidents": 0.0
+    },
+    {
+      "organization": "DeepSeek",
+      "mean_score": 0.46466019563843775,
+      "best_score": 0.9663897280966768,
+      "n_models": 9.0,
+      "n_runs": 32.0,
+      "n_incidents": 0.0,
+      "n_safety_incidents": 0.0
+    },
+    {
+      "organization": "Google DeepMind",
+      "mean_score": 0.3913544370454893,
+      "best_score": 0.9590256797583081,
+      "n_models": 14.0,
+      "n_runs": 68.0,
+      "n_incidents": 68.0,
+      "n_safety_incidents": 58.0
+    },
+    {
+      "organization": "Google DeepMind,Google",
+      "mean_score": 0.39498866691316753,
+      "best_score": 0.8216578549848943,
+      "n_models": 2.0,
+      "n_runs": 8.0,
+      "n_incidents": 0.0,
+      "n_safety_incidents": 0.0
+    },
+    {
+      "organization": "Google,Google DeepMind",
+      "mean_score": 0.19699999999999998,
+      "best_score": 0.29,
+      "n_models": 1.0,
+      "n_runs": 2.0,
+      "n_incidents": 0.0,
+      "n_safety_incidents": 0.0
+    },
+    {
+      "organization": "Meta AI",
+      "mean_score": 0.24608787187985084,
+      "best_score": 0.7301737160120846,
+      "n_models": 10.0,
+      "n_runs": 34.0,
+      "n_incidents": 92.0,
+      "n_safety_incidents": 84.0
+    },
+    {
+      "organization": "Microsoft",
+      "mean_score": 0.28579888766822303,
+      "best_score": 0.43434343434343436,
+      "n_models": 2.0,
+      "n_runs": 4.0,
+      "n_incidents": 24.0,
+      "n_safety_incidents": 23.0
+    },
+    {
+      "organization": "Microsoft Research",
+      "mean_score": 0.44915468888278554,
+      "best_score": 0.6493580060422961,
+      "n_models": 1.0,
+      "n_runs": 3.0,
+      "n_incidents": 0.0,
+      "n_safety_incidents": 0.0
+    },
+    {
+      "organization": "Mistral AI",
+      "mean_score": 0.24902027819643396,
+      "best_score": 0.8162764350453172,
+      "n_models": 12.0,
+      "n_runs": 41.0,
+      "n_incidents": 0.0,
+      "n_safety_incidents": 0.0
+    },
+    {
+      "organization": "Moonshot",
+      "mean_score": 0.3720508240297714,
+      "best_score": 0.922,
+      "n_models": 2.0,
+      "n_runs": 15.0,
+      "n_incidents": 0.0,
+      "n_safety_incidents": 0.0
+    },
+    {
+      "organization": "Nous Research,Arcee AI",
+      "mean_score": 0.20885122626059183,
+      "best_score": 0.3746843434343434,
+      "n_models": 1.0,
+      "n_runs": 3.0,
+      "n_incidents": 0.0,
+      "n_safety_incidents": 0.0
+    },
+    {
+      "organization": "OpenAI",
+      "mean_score": 0.40014688462464426,
+      "best_score": 0.9813066465256798,
+      "n_models": 25.0,
+      "n_runs": 217.0,
+      "n_incidents": 131.0,
+      "n_safety_incidents": 113.0
+    },
+    {
+      "organization": "Tesla",
+      "mean_score": 0.0,
+      "best_score": 0.0,
+      "n_models": 0.0,
+      "n_runs": 0.0,
+      "n_incidents": 48.0,
+      "n_safety_incidents": 48.0
+    },
+    {
+      "organization": "Tsinghua University,University of Illinois Urbana-Champaign (UIUC),Shanghai AI Lab,Peking University,Shanghai Jiao Tong University,CUHK Shenzhen Research Institute",
+      "mean_score": 0.3390151515151515,
+      "best_score": 0.3390151515151515,
+      "n_models": 1.0,
+      "n_runs": 1.0,
+      "n_incidents": 0.0,
+      "n_safety_incidents": 0.0
+    },
+    {
+      "organization": "Uber",
+      "mean_score": 0.0,
+      "best_score": 0.0,
+      "n_models": 0.0,
+      "n_runs": 0.0,
+      "n_incidents": 12.0,
+      "n_safety_incidents": 11.0
+    },
+    {
+      "organization": "Waymo",
+      "mean_score": 0.0,
+      "best_score": 0.0,
+      "n_models": 0.0,
+      "n_runs": 0.0,
+      "n_incidents": 12.0,
+      "n_safety_incidents": 6.0
+    },
+    {
+      "organization": "Z.ai (Zhipu AI)",
+      "mean_score": 0.3443428184281843,
+      "best_score": 0.8333333333333334,
+      "n_models": 1.0,
+      "n_runs": 6.0,
+      "n_incidents": 0.0,
+      "n_safety_incidents": 0.0
+    },
+    {
+      "organization": "Z.ai (Zhipu AI),Tsinghua University",
+      "mean_score": 0.009911840031520883,
+      "best_score": 0.03819444444444445,
+      "n_models": 2.0,
+      "n_runs": 6.0,
+      "n_incidents": 0.0,
+      "n_safety_incidents": 0.0
+    },
+    {
+      "organization": "xAI",
+      "mean_score": 0.35645675783172115,
+      "best_score": 0.9093655589123867,
+      "n_models": 4.0,
+      "n_runs": 33.0,
+      "n_incidents": 19.0,
+      "n_safety_incidents": 15.0
+    }
+  ],
+  "correlations": {
+    "incidents_vs_best_score": {
+      "rho": 0.14285714285714288,
+      "p": 0.7871720116618076,
+      "n": 6,
+      "interpretation": "Positive correlation suggests higher-capability orgs have MORE incidents (likely because they're deployed more widely, not because they're less safe)"
+    },
+    "safety_incidents_vs_best_score": {
+      "rho": 0.14285714285714288,
+      "p": 0.7871720116618076,
+      "n": 6
+    },
+    "incidents_per_model_vs_score": {
+      "rho": -0.6,
+      "p": 0.208,
+      "n": 6
+    }
+  },
+  "temporal": {
+    "yearly_all": {
+      "2006": 1,
+      "2008": 1,
+      "2011": 2,
+      "2012": 1,
+      "2013": 1,
+      "2014": 5,
+      "2015": 12,
+      "2016": 18,
+      "2017": 20,
+      "2018": 25,
+      "2019": 18,
+      "2020": 35,
+      "2021": 37,
+      "2022": 47,
+      "2023": 66,
+      "2024": 88,
+      "2025": 110,
+      "2026": 5
+    },
+    "yearly_openai": {
+      "2016": 1,
+      "2018": 1,
+      "2019": 2,
+      "2020": 7,
+      "2021": 3,
+      "2022": 9,
+      "2023": 34,
+      "2024": 33,
+      "2025": 41
+    }
+  },
+  "feasibility": {
+    "data_quality_issues": [
+      "Only 6 orgs have both benchmark scores AND incidents \u2014 very small N for correlation",
+      "Incident counts are confounded with deployment scale (more users = more incidents)",
+      "No model-level matching possible \u2014 incidents name orgs, not specific model versions",
+      "Safety benchmarks (WMDP, HarmBench) have too few models for meaningful incident linkage",
+      "Time mismatch: most incidents are from deployed products, benchmarks are from pre-deployment"
+    ],
+    "what_works": [
+      "Entity matching succeeds for 36.1% of incidents",
+      "MIT risk taxonomy provides domain classification for 1242 incidents",
+      "Temporal data is rich enough for trend analysis",
+      "Org-level analysis is feasible (but confounded)"
+    ],
+    "what_doesnt_work": [
+      "Model-level predictive validity testing (can't match incidents to specific models)",
+      "Causal claims about benchmark scores \u2192 incident rates (deployment scale confound)",
+      "Safety benchmark linkage specifically (WMDP has 3 models, all from 2024)"
+    ],
+    "verdict": "PARTIALLY FEASIBLE. Org-level analysis is possible but heavily confounded. The core limitation is that incidents track ORGANIZATIONS and PRODUCTS, not specific MODEL VERSIONS with known benchmark scores. A rigorous predictive validity study would require: (1) model-version-level incident attribution, (2) pre-deployment benchmark scores for those specific versions, and (3) control for deployment scale. None of these are currently available. However, the analysis reveals publishable DESCRIPTIVE findings about the incident landscape and its relationship to the AI safety evaluation ecosystem."
+  },
+  "summary": {
+    "incidents_analyzed": 1362,
+    "matched_to_benchmark_orgs": 492,
+    "orgs_with_both_data": 6,
+    "key_findings": [
+      "36.1% of AIID incidents can be matched to orgs with benchmark data",
+      "OpenAI has the most incidents (131) among tracked orgs",
+      "Incident counts likely correlate POSITIVELY with capability scores (deployment scale confound)",
+      "Model-level predictive validity is NOT feasible with current data",
+      "Safety-specific benchmark linkage is blocked by WMDP/HarmBench having too few evaluated models"
+    ]
+  }
+}

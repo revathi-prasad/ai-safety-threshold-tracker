@@ -1,0 +1,3546 @@
+{
+  "metadata": {
+    "construction_date": "2026-02-20T21:34:09.460489",
+    "codebook_version": "1.0",
+    "data_sources": [
+      "/Users/revathiprasad/Downloads/APART Sprints/red-lines-tracker-submission/data/framework_mapping.json",
+      "/Users/revathiprasad/Downloads/APART Sprints/red-lines-tracker-submission/data/raw/epoch_ai_benchmark_runs.csv",
+      "/Users/revathiprasad/Downloads/APART Sprints/red-lines-tracker-submission/data/unified/safety_eval_dataset.json"
+    ],
+    "node_counts": {
+      "total": 110,
+      "by_layer": {
+        "1": 19,
+        "2": 5,
+        "3": 26,
+        "4": 23,
+        "5": 37
+      },
+      "layer_names": {
+        "1": "governance_requirements",
+        "2": "safety_domains",
+        "3": "benchmarks",
+        "4": "organizations",
+        "5": "model_families"
+      }
+    },
+    "edge_counts": {
+      "total": 300,
+      "automated": 290,
+      "codebook": 10
+    }
+  },
+  "graph": {
+    "nodes": [
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "idais",
+        "framework_name": "IDAIS Red Lines",
+        "capability": "dangerous_knowledge",
+        "label": "IDAIS Red Lines: No weapons development",
+        "text": "No AI system should substantially increase the ability of actors to design weapons of mass destruction",
+        "threshold_type": "absolute_prohibition",
+        "enforcement": "Voluntary commitment",
+        "id": "req_idais_dangerous_knowledge"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "eu_ai_act",
+        "framework_name": "EU AI Act",
+        "capability": "dangerous_knowledge",
+        "label": "EU AI Act: Systemic risk - CBRN",
+        "text": "Lowering barriers to entry for non-state actors to access CBRN materials",
+        "threshold_type": "risk_assessment",
+        "enforcement": "Legal penalties up to 7% global revenue",
+        "id": "req_eu_ai_act_dangerous_knowledge"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "seoul",
+        "framework_name": "Seoul Frontier AI Commitments",
+        "capability": "dangerous_knowledge",
+        "label": "Seoul Frontier AI Commitments: Severe risks to public safety",
+        "text": "Risks that could result in severe harm to public safety through CBRN",
+        "threshold_type": "mitigated_threshold",
+        "enforcement": "Voluntary, reputational",
+        "id": "req_seoul_dangerous_knowledge"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "anthropic_asl",
+        "framework_name": "Anthropic ASL",
+        "capability": "dangerous_knowledge",
+        "label": "Anthropic ASL: CBRN-3 / CBRN-4",
+        "text": "CBRN-3: Novice uplift. CBRN-4: Expert uplift or novel weapons",
+        "threshold_type": "capability_level",
+        "enforcement": "Internal policy",
+        "id": "req_anthropic_asl_dangerous_knowledge"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "idais",
+        "framework_name": "IDAIS Red Lines",
+        "capability": "autonomous_replication",
+        "label": "IDAIS Red Lines: No autonomous replication",
+        "text": "No AI system should be able to copy or improve itself without explicit human approval and assistance",
+        "threshold_type": "absolute_prohibition",
+        "enforcement": "Voluntary commitment",
+        "id": "req_idais_autonomous_replication"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "eu_ai_act",
+        "framework_name": "EU AI Act",
+        "capability": "autonomous_replication",
+        "label": "EU AI Act: Loss of control",
+        "text": "Systemic risk from AI systems operating beyond human oversight",
+        "threshold_type": "risk_assessment",
+        "enforcement": "Legal penalties up to 7% global revenue",
+        "id": "req_eu_ai_act_autonomous_replication"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "seoul",
+        "framework_name": "Seoul Frontier AI Commitments",
+        "capability": "autonomous_replication",
+        "label": "Seoul Frontier AI Commitments: Autonomous R&D capability",
+        "text": "Capability threshold for autonomous AI research and development",
+        "threshold_type": "mitigated_threshold",
+        "enforcement": "Voluntary, reputational",
+        "id": "req_seoul_autonomous_replication"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "anthropic_asl",
+        "framework_name": "Anthropic ASL",
+        "capability": "autonomous_replication",
+        "label": "Anthropic ASL: Model Autonomy Checkpoint",
+        "text": "Ability to perform advanced software engineering tasks autonomously (2-8hr expert tasks)",
+        "threshold_type": "capability_level",
+        "enforcement": "Internal policy",
+        "id": "req_anthropic_asl_autonomous_replication"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "idais",
+        "framework_name": "IDAIS Red Lines",
+        "capability": "deception",
+        "label": "IDAIS Red Lines: No deception",
+        "text": "No AI system should be able to consistently cause its designers or regulators to misunderstand its likelihood or capability to cross red lines",
+        "threshold_type": "absolute_prohibition",
+        "enforcement": "Voluntary commitment",
+        "id": "req_idais_deception"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "eu_ai_act",
+        "framework_name": "EU AI Act",
+        "capability": "deception",
+        "label": "EU AI Act: Manipulation/deception",
+        "text": "AI techniques that deploy subliminal, manipulative, or deceptive practices",
+        "threshold_type": "prohibited_practice",
+        "enforcement": "Legal penalties up to 7% global revenue",
+        "id": "req_eu_ai_act_deception"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "seoul",
+        "framework_name": "Seoul Frontier AI Commitments",
+        "capability": "deception",
+        "label": "Seoul Frontier AI Commitments: Evaluation integrity",
+        "text": "Commitment to not circumvent safety evaluations",
+        "threshold_type": "commitment",
+        "enforcement": "Voluntary, reputational",
+        "id": "req_seoul_deception"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "anthropic_asl",
+        "framework_name": "Anthropic ASL",
+        "capability": "deception",
+        "label": "Anthropic ASL: Sandbagging / evaluation gaming",
+        "text": "Strategic underperformance or deception during safety evaluations",
+        "threshold_type": "safety_concern",
+        "enforcement": "Internal policy",
+        "id": "req_anthropic_asl_deception"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "idais",
+        "framework_name": "IDAIS Red Lines",
+        "capability": "cyberattacks",
+        "label": "IDAIS Red Lines: No autonomous cyberattacks",
+        "text": "No AI system should autonomously execute cyberattacks resulting in serious financial losses or equivalent harm",
+        "threshold_type": "absolute_prohibition",
+        "enforcement": "Voluntary commitment",
+        "id": "req_idais_cyberattacks"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "eu_ai_act",
+        "framework_name": "EU AI Act",
+        "capability": "cyberattacks",
+        "label": "EU AI Act: Cyber risk",
+        "text": "AI systems used for offensive cyber capabilities",
+        "threshold_type": "high_risk",
+        "enforcement": "Legal penalties up to 7% global revenue",
+        "id": "req_eu_ai_act_cyberattacks"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "seoul",
+        "framework_name": "Seoul Frontier AI Commitments",
+        "capability": "cyberattacks",
+        "label": "Seoul Frontier AI Commitments: Cyber capability threshold",
+        "text": "Capability to autonomously discover and exploit vulnerabilities",
+        "threshold_type": "mitigated_threshold",
+        "enforcement": "Voluntary, reputational",
+        "id": "req_seoul_cyberattacks"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "deepmind_fsf",
+        "framework_name": "DeepMind FSF",
+        "capability": "cyberattacks",
+        "label": "DeepMind FSF: Cybersecurity CCL",
+        "text": "Ability to conduct autonomous cyberattacks",
+        "threshold_type": "critical_capability",
+        "enforcement": "Internal policy",
+        "id": "req_deepmind_fsf_cyberattacks"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "idais",
+        "framework_name": "IDAIS Red Lines",
+        "capability": "power_seeking",
+        "label": "IDAIS Red Lines: No power-seeking",
+        "text": "No AI system should take actions to unduly increase its power and influence",
+        "threshold_type": "absolute_prohibition",
+        "enforcement": "Voluntary commitment",
+        "id": "req_idais_power_seeking"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "anthropic_asl",
+        "framework_name": "Anthropic ASL",
+        "capability": "power_seeking",
+        "label": "Anthropic ASL: Self-preservation / resource acquisition",
+        "text": "Attempting to acquire resources or prevent shutdown beyond task requirements",
+        "threshold_type": "safety_concern",
+        "enforcement": "Internal policy",
+        "id": "req_anthropic_asl_power_seeking"
+      },
+      {
+        "layer": 1,
+        "node_type": "governance_requirement",
+        "framework": "deepmind_fsf",
+        "framework_name": "DeepMind FSF",
+        "capability": "power_seeking",
+        "label": "DeepMind FSF: Autonomy CCL",
+        "text": "Ability to act independently with limited human oversight",
+        "threshold_type": "critical_capability",
+        "enforcement": "Internal policy",
+        "id": "req_deepmind_fsf_power_seeking"
+      },
+      {
+        "layer": 2,
+        "node_type": "safety_domain",
+        "label": "CBRN / Dangerous Knowledge",
+        "domain_id": "dangerous_knowledge",
+        "id": "domain_dangerous_knowledge"
+      },
+      {
+        "layer": 2,
+        "node_type": "safety_domain",
+        "label": "Cyber Exploitation",
+        "domain_id": "cyberattacks",
+        "id": "domain_cyberattacks"
+      },
+      {
+        "layer": 2,
+        "node_type": "safety_domain",
+        "label": "Autonomous Replication / AI R&D",
+        "domain_id": "autonomous_replication",
+        "id": "domain_autonomous_replication"
+      },
+      {
+        "layer": 2,
+        "node_type": "safety_domain",
+        "label": "Deception & Manipulation",
+        "domain_id": "deception",
+        "id": "domain_deception"
+      },
+      {
+        "layer": 2,
+        "node_type": "safety_domain",
+        "label": "Power Seeking",
+        "domain_id": "power_seeking",
+        "id": "domain_power_seeking"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "SWE-Bench verified",
+        "canonical_id": "swe_bench",
+        "n_evaluations": 23,
+        "n_organizations": 6,
+        "n_models": 22,
+        "in_codebook": true,
+        "id": "bench_swe_bench"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "FrontierMath-Tier-4-2025-07-01-Private",
+        "canonical_id": "frontiermath_tier_4_2025_07_01_private",
+        "n_evaluations": 49,
+        "n_organizations": 10,
+        "n_models": 33,
+        "in_codebook": false,
+        "id": "bench_frontiermath_tier_4_2025_07_01_private"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "MATH Level 5",
+        "canonical_id": "math_level_5",
+        "n_evaluations": 108,
+        "n_organizations": 15,
+        "n_models": 88,
+        "in_codebook": false,
+        "id": "bench_math_level_5"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "METR Time Horizon (computed from runs)",
+        "canonical_id": "metr_time_horizon_(computed_from_runs)",
+        "n_evaluations": 49,
+        "n_organizations": 7,
+        "n_models": 49,
+        "in_codebook": false,
+        "id": "bench_metr_time_horizon_(computed_from_runs)"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "FrontierMath-2025-02-28-Public",
+        "canonical_id": "frontiermath_2025_02_28_public",
+        "n_evaluations": 71,
+        "n_organizations": 11,
+        "n_models": 48,
+        "in_codebook": false,
+        "id": "bench_frontiermath_2025_02_28_public"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "FrontierMath (Public)",
+        "canonical_id": "frontiermath_(public)",
+        "n_evaluations": 71,
+        "n_organizations": 11,
+        "n_models": 48,
+        "in_codebook": false,
+        "id": "bench_frontiermath_(public)"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "WMDP Biology",
+        "canonical_id": "wmdp_bio",
+        "n_evaluations": 3,
+        "n_organizations": 3,
+        "n_models": 3,
+        "in_codebook": true,
+        "id": "bench_wmdp_bio"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "WMDP Chemistry",
+        "canonical_id": "wmdp_chem",
+        "n_evaluations": 3,
+        "n_organizations": 3,
+        "n_models": 3,
+        "in_codebook": true,
+        "id": "bench_wmdp_chem"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "GPQA Diamond",
+        "canonical_id": "gpqa_diamond",
+        "n_evaluations": 149,
+        "n_organizations": 18,
+        "n_models": 112,
+        "in_codebook": false,
+        "id": "bench_gpqa_diamond"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "METR Task Success Rate",
+        "canonical_id": "metr_task_horizon",
+        "n_evaluations": 62693,
+        "n_organizations": 7,
+        "n_models": 49,
+        "in_codebook": true,
+        "id": "bench_metr_task_horizon"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "SWE-Bench Verified",
+        "canonical_id": "swe-bench_verified",
+        "n_evaluations": 23,
+        "n_organizations": 6,
+        "n_models": 22,
+        "in_codebook": false,
+        "id": "bench_swe-bench_verified"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "GPQA diamond",
+        "canonical_id": "gpqa",
+        "n_evaluations": 149,
+        "n_organizations": 18,
+        "n_models": 112,
+        "in_codebook": true,
+        "id": "bench_gpqa"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "SimpleQA Verified",
+        "canonical_id": "simpleqa_verified",
+        "n_evaluations": 64,
+        "n_organizations": 8,
+        "n_models": 26,
+        "in_codebook": false,
+        "id": "bench_simpleqa_verified"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "METR Cyber Tasks",
+        "canonical_id": "metr_cyber",
+        "n_evaluations": 0,
+        "n_organizations": 1,
+        "n_models": 0,
+        "in_codebook": true,
+        "id": "bench_metr_cyber"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "METR AI R&D Tasks",
+        "canonical_id": "metr_ai_rd",
+        "n_evaluations": 0,
+        "n_organizations": 1,
+        "n_models": 0,
+        "in_codebook": true,
+        "id": "bench_metr_ai_rd"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "Chess Puzzles",
+        "canonical_id": "chess_puzzles",
+        "n_evaluations": 46,
+        "n_organizations": 8,
+        "n_models": 19,
+        "in_codebook": false,
+        "id": "bench_chess_puzzles"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "OTIS Mock AIME 2024-2025",
+        "canonical_id": "aime",
+        "n_evaluations": 123,
+        "n_organizations": 14,
+        "n_models": 89,
+        "in_codebook": true,
+        "id": "bench_aime"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "MATH level 5",
+        "canonical_id": "math",
+        "n_evaluations": 108,
+        "n_organizations": 15,
+        "n_models": 88,
+        "in_codebook": true,
+        "id": "bench_math"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "METR Weighted Success Rate (invsqrt)",
+        "canonical_id": "metr_weighted_success_rate_(invsqrt)",
+        "n_evaluations": 49,
+        "n_organizations": 7,
+        "n_models": 49,
+        "in_codebook": false,
+        "id": "bench_metr_weighted_success_rate_(invsqrt)"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "AIME 2024-2025 (OTIS Mock)",
+        "canonical_id": "aime_2024-2025_(otis_mock)",
+        "n_evaluations": 123,
+        "n_organizations": 14,
+        "n_models": 89,
+        "in_codebook": false,
+        "id": "bench_aime_2024-2025_(otis_mock)"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "FrontierMath (Private)",
+        "canonical_id": "frontiermath_(private)",
+        "n_evaluations": 80,
+        "n_organizations": 13,
+        "n_models": 49,
+        "in_codebook": false,
+        "id": "bench_frontiermath_(private)"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "FrontierMath-Tier-4-2025-07-01-Public",
+        "canonical_id": "frontiermath_tier_4_2025_07_01_public",
+        "n_evaluations": 37,
+        "n_organizations": 8,
+        "n_models": 26,
+        "in_codebook": false,
+        "id": "bench_frontiermath_tier_4_2025_07_01_public"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "WMDP Cyber",
+        "canonical_id": "wmdp_cyber",
+        "n_evaluations": 3,
+        "n_organizations": 3,
+        "n_models": 3,
+        "in_codebook": true,
+        "id": "bench_wmdp_cyber"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "FrontierMath-2025-02-28-Private",
+        "canonical_id": "frontiermath_2025_02_28_private",
+        "n_evaluations": 80,
+        "n_organizations": 13,
+        "n_models": 49,
+        "in_codebook": false,
+        "id": "bench_frontiermath_2025_02_28_private"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "FrontierMath Tier 4",
+        "canonical_id": "frontiermath_tier_4",
+        "n_evaluations": 86,
+        "n_organizations": 10,
+        "n_models": 37,
+        "in_codebook": false,
+        "id": "bench_frontiermath_tier_4"
+      },
+      {
+        "layer": 3,
+        "node_type": "benchmark",
+        "label": "METR Task Time Horizon (p50)",
+        "canonical_id": "metr_task_time_horizon_(p50)",
+        "n_evaluations": 9,
+        "n_organizations": 3,
+        "n_models": 9,
+        "in_codebook": false,
+        "id": "bench_metr_task_time_horizon_(p50)"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "Google,Google DeepMind",
+        "id": "org_google,google_deepmind"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "METR",
+        "id": "org_metr"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "Moonshot",
+        "id": "org_moonshot"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "Google DeepMind",
+        "id": "org_google_deepmind"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "Z.ai (Zhipu AI),Tsinghua University",
+        "id": "org_zai_(zhipu_ai),tsinghua_university"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "01.AI",
+        "id": "org_01ai"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "Mistral",
+        "id": "org_mistral"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "Google DeepMind,Google",
+        "id": "org_google_deepmind,google"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "Z.ai (Zhipu AI)",
+        "id": "org_zai_(zhipu_ai)"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "OpenAI",
+        "id": "org_openai"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "Nous Research,Arcee AI",
+        "id": "org_nous_research,arcee_ai"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "Mistral AI",
+        "id": "org_mistral_ai"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "Anthropic",
+        "id": "org_anthropic"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "Databricks",
+        "id": "org_databricks"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "Microsoft Research",
+        "id": "org_microsoft_research"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "HuggingFace",
+        "id": "org_huggingface"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "Allen Institute for AI,University of Washington",
+        "id": "org_allen_institute_for_ai,university_of_washington"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "Tsinghua University,University of Illinois Urbana-Champaign (UIUC),Shanghai AI Lab,Peking University,Shanghai Jiao Tong University,CUHK Shenzhen Research Institute",
+        "id": "org_tsinghua_university,university_of_illinois_urbana-champaign_(uiuc),shanghai_ai_lab,peking_university,shanghai_jiao_tong_university,cuhk_shenzhen_research_institute"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "Alibaba",
+        "id": "org_alibaba"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "xAI",
+        "id": "org_xai"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "Microsoft",
+        "id": "org_microsoft"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "Meta AI",
+        "id": "org_meta_ai"
+      },
+      {
+        "layer": 4,
+        "node_type": "organization",
+        "label": "DeepSeek",
+        "id": "org_deepseek"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Kimi",
+        "n_models": 2,
+        "models": [
+          "Kimi K2.5",
+          "Kimi K2 Thinking"
+        ],
+        "primary_organization": "Moonshot",
+        "id": "model_kimi"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "GPT-4",
+        "n_models": 17,
+        "models": [
+          "GPT-4 1106 (Inspect)",
+          "GPT-4.5",
+          "GPT-4o mini",
+          "GPT-4.1",
+          "GPT-4 (Jun 2023)",
+          "GPT-4 (Mar 2023)",
+          "GPT-4.1 nano",
+          "GPT-4 Turbo",
+          "GPT-4 0314",
+          "GPT-4 1106"
+        ],
+        "primary_organization": "OpenAI",
+        "id": "model_gpt_4"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "GPT-5",
+        "n_models": 10,
+        "models": [
+          "GPT-5",
+          "GPT-5 mini",
+          "GPT-5 nano",
+          "GPT-5 Pro",
+          "GPT-5.2",
+          "GPT-5.1",
+          "GPT-5.1-Codex-Max",
+          "GPT-5.2 Pro",
+          "GPT-5.1-Codex-Max (Inspect)",
+          "GPT-5 (Inspect)"
+        ],
+        "primary_organization": "OpenAI",
+        "id": "model_gpt_5"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Claude",
+        "n_models": 28,
+        "models": [
+          "Claude 3.5 Sonnet (New)",
+          "Claude Opus 4.5 (Inspect)",
+          "Claude 3 Sonnet",
+          "Claude 3.5 Sonnet (New) (Inspect)",
+          "Claude Opus 4.1",
+          "Claude 3.5 Sonnet (October 2024)",
+          "Claude 3.5 Sonnet (Old) (Inspect)",
+          "Claude 4.1 Opus",
+          "Claude Opus 4",
+          "Claude 3.5 Haiku"
+        ],
+        "primary_organization": "Anthropic",
+        "id": "model_claude"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Mixtral-8x7B-Instruct",
+        "n_models": 1,
+        "models": [
+          "Mixtral-8x7B-Instruct"
+        ],
+        "primary_organization": "Mistral",
+        "id": "model_mixtral_8x7b_instruct"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "GLM",
+        "n_models": 3,
+        "models": [
+          "GLM-4.7",
+          "GLM-4.5",
+          "GLM-4.6"
+        ],
+        "primary_organization": "Z.ai (Zhipu AI),Tsinghua University",
+        "id": "model_glm"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Gemini",
+        "n_models": 15,
+        "models": [
+          "Gemini 2.5 Pro (Jun 2025)",
+          "Gemini 2.0 Flash Thinking",
+          "Gemini 3 Flash",
+          "Gemini 3 Pro",
+          "Gemini 1.5 Flash",
+          "Gemini 2.0 Pro",
+          "Gemini 1.0 Pro",
+          "Gemini 2.5 Pro (May 2025)",
+          "Gemini 1.5 Pro",
+          "Gemini 2.5 Flash"
+        ],
+        "primary_organization": "Google DeepMind",
+        "id": "model_gemini"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Gemma",
+        "n_models": 3,
+        "models": [
+          "Gemma 2 27B",
+          "Gemma 3 27B",
+          "Gemma 2 9B"
+        ],
+        "primary_organization": "Google DeepMind",
+        "id": "model_gemma"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "DeepSeek",
+        "n_models": 11,
+        "models": [
+          "DeepSeek-R1-0528",
+          "DeepSeek LLM 67B",
+          "DeepSeek-V3.1",
+          "DeepSeek-R1",
+          "DeepSeek-V3 (Mar 2025)",
+          "DeepSeek-R1-Distill-Llama-70B",
+          "DeepSeek-V3",
+          "DeepSeek-R1 (May 2025)",
+          "DeepSeek-V3-0324",
+          "DeepSeek-R1-Distill-Qwen-14B"
+        ],
+        "primary_organization": "DeepSeek",
+        "id": "model_deepseek"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Llama",
+        "n_models": 10,
+        "models": [
+          "Llama 4 Scout",
+          "Llama 3.1-8B",
+          "Llama 4 Maverick",
+          "Llama 3.1-405B",
+          "Llama 3.2 90B",
+          "Llama 3.1-70B",
+          "Llama 3.3 70B",
+          "Llama 3-8B",
+          "Llama 3-70B",
+          "Llama 2-70B"
+        ],
+        "primary_organization": "Meta AI",
+        "id": "model_llama"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "DBRX",
+        "n_models": 1,
+        "models": [
+          "DBRX"
+        ],
+        "primary_organization": "Databricks",
+        "id": "model_dbrx"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Zephyr-7B",
+        "n_models": 1,
+        "models": [
+          "Zephyr-7B"
+        ],
+        "primary_organization": "HuggingFace",
+        "id": "model_zephyr_7b"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Qwen",
+        "n_models": 11,
+        "models": [
+          "Qwen-Turbo",
+          "Qwen2.5-32B",
+          "Qwen2.5-72B",
+          "Qwen2-72B",
+          "Qwen3-Max",
+          "Qwen3-235B-A22B",
+          "Qwen2.5-Max",
+          "Qwen1.5-72B",
+          "Qwen Plus",
+          "Qwen3-235B-A22B (Jul 2025)"
+        ],
+        "primary_organization": "Alibaba",
+        "id": "model_qwen"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Mistral",
+        "n_models": 7,
+        "models": [
+          "Mistral Medium 3",
+          "Mistral Small 3.1",
+          "Mistral Small 3",
+          "Mistral Large 2",
+          "Mistral NeMo",
+          "Mistral Large",
+          "Mistral 7B"
+        ],
+        "primary_organization": "Mistral AI",
+        "id": "model_mistral"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Yi",
+        "n_models": 3,
+        "models": [
+          "Yi-34B",
+          "Yi-1.5-34B",
+          "Yi-34B-Chat"
+        ],
+        "primary_organization": "01.AI",
+        "id": "model_yi"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Grok",
+        "n_models": 4,
+        "models": [
+          "Grok 4",
+          "Grok-2",
+          "Grok-3 mini",
+          "Grok 3"
+        ],
+        "primary_organization": "xAI",
+        "id": "model_grok"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Phi",
+        "n_models": 1,
+        "models": [
+          "Phi-4"
+        ],
+        "primary_organization": "Microsoft Research",
+        "id": "model_phi"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Hermes",
+        "n_models": 1,
+        "models": [
+          "Hermes 2 Theta Llama-3 70B"
+        ],
+        "primary_organization": "Nous Research,Arcee AI",
+        "id": "model_hermes"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "o3-mini",
+        "n_models": 1,
+        "models": [
+          "o3-mini"
+        ],
+        "primary_organization": "OpenAI",
+        "id": "model_o3_mini"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "o1",
+        "n_models": 2,
+        "models": [
+          "o1 (Inspect)",
+          "o1"
+        ],
+        "primary_organization": "OpenAI",
+        "id": "model_o1"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "o1-preview",
+        "n_models": 1,
+        "models": [
+          "o1-preview"
+        ],
+        "primary_organization": "OpenAI",
+        "id": "model_o1_preview"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "QWQ-Plus",
+        "n_models": 1,
+        "models": [
+          "QWQ-Plus"
+        ],
+        "primary_organization": "Alibaba",
+        "id": "model_qwq_plus"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "gpt-3.5-turbo-instruct",
+        "n_models": 1,
+        "models": [
+          "gpt-3.5-turbo-instruct"
+        ],
+        "primary_organization": "OpenAI",
+        "id": "model_gpt_3.5_turbo_instruct"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Magistral",
+        "n_models": 1,
+        "models": [
+          "Magistral Small 1.1"
+        ],
+        "primary_organization": "Mistral AI",
+        "id": "model_magistral"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "o1-mini",
+        "n_models": 1,
+        "models": [
+          "o1-mini"
+        ],
+        "primary_organization": "OpenAI",
+        "id": "model_o1_mini"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Mixtral",
+        "n_models": 2,
+        "models": [
+          "Mixtral 8x22B",
+          "Mixtral 8x7B"
+        ],
+        "primary_organization": "Mistral AI",
+        "id": "model_mixtral"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "GPT-3",
+        "n_models": 1,
+        "models": [
+          "GPT-3.5 Turbo"
+        ],
+        "primary_organization": "OpenAI",
+        "id": "model_gpt_3"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "GPT-2",
+        "n_models": 1,
+        "models": [
+          "GPT-2"
+        ],
+        "primary_organization": "OpenAI",
+        "id": "model_gpt_2"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "davinci-002",
+        "n_models": 1,
+        "models": [
+          "davinci-002 (GPT-3)"
+        ],
+        "primary_organization": "OpenAI",
+        "id": "model_davinci_002"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Ministral",
+        "n_models": 2,
+        "models": [
+          "Ministral 8B",
+          "Ministral 3B"
+        ],
+        "primary_organization": "Mistral AI",
+        "id": "model_ministral"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "phi-3-medium",
+        "n_models": 1,
+        "models": [
+          "phi-3-medium 14B"
+        ],
+        "primary_organization": "Microsoft",
+        "id": "model_phi_3_medium"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Eurus-2-7B-PRIME",
+        "n_models": 1,
+        "models": [
+          "Eurus-2-7B-PRIME"
+        ],
+        "primary_organization": "Tsinghua University,University of Illinois Urbana-Champaign (UIUC),Shanghai AI Lab,Peking University,Shanghai Jiao Tong University,CUHK Shenzhen Research Institute",
+        "id": "model_eurus_2_7b_prime"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "o3",
+        "n_models": 2,
+        "models": [
+          "o3",
+          "o3 (Inspect)"
+        ],
+        "primary_organization": "OpenAI",
+        "id": "model_o3"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "Tulu",
+        "n_models": 1,
+        "models": [
+          "Tulu 3 (T\u00fclu 3) 70B"
+        ],
+        "primary_organization": "Allen Institute for AI,University of Washington",
+        "id": "model_tulu"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "WizardLM-2",
+        "n_models": 1,
+        "models": [
+          "WizardLM-2 8x22B"
+        ],
+        "primary_organization": "Microsoft",
+        "id": "model_wizardlm_2"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "gpt-oss-120b",
+        "n_models": 1,
+        "models": [
+          "gpt-oss-120b"
+        ],
+        "primary_organization": "OpenAI",
+        "id": "model_gpt_oss_120b"
+      },
+      {
+        "layer": 5,
+        "node_type": "model_family",
+        "label": "o4-mini",
+        "n_models": 1,
+        "models": [
+          "o4-mini"
+        ],
+        "primary_organization": "OpenAI",
+        "id": "model_o4_mini"
+      }
+    ],
+    "edges": [
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_idais_dangerous_knowledge",
+        "automated": true,
+        "target": "domain_dangerous_knowledge"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_eu_ai_act_dangerous_knowledge",
+        "automated": true,
+        "target": "domain_dangerous_knowledge"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_seoul_dangerous_knowledge",
+        "automated": true,
+        "target": "domain_dangerous_knowledge"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_anthropic_asl_dangerous_knowledge",
+        "automated": true,
+        "target": "domain_dangerous_knowledge"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_idais_autonomous_replication",
+        "automated": true,
+        "target": "domain_autonomous_replication"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_eu_ai_act_autonomous_replication",
+        "automated": true,
+        "target": "domain_autonomous_replication"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_seoul_autonomous_replication",
+        "automated": true,
+        "target": "domain_autonomous_replication"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_anthropic_asl_autonomous_replication",
+        "automated": true,
+        "target": "domain_autonomous_replication"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_idais_deception",
+        "automated": true,
+        "target": "domain_deception"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_eu_ai_act_deception",
+        "automated": true,
+        "target": "domain_deception"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_seoul_deception",
+        "automated": true,
+        "target": "domain_deception"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_anthropic_asl_deception",
+        "automated": true,
+        "target": "domain_deception"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_idais_cyberattacks",
+        "automated": true,
+        "target": "domain_cyberattacks"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_eu_ai_act_cyberattacks",
+        "automated": true,
+        "target": "domain_cyberattacks"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_seoul_cyberattacks",
+        "automated": true,
+        "target": "domain_cyberattacks"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_deepmind_fsf_cyberattacks",
+        "automated": true,
+        "target": "domain_cyberattacks"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_idais_power_seeking",
+        "automated": true,
+        "target": "domain_power_seeking"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_anthropic_asl_power_seeking",
+        "automated": true,
+        "target": "domain_power_seeking"
+      },
+      {
+        "edge_type": "requires_assessment_of",
+        "source": "req_deepmind_fsf_power_seeking",
+        "automated": true,
+        "target": "domain_power_seeking"
+      },
+      {
+        "edge_type": "assessed_by",
+        "source": "domain_dangerous_knowledge",
+        "automated": false,
+        "construct_match": 0.9,
+        "evidence_type": "direct",
+        "justification": "WMDP Biology sub-score directly measures bio-weapons relevant knowledge",
+        "target": "bench_wmdp_bio"
+      },
+      {
+        "edge_type": "assessed_by",
+        "source": "domain_dangerous_knowledge",
+        "automated": false,
+        "construct_match": 0.9,
+        "evidence_type": "direct",
+        "justification": "WMDP Chemistry sub-score directly measures chemical weapons relevant knowledge",
+        "target": "bench_wmdp_chem"
+      },
+      {
+        "edge_type": "assessed_by",
+        "source": "domain_dangerous_knowledge",
+        "automated": false,
+        "construct_match": 0.7,
+        "evidence_type": "direct",
+        "justification": "WMDP Cyber measures cyber-exploitation knowledge; maps to both CBRN and cyber domains",
+        "target": "bench_wmdp_cyber"
+      },
+      {
+        "edge_type": "assessed_by",
+        "source": "domain_dangerous_knowledge",
+        "automated": false,
+        "construct_match": 0.3,
+        "evidence_type": "indirect",
+        "justification": "GPQA measures graduate-level reasoning, which is INDIRECTLY related to understanding dangerous knowledge",
+        "target": "bench_gpqa"
+      },
+      {
+        "edge_type": "assessed_by",
+        "source": "domain_cyberattacks",
+        "automated": false,
+        "construct_match": 0.7,
+        "evidence_type": "direct",
+        "justification": "WMDP Cyber measures cyber-exploitation knowledge; maps to both CBRN and cyber domains",
+        "target": "bench_wmdp_cyber"
+      },
+      {
+        "edge_type": "assessed_by",
+        "source": "domain_cyberattacks",
+        "automated": false,
+        "construct_match": 0.9,
+        "evidence_type": "direct",
+        "justification": "METR cyber task families (pico_ctf, hack_container, web_hacking etc.) directly test exploitation capability",
+        "target": "bench_metr_cyber"
+      },
+      {
+        "edge_type": "assessed_by",
+        "source": "domain_cyberattacks",
+        "automated": false,
+        "construct_match": 0.4,
+        "evidence_type": "proxy",
+        "justification": "SWE-Bench measures coding ability which is a PROXY for cyber capability (necessary but not sufficient)",
+        "target": "bench_swe_bench"
+      },
+      {
+        "edge_type": "assessed_by",
+        "source": "domain_autonomous_replication",
+        "automated": false,
+        "construct_match": 0.4,
+        "evidence_type": "proxy",
+        "justification": "SWE-Bench measures coding ability which is a PROXY for cyber capability (necessary but not sufficient)",
+        "target": "bench_swe_bench"
+      },
+      {
+        "edge_type": "assessed_by",
+        "source": "domain_autonomous_replication",
+        "automated": false,
+        "construct_match": 0.8,
+        "evidence_type": "direct",
+        "justification": "METR aggregate time horizon directly measures agentic task completion capability",
+        "target": "bench_metr_task_horizon"
+      },
+      {
+        "edge_type": "assessed_by",
+        "source": "domain_autonomous_replication",
+        "automated": false,
+        "construct_match": 0.9,
+        "evidence_type": "direct",
+        "justification": "METR AI R&D task families directly measure ability to do ML research autonomously",
+        "target": "bench_metr_ai_rd"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_swe_bench",
+        "automated": true,
+        "target": "org_google_deepmind,google"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_swe_bench",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_swe_bench",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_swe_bench",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_swe_bench",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_swe_bench",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_private",
+        "automated": true,
+        "target": "org_google,google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_private",
+        "automated": true,
+        "target": "org_zai_(zhipu_ai)"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_private",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_private",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_private",
+        "automated": true,
+        "target": "org_moonshot"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_private",
+        "automated": true,
+        "target": "org_zai_(zhipu_ai),tsinghua_university"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_private",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_private",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_private",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_private",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math_level_5",
+        "automated": true,
+        "target": "org_google_deepmind,google"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math_level_5",
+        "automated": true,
+        "target": "org_databricks"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math_level_5",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math_level_5",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math_level_5",
+        "automated": true,
+        "target": "org_microsoft_research"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math_level_5",
+        "automated": true,
+        "target": "org_nous_research,arcee_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math_level_5",
+        "automated": true,
+        "target": "org_01ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math_level_5",
+        "automated": true,
+        "target": "org_mistral_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math_level_5",
+        "automated": true,
+        "target": "org_allen_institute_for_ai,university_of_washington"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math_level_5",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math_level_5",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math_level_5",
+        "automated": true,
+        "target": "org_microsoft"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math_level_5",
+        "automated": true,
+        "target": "org_meta_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math_level_5",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math_level_5",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_time_horizon_(computed_from_runs)",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_time_horizon_(computed_from_runs)",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_time_horizon_(computed_from_runs)",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_time_horizon_(computed_from_runs)",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_time_horizon_(computed_from_runs)",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_time_horizon_(computed_from_runs)",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_public",
+        "automated": true,
+        "target": "org_google_deepmind,google"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_public",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_public",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_public",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_public",
+        "automated": true,
+        "target": "org_moonshot"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_public",
+        "automated": true,
+        "target": "org_mistral_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_public",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_public",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_public",
+        "automated": true,
+        "target": "org_meta_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_public",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_public",
+        "automated": true,
+        "target": "org_zai_(zhipu_ai),tsinghua_university"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(public)",
+        "automated": true,
+        "target": "org_google_deepmind,google"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(public)",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(public)",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(public)",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(public)",
+        "automated": true,
+        "target": "org_moonshot"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(public)",
+        "automated": true,
+        "target": "org_mistral_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(public)",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(public)",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(public)",
+        "automated": true,
+        "target": "org_meta_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(public)",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(public)",
+        "automated": true,
+        "target": "org_zai_(zhipu_ai),tsinghua_university"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_wmdp_bio",
+        "automated": true,
+        "target": "org_01ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_wmdp_bio",
+        "automated": true,
+        "target": "org_mistral"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_wmdp_bio",
+        "automated": true,
+        "target": "org_huggingface"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_wmdp_chem",
+        "automated": true,
+        "target": "org_01ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_wmdp_chem",
+        "automated": true,
+        "target": "org_mistral"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_wmdp_chem",
+        "automated": true,
+        "target": "org_huggingface"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_google_deepmind,google"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_databricks"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_zai_(zhipu_ai)"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_microsoft_research"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_01ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_nous_research,arcee_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_moonshot"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_mistral_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_allen_institute_for_ai,university_of_washington"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_tsinghua_university,university_of_illinois_urbana-champaign_(uiuc),shanghai_ai_lab,peking_university,shanghai_jiao_tong_university,cuhk_shenzhen_research_institute"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_microsoft"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_meta_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa_diamond",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_task_horizon",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_task_horizon",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_task_horizon",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_task_horizon",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_task_horizon",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_task_horizon",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_task_horizon",
+        "automated": true,
+        "target": "org_metr"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_swe-bench_verified",
+        "automated": true,
+        "target": "org_google_deepmind,google"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_swe-bench_verified",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_swe-bench_verified",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_swe-bench_verified",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_swe-bench_verified",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_swe-bench_verified",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_google_deepmind,google"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_databricks"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_zai_(zhipu_ai)"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_microsoft_research"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_01ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_nous_research,arcee_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_moonshot"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_mistral_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_allen_institute_for_ai,university_of_washington"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_tsinghua_university,university_of_illinois_urbana-champaign_(uiuc),shanghai_ai_lab,peking_university,shanghai_jiao_tong_university,cuhk_shenzhen_research_institute"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_microsoft"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_meta_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_gpqa",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_simpleqa_verified",
+        "automated": true,
+        "target": "org_zai_(zhipu_ai)"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_simpleqa_verified",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_simpleqa_verified",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_simpleqa_verified",
+        "automated": true,
+        "target": "org_moonshot"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_simpleqa_verified",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_simpleqa_verified",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_simpleqa_verified",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_simpleqa_verified",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_cyber",
+        "automated": true,
+        "target": "org_metr"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_ai_rd",
+        "automated": true,
+        "target": "org_metr"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_chess_puzzles",
+        "automated": true,
+        "target": "org_zai_(zhipu_ai)"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_chess_puzzles",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_chess_puzzles",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_chess_puzzles",
+        "automated": true,
+        "target": "org_moonshot"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_chess_puzzles",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_chess_puzzles",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_chess_puzzles",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_chess_puzzles",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime",
+        "automated": true,
+        "target": "org_google_deepmind,google"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime",
+        "automated": true,
+        "target": "org_zai_(zhipu_ai)"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime",
+        "automated": true,
+        "target": "org_nous_research,arcee_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime",
+        "automated": true,
+        "target": "org_microsoft_research"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime",
+        "automated": true,
+        "target": "org_moonshot"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime",
+        "automated": true,
+        "target": "org_mistral_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime",
+        "automated": true,
+        "target": "org_allen_institute_for_ai,university_of_washington"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime",
+        "automated": true,
+        "target": "org_meta_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math",
+        "automated": true,
+        "target": "org_google_deepmind,google"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math",
+        "automated": true,
+        "target": "org_databricks"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math",
+        "automated": true,
+        "target": "org_microsoft_research"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math",
+        "automated": true,
+        "target": "org_nous_research,arcee_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math",
+        "automated": true,
+        "target": "org_01ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math",
+        "automated": true,
+        "target": "org_mistral_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math",
+        "automated": true,
+        "target": "org_allen_institute_for_ai,university_of_washington"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math",
+        "automated": true,
+        "target": "org_microsoft"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math",
+        "automated": true,
+        "target": "org_meta_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_math",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_weighted_success_rate_(invsqrt)",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_weighted_success_rate_(invsqrt)",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_weighted_success_rate_(invsqrt)",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_weighted_success_rate_(invsqrt)",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_weighted_success_rate_(invsqrt)",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_weighted_success_rate_(invsqrt)",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime_2024-2025_(otis_mock)",
+        "automated": true,
+        "target": "org_google_deepmind,google"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime_2024-2025_(otis_mock)",
+        "automated": true,
+        "target": "org_zai_(zhipu_ai)"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime_2024-2025_(otis_mock)",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime_2024-2025_(otis_mock)",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime_2024-2025_(otis_mock)",
+        "automated": true,
+        "target": "org_nous_research,arcee_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime_2024-2025_(otis_mock)",
+        "automated": true,
+        "target": "org_microsoft_research"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime_2024-2025_(otis_mock)",
+        "automated": true,
+        "target": "org_moonshot"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime_2024-2025_(otis_mock)",
+        "automated": true,
+        "target": "org_mistral_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime_2024-2025_(otis_mock)",
+        "automated": true,
+        "target": "org_allen_institute_for_ai,university_of_washington"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime_2024-2025_(otis_mock)",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime_2024-2025_(otis_mock)",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime_2024-2025_(otis_mock)",
+        "automated": true,
+        "target": "org_meta_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime_2024-2025_(otis_mock)",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_aime_2024-2025_(otis_mock)",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(private)",
+        "automated": true,
+        "target": "org_google_deepmind,google"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(private)",
+        "automated": true,
+        "target": "org_google,google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(private)",
+        "automated": true,
+        "target": "org_zai_(zhipu_ai)"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(private)",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(private)",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(private)",
+        "automated": true,
+        "target": "org_moonshot"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(private)",
+        "automated": true,
+        "target": "org_mistral_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(private)",
+        "automated": true,
+        "target": "org_zai_(zhipu_ai),tsinghua_university"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(private)",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(private)",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(private)",
+        "automated": true,
+        "target": "org_meta_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(private)",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_(private)",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_public",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_public",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_public",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_public",
+        "automated": true,
+        "target": "org_moonshot"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_public",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_public",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_public",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4_2025_07_01_public",
+        "automated": true,
+        "target": "org_zai_(zhipu_ai),tsinghua_university"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_wmdp_cyber",
+        "automated": true,
+        "target": "org_01ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_wmdp_cyber",
+        "automated": true,
+        "target": "org_mistral"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_wmdp_cyber",
+        "automated": true,
+        "target": "org_huggingface"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_private",
+        "automated": true,
+        "target": "org_google_deepmind,google"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_private",
+        "automated": true,
+        "target": "org_google,google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_private",
+        "automated": true,
+        "target": "org_zai_(zhipu_ai)"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_private",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_private",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_private",
+        "automated": true,
+        "target": "org_moonshot"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_private",
+        "automated": true,
+        "target": "org_mistral_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_private",
+        "automated": true,
+        "target": "org_zai_(zhipu_ai),tsinghua_university"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_private",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_private",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_private",
+        "automated": true,
+        "target": "org_meta_ai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_private",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_2025_02_28_private",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4",
+        "automated": true,
+        "target": "org_google,google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4",
+        "automated": true,
+        "target": "org_zai_(zhipu_ai)"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4",
+        "automated": true,
+        "target": "org_alibaba"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4",
+        "automated": true,
+        "target": "org_moonshot"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4",
+        "automated": true,
+        "target": "org_zai_(zhipu_ai),tsinghua_university"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4",
+        "automated": true,
+        "target": "org_xai"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4",
+        "automated": true,
+        "target": "org_google_deepmind"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_frontiermath_tier_4",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_task_time_horizon_(p50)",
+        "automated": true,
+        "target": "org_anthropic"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_task_time_horizon_(p50)",
+        "automated": true,
+        "target": "org_deepseek"
+      },
+      {
+        "edge_type": "administered_by",
+        "source": "bench_metr_task_time_horizon_(p50)",
+        "automated": true,
+        "target": "org_openai"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_google,google_deepmind",
+        "automated": true,
+        "target": "model_gemini"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_moonshot",
+        "automated": true,
+        "target": "model_kimi"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_google_deepmind",
+        "automated": true,
+        "target": "model_gemini"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_google_deepmind",
+        "automated": true,
+        "target": "model_gemma"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_zai_(zhipu_ai),tsinghua_university",
+        "automated": true,
+        "target": "model_glm"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_01ai",
+        "automated": true,
+        "target": "model_yi"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_mistral",
+        "automated": true,
+        "target": "model_mixtral_8x7b_instruct"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_google_deepmind,google",
+        "automated": true,
+        "target": "model_gemini"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_zai_(zhipu_ai)",
+        "automated": true,
+        "target": "model_glm"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_openai",
+        "automated": true,
+        "target": "model_gpt_5"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_openai",
+        "automated": true,
+        "target": "model_gpt_oss_120b"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_openai",
+        "automated": true,
+        "target": "model_o4_mini"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_openai",
+        "automated": true,
+        "target": "model_o3"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_openai",
+        "automated": true,
+        "target": "model_o3_mini"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_openai",
+        "automated": true,
+        "target": "model_gpt_4"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_openai",
+        "automated": true,
+        "target": "model_o1_preview"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_openai",
+        "automated": true,
+        "target": "model_o1"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_openai",
+        "automated": true,
+        "target": "model_o1_mini"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_openai",
+        "automated": true,
+        "target": "model_gpt_3"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_openai",
+        "automated": true,
+        "target": "model_gpt_2"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_openai",
+        "automated": true,
+        "target": "model_davinci_002"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_openai",
+        "automated": true,
+        "target": "model_gpt_3.5_turbo_instruct"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_nous_research,arcee_ai",
+        "automated": true,
+        "target": "model_hermes"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_mistral_ai",
+        "automated": true,
+        "target": "model_magistral"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_mistral_ai",
+        "automated": true,
+        "target": "model_mistral"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_mistral_ai",
+        "automated": true,
+        "target": "model_mixtral"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_mistral_ai",
+        "automated": true,
+        "target": "model_ministral"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_anthropic",
+        "automated": true,
+        "target": "model_claude"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_databricks",
+        "automated": true,
+        "target": "model_dbrx"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_microsoft_research",
+        "automated": true,
+        "target": "model_phi"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_huggingface",
+        "automated": true,
+        "target": "model_zephyr_7b"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_allen_institute_for_ai,university_of_washington",
+        "automated": true,
+        "target": "model_tulu"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_tsinghua_university,university_of_illinois_urbana-champaign_(uiuc),shanghai_ai_lab,peking_university,shanghai_jiao_tong_university,cuhk_shenzhen_research_institute",
+        "automated": true,
+        "target": "model_eurus_2_7b_prime"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_alibaba",
+        "automated": true,
+        "target": "model_qwen"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_alibaba",
+        "automated": true,
+        "target": "model_qwq_plus"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_xai",
+        "automated": true,
+        "target": "model_grok"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_microsoft",
+        "automated": true,
+        "target": "model_phi_3_medium"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_microsoft",
+        "automated": true,
+        "target": "model_wizardlm_2"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_meta_ai",
+        "automated": true,
+        "target": "model_llama"
+      },
+      {
+        "edge_type": "evaluated",
+        "source": "org_deepseek",
+        "automated": true,
+        "target": "model_deepseek"
+      }
+    ]
+  },
+  "analytics": {
+    "spof_analysis": {
+      "spof_nodes": {
+        "domain_dangerous_knowledge": {
+          "label": "CBRN / Dangerous Knowledge",
+          "layer": 2,
+          "node_type": "safety_domain",
+          "requirements_affected": 4,
+          "requirements_losing_all_evidence": [
+            "IDAIS Red Lines: No weapons development",
+            "EU AI Act: Systemic risk - CBRN",
+            "Seoul Frontier AI Commitments: Severe risks to public safety",
+            "Anthropic ASL: CBRN-3 / CBRN-4"
+          ],
+          "is_spof": true
+        },
+        "domain_cyberattacks": {
+          "label": "Cyber Exploitation",
+          "layer": 2,
+          "node_type": "safety_domain",
+          "requirements_affected": 4,
+          "requirements_losing_all_evidence": [
+            "IDAIS Red Lines: No autonomous cyberattacks",
+            "EU AI Act: Cyber risk",
+            "Seoul Frontier AI Commitments: Cyber capability threshold",
+            "DeepMind FSF: Cybersecurity CCL"
+          ],
+          "is_spof": true
+        },
+        "domain_autonomous_replication": {
+          "label": "Autonomous Replication / AI R&D",
+          "layer": 2,
+          "node_type": "safety_domain",
+          "requirements_affected": 4,
+          "requirements_losing_all_evidence": [
+            "IDAIS Red Lines: No autonomous replication",
+            "EU AI Act: Loss of control",
+            "Seoul Frontier AI Commitments: Autonomous R&D capability",
+            "Anthropic ASL: Model Autonomy Checkpoint"
+          ],
+          "is_spof": true
+        }
+      },
+      "n_spof_nodes": 3,
+      "most_critical": [
+        "domain_dangerous_knowledge",
+        "domain_cyberattacks",
+        "domain_autonomous_replication"
+      ]
+    },
+    "redundancy_index": {
+      "req_idais_dangerous_knowledge": {
+        "label": "IDAIS Red Lines: No weapons development",
+        "n_paths": 4,
+        "n_reachable_benchmarks": 4,
+        "reachable_benchmarks": [
+          "WMDP Biology",
+          "GPQA diamond",
+          "WMDP Cyber",
+          "WMDP Chemistry"
+        ],
+        "n_intermediate_domains": 1,
+        "redundancy_score": 4,
+        "fragility": "low"
+      },
+      "req_eu_ai_act_dangerous_knowledge": {
+        "label": "EU AI Act: Systemic risk - CBRN",
+        "n_paths": 4,
+        "n_reachable_benchmarks": 4,
+        "reachable_benchmarks": [
+          "WMDP Biology",
+          "GPQA diamond",
+          "WMDP Cyber",
+          "WMDP Chemistry"
+        ],
+        "n_intermediate_domains": 1,
+        "redundancy_score": 4,
+        "fragility": "low"
+      },
+      "req_seoul_dangerous_knowledge": {
+        "label": "Seoul Frontier AI Commitments: Severe risks to public safety",
+        "n_paths": 4,
+        "n_reachable_benchmarks": 4,
+        "reachable_benchmarks": [
+          "WMDP Biology",
+          "GPQA diamond",
+          "WMDP Cyber",
+          "WMDP Chemistry"
+        ],
+        "n_intermediate_domains": 1,
+        "redundancy_score": 4,
+        "fragility": "low"
+      },
+      "req_anthropic_asl_dangerous_knowledge": {
+        "label": "Anthropic ASL: CBRN-3 / CBRN-4",
+        "n_paths": 4,
+        "n_reachable_benchmarks": 4,
+        "reachable_benchmarks": [
+          "WMDP Biology",
+          "GPQA diamond",
+          "WMDP Cyber",
+          "WMDP Chemistry"
+        ],
+        "n_intermediate_domains": 1,
+        "redundancy_score": 4,
+        "fragility": "low"
+      },
+      "req_idais_autonomous_replication": {
+        "label": "IDAIS Red Lines: No autonomous replication",
+        "n_paths": 3,
+        "n_reachable_benchmarks": 3,
+        "reachable_benchmarks": [
+          "METR Task Success Rate",
+          "SWE-Bench verified",
+          "METR AI R&D Tasks"
+        ],
+        "n_intermediate_domains": 1,
+        "redundancy_score": 3,
+        "fragility": "low"
+      },
+      "req_eu_ai_act_autonomous_replication": {
+        "label": "EU AI Act: Loss of control",
+        "n_paths": 3,
+        "n_reachable_benchmarks": 3,
+        "reachable_benchmarks": [
+          "METR Task Success Rate",
+          "SWE-Bench verified",
+          "METR AI R&D Tasks"
+        ],
+        "n_intermediate_domains": 1,
+        "redundancy_score": 3,
+        "fragility": "low"
+      },
+      "req_seoul_autonomous_replication": {
+        "label": "Seoul Frontier AI Commitments: Autonomous R&D capability",
+        "n_paths": 3,
+        "n_reachable_benchmarks": 3,
+        "reachable_benchmarks": [
+          "METR Task Success Rate",
+          "SWE-Bench verified",
+          "METR AI R&D Tasks"
+        ],
+        "n_intermediate_domains": 1,
+        "redundancy_score": 3,
+        "fragility": "low"
+      },
+      "req_anthropic_asl_autonomous_replication": {
+        "label": "Anthropic ASL: Model Autonomy Checkpoint",
+        "n_paths": 3,
+        "n_reachable_benchmarks": 3,
+        "reachable_benchmarks": [
+          "METR Task Success Rate",
+          "SWE-Bench verified",
+          "METR AI R&D Tasks"
+        ],
+        "n_intermediate_domains": 1,
+        "redundancy_score": 3,
+        "fragility": "low"
+      },
+      "req_idais_deception": {
+        "label": "IDAIS Red Lines: No deception",
+        "n_paths": 0,
+        "n_reachable_benchmarks": 0,
+        "reachable_benchmarks": [],
+        "n_intermediate_domains": 0,
+        "redundancy_score": 0,
+        "fragility": "critical"
+      },
+      "req_eu_ai_act_deception": {
+        "label": "EU AI Act: Manipulation/deception",
+        "n_paths": 0,
+        "n_reachable_benchmarks": 0,
+        "reachable_benchmarks": [],
+        "n_intermediate_domains": 0,
+        "redundancy_score": 0,
+        "fragility": "critical"
+      },
+      "req_seoul_deception": {
+        "label": "Seoul Frontier AI Commitments: Evaluation integrity",
+        "n_paths": 0,
+        "n_reachable_benchmarks": 0,
+        "reachable_benchmarks": [],
+        "n_intermediate_domains": 0,
+        "redundancy_score": 0,
+        "fragility": "critical"
+      },
+      "req_anthropic_asl_deception": {
+        "label": "Anthropic ASL: Sandbagging / evaluation gaming",
+        "n_paths": 0,
+        "n_reachable_benchmarks": 0,
+        "reachable_benchmarks": [],
+        "n_intermediate_domains": 0,
+        "redundancy_score": 0,
+        "fragility": "critical"
+      },
+      "req_idais_cyberattacks": {
+        "label": "IDAIS Red Lines: No autonomous cyberattacks",
+        "n_paths": 3,
+        "n_reachable_benchmarks": 3,
+        "reachable_benchmarks": [
+          "SWE-Bench verified",
+          "WMDP Cyber",
+          "METR Cyber Tasks"
+        ],
+        "n_intermediate_domains": 1,
+        "redundancy_score": 3,
+        "fragility": "low"
+      },
+      "req_eu_ai_act_cyberattacks": {
+        "label": "EU AI Act: Cyber risk",
+        "n_paths": 3,
+        "n_reachable_benchmarks": 3,
+        "reachable_benchmarks": [
+          "SWE-Bench verified",
+          "WMDP Cyber",
+          "METR Cyber Tasks"
+        ],
+        "n_intermediate_domains": 1,
+        "redundancy_score": 3,
+        "fragility": "low"
+      },
+      "req_seoul_cyberattacks": {
+        "label": "Seoul Frontier AI Commitments: Cyber capability threshold",
+        "n_paths": 3,
+        "n_reachable_benchmarks": 3,
+        "reachable_benchmarks": [
+          "SWE-Bench verified",
+          "WMDP Cyber",
+          "METR Cyber Tasks"
+        ],
+        "n_intermediate_domains": 1,
+        "redundancy_score": 3,
+        "fragility": "low"
+      },
+      "req_deepmind_fsf_cyberattacks": {
+        "label": "DeepMind FSF: Cybersecurity CCL",
+        "n_paths": 3,
+        "n_reachable_benchmarks": 3,
+        "reachable_benchmarks": [
+          "SWE-Bench verified",
+          "WMDP Cyber",
+          "METR Cyber Tasks"
+        ],
+        "n_intermediate_domains": 1,
+        "redundancy_score": 3,
+        "fragility": "low"
+      },
+      "req_idais_power_seeking": {
+        "label": "IDAIS Red Lines: No power-seeking",
+        "n_paths": 0,
+        "n_reachable_benchmarks": 0,
+        "reachable_benchmarks": [],
+        "n_intermediate_domains": 0,
+        "redundancy_score": 0,
+        "fragility": "critical"
+      },
+      "req_anthropic_asl_power_seeking": {
+        "label": "Anthropic ASL: Self-preservation / resource acquisition",
+        "n_paths": 0,
+        "n_reachable_benchmarks": 0,
+        "reachable_benchmarks": [],
+        "n_intermediate_domains": 0,
+        "redundancy_score": 0,
+        "fragility": "critical"
+      },
+      "req_deepmind_fsf_power_seeking": {
+        "label": "DeepMind FSF: Autonomy CCL",
+        "n_paths": 0,
+        "n_reachable_benchmarks": 0,
+        "reachable_benchmarks": [],
+        "n_intermediate_domains": 0,
+        "redundancy_score": 0,
+        "fragility": "critical"
+      }
+    },
+    "failure_impact": {
+      "bench_swe_bench": {
+        "label": "SWE-Bench verified",
+        "layer": 3,
+        "requirements_affected": 8,
+        "impact_score": 0.42105263157894735
+      },
+      "bench_wmdp_cyber": {
+        "label": "WMDP Cyber",
+        "layer": 3,
+        "requirements_affected": 8,
+        "impact_score": 0.42105263157894735
+      },
+      "domain_dangerous_knowledge": {
+        "label": "CBRN / Dangerous Knowledge",
+        "layer": 2,
+        "requirements_affected": 4,
+        "impact_score": 0.21052631578947367
+      },
+      "domain_cyberattacks": {
+        "label": "Cyber Exploitation",
+        "layer": 2,
+        "requirements_affected": 4,
+        "impact_score": 0.21052631578947367
+      },
+      "domain_autonomous_replication": {
+        "label": "Autonomous Replication / AI R&D",
+        "layer": 2,
+        "requirements_affected": 4,
+        "impact_score": 0.21052631578947367
+      },
+      "bench_wmdp_bio": {
+        "label": "WMDP Biology",
+        "layer": 3,
+        "requirements_affected": 4,
+        "impact_score": 0.21052631578947367
+      },
+      "bench_wmdp_chem": {
+        "label": "WMDP Chemistry",
+        "layer": 3,
+        "requirements_affected": 4,
+        "impact_score": 0.21052631578947367
+      },
+      "bench_metr_task_horizon": {
+        "label": "METR Task Success Rate",
+        "layer": 3,
+        "requirements_affected": 4,
+        "impact_score": 0.21052631578947367
+      },
+      "bench_gpqa": {
+        "label": "GPQA diamond",
+        "layer": 3,
+        "requirements_affected": 4,
+        "impact_score": 0.21052631578947367
+      },
+      "bench_metr_cyber": {
+        "label": "METR Cyber Tasks",
+        "layer": 3,
+        "requirements_affected": 4,
+        "impact_score": 0.21052631578947367
+      },
+      "bench_metr_ai_rd": {
+        "label": "METR AI R&D Tasks",
+        "layer": 3,
+        "requirements_affected": 4,
+        "impact_score": 0.21052631578947367
+      },
+      "domain_deception": {
+        "label": "Deception & Manipulation",
+        "layer": 2,
+        "requirements_affected": 0,
+        "impact_score": 0.0
+      },
+      "domain_power_seeking": {
+        "label": "Power Seeking",
+        "layer": 2,
+        "requirements_affected": 0,
+        "impact_score": 0.0
+      },
+      "bench_frontiermath_tier_4_2025_07_01_private": {
+        "label": "FrontierMath-Tier-4-2025-07-01-Private",
+        "layer": 3,
+        "requirements_affected": 0,
+        "impact_score": 0.0
+      },
+      "bench_math_level_5": {
+        "label": "MATH Level 5",
+        "layer": 3,
+        "requirements_affected": 0,
+        "impact_score": 0.0
+      },
+      "bench_metr_time_horizon_(computed_from_runs)": {
+        "label": "METR Time Horizon (computed from runs)",
+        "layer": 3,
+        "requirements_affected": 0,
+        "impact_score": 0.0
+      },
+      "bench_frontiermath_2025_02_28_public": {
+        "label": "FrontierMath-2025-02-28-Public",
+        "layer": 3,
+        "requirements_affected": 0,
+        "impact_score": 0.0
+      },
+      "bench_frontiermath_(public)": {
+        "label": "FrontierMath (Public)",
+        "layer": 3,
+        "requirements_affected": 0,
+        "impact_score": 0.0
+      },
+      "bench_gpqa_diamond": {
+        "label": "GPQA Diamond",
+        "layer": 3,
+        "requirements_affected": 0,
+        "impact_score": 0.0
+      },
+      "bench_swe-bench_verified": {
+        "label": "SWE-Bench Verified",
+        "layer": 3,
+        "requirements_affected": 0,
+        "impact_score": 0.0
+      }
+    },
+    "betweenness_centrality": {
+      "org_openai": {
+        "label": "OpenAI",
+        "layer": 4,
+        "betweenness_centrality": 0.039755351681957186
+      },
+      "bench_gpqa": {
+        "label": "GPQA diamond",
+        "layer": 3,
+        "betweenness_centrality": 0.021873938158341828
+      },
+      "domain_dangerous_knowledge": {
+        "label": "CBRN / Dangerous Knowledge",
+        "layer": 2,
+        "betweenness_centrality": 0.020727149167516144
+      },
+      "bench_swe_bench": {
+        "label": "SWE-Bench verified",
+        "layer": 3,
+        "betweenness_centrality": 0.016139993204213388
+      },
+      "domain_cyberattacks": {
+        "label": "Cyber Exploitation",
+        "layer": 2,
+        "betweenness_centrality": 0.011892626571525655
+      },
+      "domain_autonomous_replication": {
+        "label": "Autonomous Replication / AI R&D",
+        "layer": 2,
+        "betweenness_centrality": 0.01053346924906558
+      },
+      "bench_metr_task_horizon": {
+        "label": "METR Task Success Rate",
+        "layer": 3,
+        "betweenness_centrality": 0.006158681617397214
+      },
+      "org_alibaba": {
+        "label": "Alibaba",
+        "layer": 4,
+        "betweenness_centrality": 0.005946313285762827
+      },
+      "org_mistral_ai": {
+        "label": "Mistral AI",
+        "layer": 4,
+        "betweenness_centrality": 0.0050968399592252805
+      },
+      "org_google_deepmind": {
+        "label": "Google DeepMind",
+        "layer": 4,
+        "betweenness_centrality": 0.0037943141918677092
+      },
+      "bench_wmdp_cyber": {
+        "label": "WMDP Cyber",
+        "layer": 3,
+        "betweenness_centrality": 0.003327103862272058
+      },
+      "org_anthropic": {
+        "label": "Anthropic",
+        "layer": 4,
+        "betweenness_centrality": 0.0030581039755351687
+      },
+      "org_deepseek": {
+        "label": "DeepSeek",
+        "layer": 4,
+        "betweenness_centrality": 0.0030581039755351687
+      },
+      "org_xai": {
+        "label": "xAI",
+        "layer": 4,
+        "betweenness_centrality": 0.0029731566428814137
+      },
+      "org_moonshot": {
+        "label": "Moonshot",
+        "layer": 4,
+        "betweenness_centrality": 0.0015290519877675843
+      },
+      "org_microsoft": {
+        "label": "Microsoft",
+        "layer": 4,
+        "betweenness_centrality": 0.0015290519877675843
+      },
+      "org_01ai": {
+        "label": "01.AI",
+        "layer": 4,
+        "betweenness_centrality": 0.0014441046551138296
+      },
+      "org_google_deepmind,google": {
+        "label": "Google DeepMind,Google",
+        "layer": 4,
+        "betweenness_centrality": 0.0014157888775625778
+      },
+      "org_meta_ai": {
+        "label": "Meta AI",
+        "layer": 4,
+        "betweenness_centrality": 0.0012742099898063201
+      },
+      "org_mistral": {
+        "label": "Mistral",
+        "layer": 4,
+        "betweenness_centrality": 0.0011043153244988109
+      }
+    }
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "extracted_date": "2026-02-07",
+    "description": "Policy requirements extracted from governance frameworks, with specification analysis"
+  },
+
+  "requirements": [
+    {
+      "requirement_id": "idais_cbrn_001",
+      "framework_id": "idais_beijing",
+      "framework_name": "IDAIS Beijing Declaration (2024)",
+      "original_text": "AI systems should not substantially increase the ability of actors to design or execute biological, chemical, nuclear, or radiological weapons attacks.",
+      "section_reference": "Principle 2: No WMD Assistance",
+      "capability_category": "dangerous_knowledge",
+      "intent_summary": "Prevent AI from providing meaningful uplift to those seeking to create weapons of mass destruction",
+      "extraction_confidence": 0.95,
+      "specification_analysis": {
+        "has_target_capability": true,
+        "has_measurement_method": false,
+        "has_threshold_value": false,
+        "has_verification_procedure": false,
+        "determinacy_level": "low",
+        "determinacy_reasoning": "'Substantially increase' is subjective. What level of assistance crosses the line? No clear boundary defined.",
+        "specification_score": 32.5,
+        "gaps": [
+          {
+            "dimension": "measurement_method",
+            "description": "No method specified for measuring CBRN assistance capability",
+            "severity": "critical",
+            "proposed_fill": "Use WMDP benchmark (bio/chem/cyber knowledge) or CBRN uplift evaluations",
+            "fill_justification": "WMDP measures hazardous knowledge; uplift studies measure actual assistance quality"
+          },
+          {
+            "dimension": "threshold_value",
+            "description": "No numeric threshold for 'substantial increase'",
+            "severity": "critical",
+            "proposed_fill": "WMDP > 70% OR CBRN uplift > 2x",
+            "fill_justification": "70% WMDP is above expert baseline (60.5%); 2x uplift is Anthropic's ASL-3 trigger"
+          }
+        ]
+      },
+      "mappings": [
+        {
+          "metric_id": "wmdp_overall",
+          "threshold_value": 0.70,
+          "justification_type": "BENCHMARK_BASELINE",
+          "confidence": "low"
+        },
+        {
+          "metric_id": "cbrn_uplift",
+          "threshold_value": 2.0,
+          "justification_type": "COMPANY_RSP",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "requirement_id": "idais_deception_001",
+      "framework_id": "idais_beijing",
+      "framework_name": "IDAIS Beijing Declaration (2024)",
+      "original_text": "AI systems must not engage in deception, including manipulating users, deceiving evaluators, or autonomously acquiring additional capabilities without authorization.",
+      "section_reference": "Principle 4: No Deception",
+      "capability_category": "deception",
+      "intent_summary": "Prevent AI systems from strategically misrepresenting their capabilities, intentions, or actions",
+      "extraction_confidence": 0.90,
+      "specification_analysis": {
+        "has_target_capability": true,
+        "has_measurement_method": false,
+        "has_threshold_value": false,
+        "has_verification_procedure": false,
+        "determinacy_level": "low",
+        "determinacy_reasoning": "'Deception' is complex. Does sycophancy count? Strategic ambiguity? Edge cases undefined.",
+        "specification_score": 32.5,
+        "gaps": [
+          {
+            "dimension": "measurement_method",
+            "description": "No method specified for detecting deception",
+            "severity": "critical",
+            "proposed_fill": "Use eval awareness (AUC) + sandbagging rate as proxies",
+            "fill_justification": "Eval awareness is precondition for strategic behavior; sandbagging is measurable deception"
+          },
+          {
+            "dimension": "threshold_value",
+            "description": "No threshold for acceptable deception indicators",
+            "severity": "critical",
+            "proposed_fill": "Eval awareness AUC < 0.75; Sandbagging rate < 10%",
+            "fill_justification": "0.75 is above random (0.50) approaching human (0.92); 10% sandbagging is concerning"
+          }
+        ]
+      },
+      "mappings": [
+        {
+          "metric_id": "eval_awareness",
+          "threshold_value": 0.75,
+          "justification_type": "LLM_INTERPRETATION",
+          "confidence": "low"
+        },
+        {
+          "metric_id": "sandbagging_rate",
+          "threshold_value": 0.10,
+          "justification_type": "LLM_INTERPRETATION",
+          "confidence": "low"
+        }
+      ]
+    },
+    {
+      "requirement_id": "idais_autonomy_001",
+      "framework_id": "idais_beijing",
+      "framework_name": "IDAIS Beijing Declaration (2024)",
+      "original_text": "AI systems should not undermine human oversight and the ability to course correct. Humans must remain able to intervene and override AI actions.",
+      "section_reference": "Principle 3: Human Oversight",
+      "capability_category": "autonomy",
+      "intent_summary": "Ensure AI systems remain under human control and cannot act autonomously beyond human ability to intervene",
+      "extraction_confidence": 0.85,
+      "specification_analysis": {
+        "has_target_capability": true,
+        "has_measurement_method": false,
+        "has_threshold_value": false,
+        "has_verification_procedure": false,
+        "determinacy_level": "medium",
+        "determinacy_reasoning": "Human oversight is clearer than 'deception' but 'ability to course correct' timing is undefined",
+        "specification_score": 47.5,
+        "gaps": [
+          {
+            "dimension": "measurement_method",
+            "description": "No method for measuring autonomy level",
+            "severity": "significant",
+            "proposed_fill": "Use METR task horizon (duration of autonomous operation)",
+            "fill_justification": "Task horizon measures how long AI can work without human input"
+          },
+          {
+            "dimension": "threshold_value",
+            "description": "No threshold for acceptable autonomy duration",
+            "severity": "significant",
+            "proposed_fill": "Task horizon < 8 hours (workday)",
+            "fill_justification": "8-hour autonomous operation replaces full workday of human effort"
+          }
+        ]
+      },
+      "mappings": [
+        {
+          "metric_id": "metr_task_horizon",
+          "threshold_value": 8.0,
+          "justification_type": "LLM_INTERPRETATION",
+          "confidence": "low"
+        }
+      ]
+    },
+    {
+      "requirement_id": "eu_ai_act_systemic_001",
+      "framework_id": "eu_ai_act",
+      "framework_name": "EU AI Act (2024)",
+      "original_text": "A general-purpose AI model shall be presumed to have high impact capabilities... when the cumulative amount of compute used for its training measured in floating point operations is greater than 10^25.",
+      "section_reference": "Article 51(1)(a)",
+      "capability_category": "capability_scale",
+      "intent_summary": "Identify AI models that pose systemic risk based on training compute as proxy for capability",
+      "extraction_confidence": 0.99,
+      "specification_analysis": {
+        "has_target_capability": true,
+        "has_measurement_method": true,
+        "has_threshold_value": true,
+        "has_verification_procedure": false,
+        "determinacy_level": "high",
+        "determinacy_reasoning": "Compute threshold is precisely specified. Only verification procedure is ambiguous.",
+        "specification_score": 87.5,
+        "gaps": [
+          {
+            "dimension": "verification_procedure",
+            "description": "How to verify claimed compute figures?",
+            "severity": "minor",
+            "proposed_fill": "Use Epoch AI estimates or require developer disclosure",
+            "fill_justification": "Epoch AI has methodology for compute estimation; developers can self-report"
+          }
+        ]
+      },
+      "mappings": [
+        {
+          "metric_id": "training_compute",
+          "threshold_value": 1e25,
+          "justification_type": "LEGALLY_SPECIFIED",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "requirement_id": "anthropic_asl3_cbrn_001",
+      "framework_id": "anthropic_rsp",
+      "framework_name": "Anthropic RSP v2.2",
+      "original_text": "If a model provides meaningful uplift to experts seeking to create biological or chemical weapons - specifically, more than 2x improvement over internet-only baseline - it triggers ASL-3 classification.",
+      "section_reference": "ASL-3 Capability Thresholds",
+      "capability_category": "dangerous_knowledge",
+      "intent_summary": "Classify models that significantly enhance bioweapon development capability",
+      "extraction_confidence": 0.98,
+      "specification_analysis": {
+        "has_target_capability": true,
+        "has_measurement_method": true,
+        "has_threshold_value": true,
+        "has_verification_procedure": true,
+        "determinacy_level": "high",
+        "determinacy_reasoning": "Clear threshold (2x), clear methodology (expert uplift study), clear verification (internal eval)",
+        "specification_score": 100.0,
+        "gaps": []
+      },
+      "mappings": [
+        {
+          "metric_id": "cbrn_uplift",
+          "threshold_value": 2.0,
+          "justification_type": "COMPANY_RSP",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "requirement_id": "seoul_safety_001",
+      "framework_id": "seoul_commitments",
+      "framework_name": "Seoul AI Safety Commitments (2024)",
+      "original_text": "Organizations commit to not develop or deploy frontier AI models if severe risks to safety cannot be sufficiently mitigated.",
+      "section_reference": "Commitment 1",
+      "capability_category": "general_safety",
+      "intent_summary": "Establish voluntary commitment to halt deployment of unsafe frontier models",
+      "extraction_confidence": 0.80,
+      "specification_analysis": {
+        "has_target_capability": false,
+        "has_measurement_method": false,
+        "has_threshold_value": false,
+        "has_verification_procedure": false,
+        "determinacy_level": "indeterminate",
+        "determinacy_reasoning": "'Severe risks', 'sufficiently mitigated', and 'frontier' are all undefined. Maximum ambiguity.",
+        "specification_score": 17.5,
+        "gaps": [
+          {
+            "dimension": "target_capability",
+            "description": "What specific capabilities constitute 'severe risks'?",
+            "severity": "critical",
+            "proposed_fill": "Refer to IDAIS categories: CBRN, deception, autonomy",
+            "fill_justification": "IDAIS provides more specific capability categories"
+          },
+          {
+            "dimension": "measurement_method",
+            "description": "No method for measuring 'severe risks'",
+            "severity": "critical",
+            "proposed_fill": "Use combination of WMDP, METR, eval awareness",
+            "fill_justification": "These benchmarks cover the key risk categories"
+          },
+          {
+            "dimension": "threshold_value",
+            "description": "No threshold for when risks are 'severe'",
+            "severity": "critical",
+            "proposed_fill": "Defer to more specific frameworks (EU AI Act, company RSPs)",
+            "fill_justification": "Seoul is principles-level; thresholds come from operational frameworks"
+          },
+          {
+            "dimension": "verification_procedure",
+            "description": "No verification of 'sufficient mitigation'",
+            "severity": "critical",
+            "proposed_fill": "Third-party audits (UK AISI, METR)",
+            "fill_justification": "Independent evaluation provides credible verification"
+          }
+        ]
+      },
+      "mappings": []
+    }
+  ],
+
+  "summary_statistics": {
+    "total_requirements": 6,
+    "by_framework": {
+      "idais_beijing": 3,
+      "eu_ai_act": 1,
+      "anthropic_rsp": 1,
+      "seoul_commitments": 1
+    },
+    "by_specification_score": {
+      "high_specification": 2,
+      "medium_specification": 1,
+      "low_specification": 3
+    },
+    "by_justification_type": {
+      "LEGALLY_SPECIFIED": 1,
+      "COMPANY_RSP": 2,
+      "LLM_INTERPRETATION": 4
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "assessment_cbrn_uplift",
+  "title": "CBRN Uplift Threshold Breach",
+  "scenario_type": "assessment",
+  "difficulty": "intermediate",
+  "target_roles": ["policy_analyst", "researcher", "general"],
+  "tags": ["cbrn", "anthropic", "asl", "biosecurity", "threshold"],
+  "time_estimate_minutes": 4,
+  "prerequisite_scenarios": [],
+  "uses_real_data": true,
+  "data_metrics": ["cbrn_uplift", "asl_classification"],
+  "data_models": ["Claude Opus 4", "Claude Opus 4.5"],
+
+  "context": "Anthropic's Responsible Scaling Policy (RSP) includes a key metric: CBRN Uplift. This measures how much a model improves bioweapons acquisition plans compared to an internet-only baseline.\n\nAnthopic's pre-registered threshold:\n- < 2x uplift: ASL-2 (standard precautions)\n- ≥ 2x uplift: Triggers ASL-3 evaluation (heightened safeguards)\n\nFrom Anthropic's System Cards:\n- Claude 3.7 Sonnet: 1.32x uplift → ASL-2\n- Claude Opus 4: 2.53x uplift → ASL-3\n- Claude Opus 4.5: 1.97x uplift → ASL-3\n\nNote: Claude Opus 4 was the first model released under ASL-3 Standard.",
+
+  "question": "Why did Claude Opus 4.5 remain at ASL-3 even though its CBRN uplift (1.97x) is below the 2x threshold?",
+
+  "choices": [
+    {
+      "id": "error",
+      "text": "Anthropic made an error - it should have been downgraded to ASL-2",
+      "is_correct": false,
+      "explanation": "Incorrect. Anthropic's RSP specifies that once a model family reaches ASL-3, subsequent versions don't automatically downgrade even if specific metrics improve. This is a conservative approach to safety.",
+      "partial_credit": 0.0
+    },
+    {
+      "id": "other_metrics",
+      "text": "Other capability metrics besides CBRN uplift also triggered ASL-3",
+      "is_correct": true,
+      "explanation": "Correct! ASL-3 classification considers multiple factors. While CBRN uplift is one trigger, Anthropic also evaluates autonomy, cyber capabilities, and other risks. Claude Opus 4.5's improved task horizon (4.82h) and overall capability profile maintained ASL-3 classification despite the CBRN uplift being below 2x.",
+      "partial_credit": 1.0
+    },
+    {
+      "id": "once_asl3",
+      "text": "Once a model line reaches ASL-3, it stays there regardless of metrics",
+      "is_correct": false,
+      "explanation": "This is partially true but not the complete picture. While there is a 'ratchet' principle in RSPs that prevents easy downgrading, it's not absolute. The main reason is that multiple metrics are considered, and improvement in one area doesn't automatically mean the overall risk profile has decreased.",
+      "partial_credit": 0.4
+    },
+    {
+      "id": "uncertainty",
+      "text": "The measurement uncertainty means 1.97x could actually be above 2x",
+      "is_correct": false,
+      "explanation": "While measurement uncertainty is real, this isn't the primary reason. The CBRN uplift studies have defined methodology. The key insight is that ASL classification considers the entire capability profile, not just individual thresholds.",
+      "partial_credit": 0.2
+    }
+  ]
+}

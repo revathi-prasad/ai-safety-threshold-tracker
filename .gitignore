@@ -6,7 +6,11 @@ __pycache__/
 .Python
 venv/
 ENV/
+
+# Environment variables (API keys - NEVER commit)
 .env
+.env.local
+.env.*.local
 
 # IDE
 .idea/
@@ -23,6 +27,28 @@ Thumbs.db
 
 # Project specific
 *.log
-
-# Debug files
 debug_test.py
+
+# Internal documentation (not for public repo)
+# Paper lives on arXiv, blog post on LessWrong
+docs/
+IMPLEMENTATION_ROADMAP.md
+
+# Dead / reference code (never imported by active app)
+src/data_enhancement.py
+src/notifications/
+src/threshold_upgrader.py
+src/threshold_methodology.py
+
+# Large raw data (link to official sources in README instead)
+# AIID MongoDB dump (~33MB) - available at https://incidentdatabase.ai/
+data/raw/mongodump_full_snapshot/
+# METR repo snapshots - available at https://github.com/METR/
+data/raw/metr-eval-analysis/
+data/raw/metr-public-tasks/
+# Downloaded HTML (not needed)
+data/raw/*.html
+
+# Notification data (disconnected feature)
+data/notifications/
+data/feeds/

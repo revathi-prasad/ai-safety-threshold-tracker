@@ -3,6 +3,13 @@ Methodology - Mathematical definitions and calculation explanations.
 """
 
 import streamlit as st
+import sys
+from pathlib import Path
+
+# Add src to path for imports
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
+from calculations import BENCHMARK_TVI_SCORES, EVIDENCE_ADEQUACY, CAPABILITY_ADVANCEMENT_RATES
 
 st.set_page_config(
     page_title="Methodology",
@@ -40,7 +47,9 @@ metrics = st.tabs([
     "ASR",
     "Sandbagging",
     "Eval Awareness",
-    "Compute"
+    "Compute",
+    "Temporal Validity (TVI)",
+    "Domain Scaling",
 ])
 
 with metrics[0]:
@@ -342,6 +351,108 @@ with metrics[6]:
         **Limitation:** Compute is a proxy, not a direct capability measure.
         """)
 
+with metrics[7]:
+    st.subheader("Temporal Validity Index (TVI)")
+
+    st.markdown("""
+    **What it measures:** A composite confidence score (0-1) for how trustworthy a benchmark's
+    current results are, accounting for data staleness, capability advancement, contamination risk,
+    and benchmark saturation.
+    """)
+
+    st.markdown("""
+    <div class="formula-box">
+    TVI = (temporal_decay^w1 × capability_advancement^w2 × contamination^w3 × saturation^w4)^(1/W)
+
+    Where W = w1 + w2 + w3 + w4 (geometric weighted mean, conjunctive scoring)
+
+    Components:
+      temporal_decay = exp(-λ × days_since_evaluation)     [Burton & Kebler 1960]
+      capability_advancement = 1 - P(capability_obsolete)   [Flynn 1984, McGrew 2015]
+      contamination = 1 - P(benchmark_contaminated)         [Deng et al. 2024 NAACL]
+      saturation = 1 - (frontier_score / ceiling)^k          [Martinez-Plumed et al. 2022]
+
+    Weights: w1=0.30, w2=0.25, w3=0.25, w4=0.20
+    Combination: Geometric weighted mean (Dujmovic 2018, EU Composite Indicators Handbook)
+    </div>
+    """, unsafe_allow_html=True)
+
+    col1, col2 = st.columns(2)
+    with col1:
+        st.markdown("""
+        **Scientific Grounding:**
+        - Temporal decay: exponential information obsolescence (Burton & Kebler 1960, De Solla Price 1965)
+        - Capability advancement: norm obsolescence / Flynn Effect (Flynn 1984)
+        - Contamination: 52-57% match rates measured (Deng et al. 2024; Xu et al. 2024)
+        - Saturation: benchmark saturation dynamics (Martinez-Plumed et al. 2022, Nature Comms)
+        - Combination: conjunctive scoring prevents high scores when any component is weak
+        """)
+
+    with col2:
+        st.markdown("**Computed TVI Scores:**")
+        tvi_rows = []
+        for metric_id, score in BENCHMARK_TVI_SCORES.items():
+            adequacy = EVIDENCE_ADEQUACY.get(metric_id, {})
+            grade = adequacy.get("grade", "UNKNOWN")
+            if score is not None:
+                tvi_rows.append({"Benchmark": metric_id.replace("_", " ").title(), "TVI": f"{score:.3f}", "GRADE": grade})
+            else:
+                tvi_rows.append({"Benchmark": metric_id.replace("_", " ").title(), "TVI": "N/A", "GRADE": grade})
+        if tvi_rows:
+            import pandas as pd
+            st.dataframe(pd.DataFrame(tvi_rows), use_container_width=True, hide_index=True)
+
+        st.markdown("""
+        **Key finding:** Safety benchmarks (WMDP, HarmBench) have TVI < 0.17, while
+        capability benchmarks (AIME, SWE-Bench) have TVI > 0.80.
+        """)
+
+with metrics[8]:
+    st.subheader("Domain-Specific Capability Scaling")
+
+    st.markdown("""
+    **What it measures:** Per-domain advancement rates derived from METR's 62,644 task-level runs,
+    decomposed into 6 governance-relevant safety domains.
+    """)
+
+    st.markdown("""
+    <div class="formula-box">
+    P(success | domain) = logistic(β0 + β1 × model_release_date + β2 × log(human_minutes))
+
+    Advancement rate = β1 (converted to percentage points per year)
+    Confidence intervals: Hierarchical bootstrap (1,000 iterations, METR methodology)
+    Task weighting: Inverse-sqrt family weighting (METR compute_task_weights.py)
+    </div>
+    """, unsafe_allow_html=True)
+
+    col1, col2 = st.columns(2)
+    with col1:
+        st.markdown("**Domain Advancement Rates:**")
+        import pandas as pd
+        scaling_rows = []
+        for domain, info in sorted(CAPABILITY_ADVANCEMENT_RATES.items(), key=lambda x: -x[1]["rate_pp_per_year"]):
+            ci = info["ci_95"]
+            scaling_rows.append({
+                "Domain": domain.replace("_", " ").title(),
+                "Rate (pp/yr)": f"+{info['rate_pp_per_year']}",
+                "95% CI": f"[{ci[0]}, {ci[1]}]",
+                "Frontier": f"{info['current_frontier']:.0%}",
+                "Yrs to 90%": f"{info['years_to_90_pct']:.1f}",
+            })
+        st.dataframe(pd.DataFrame(scaling_rows), use_container_width=True, hide_index=True)
+
+    with col2:
+        st.markdown("""
+        **Key findings:**
+        - Cyber exploitation advances ~1.8x faster than AI R&D
+        - All domains show statistically significant positive advancement (P(positive) = 1.000)
+        - Bootstrap CIs are wide and overlapping — domain differences are suggestive, not confirmed
+        - 71 of 86 METR task families categorized into 6 domains (15 excluded as non-governance-relevant)
+
+        **Source:** METR evaluation reports (time-horizon-1-0 and 1-1), processed with
+        their published inverse-sqrt family weighting methodology.
+        """)
+
 st.divider()
 
 # =============================================================================
@@ -413,17 +524,41 @@ breach_date = reference_date + (months_to_breach × 30.44 days)
 
 st.subheader("Doubling Times by Metric")
 
+st.markdown("""
+Doubling times are derived from our domain-specific scaling analysis where METR data is available,
+and from published empirical estimates otherwise.
+""")
+
 doubling_df = st.dataframe({
-    "Metric": ["Task Horizon (METR)", "Training Compute", "SWE-Bench", "WMDP", "Eval Awareness"],
-    "Doubling Time": ["7 months", "6 months", "~8 months", "~12 months", "~10 months"],
-    "Source": [
-        "METR/Epoch research (empirical)",
-        "Epoch AI (empirical)",
-        "Leaderboard analysis (estimated)",
-        "Limited data (estimated)",
-        "MATS/Apollo paper (estimated)"
+    "Metric": [
+        "Task Horizon (METR)",
+        "Training Compute",
+        "SWE-Bench",
+        "WMDP",
+        "Eval Awareness",
     ],
-    "Confidence": ["High", "High", "Medium", "Low", "Low"]
+    "Doubling Time": [
+        "7 months",
+        "6 months",
+        "~7 months",
+        "~12 months",
+        "~10 months",
+    ],
+    "Advancement Rate": [
+        "+7.3-12.6 pp/yr (domain-dependent)",
+        "N/A (input, not output metric)",
+        "+10.5 pp/yr (CI [8.6, 22.0])",
+        "Insufficient data",
+        "Insufficient data",
+    ],
+    "Source": [
+        "Our analysis: 62,644 METR runs, 6 domains",
+        "Epoch AI (empirical)",
+        "Our analysis: software_engineering domain",
+        "Only 3 models evaluated (March 2024)",
+        "MATS/Apollo paper (estimated)",
+    ],
+    "Confidence": ["High (empirical)", "High (empirical)", "High (empirical)", "Very Low", "Low"],
 }, use_container_width=True, hide_index=True)
 
 st.warning("""
@@ -465,6 +600,53 @@ The Apple paper (2025) shows LRMs collapse on high-complexity reasoning tasks. O
 - Pattern-matching tasks (eval awareness) are reliable
 - Knowledge recall (WMDP) is less affected
 """)
+
+st.divider()
+
+# =============================================================================
+# EVIDENCE QUALITY (GRADE)
+# =============================================================================
+st.header("Evidence Quality Assessment (Adapted GRADE)")
+
+st.markdown("""
+We assess evidence certainty using an adaptation of the **GRADE framework** (Guyatt et al. 2011),
+used by WHO, Cochrane, and 110+ organizations for clinical evidence assessment. Our adaptation
+adds a **temporal validity** criterion specific to AI evaluation.
+""")
+
+with st.expander("GRADE Adaptation for AI Evaluation"):
+    st.markdown("""
+    **Standard GRADE downgrading criteria (adapted):**
+
+    | GRADE Criterion | AI Evaluation Adaptation |
+    |-----------------|--------------------------|
+    | Risk of bias | Contamination risk, prompt engineering sensitivity |
+    | Inconsistency | Do different benchmarks/evaluators agree? |
+    | Indirectness | Does benchmark measure the safety property it claims to? |
+    | Imprecision | Sample size, number of models evaluated, statistical power |
+    | Publication bias | Are negative results reported? |
+
+    **Our addition:**
+    | Temporal validity | How stale is the evidence? (TVI score) |
+
+    **Sufficiency classification** (adapted from EPA/IARC Weight of Evidence):
+    - **SUFFICIENT**: Multiple benchmarks, recent data, adequate power, construct validity supported
+    - **LIMITED**: Some evidence exists but with significant gaps in one or more criteria
+    - **INADEQUATE**: Evidence exists but fails multiple criteria
+    - **EMPTY**: No evaluation data exists at all
+
+    **Theoretical backbone:** Kane's (2013) argument-based validation. Each cell is assessed for
+    whether the inferential chain from benchmark scores to governance decisions is supported:
+    1. **Scoring inference**: Are results computed correctly?
+    2. **Generalization inference**: Does the score generalize beyond the test set?
+    3. **Extrapolation inference**: Does benchmark performance predict real-world outcomes?
+    4. **Decision inference**: Can governance thresholds be justified from this evidence?
+
+    **Finding:** Kane's extrapolation inference is **unsupported across all 28 cells** of our
+    Evidence Gap Map. No safety benchmark has ever been validated against actual harm outcomes.
+
+    See the **Ecosystem Fragility** page for the full 7x4 Evidence Gap Map.
+    """)
 
 st.divider()
 
