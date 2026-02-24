@@ -2,9 +2,7 @@
 
 AI safety governance increasingly depends on benchmark evaluations, yet the evaluation ecosystem itself has never been systematically assessed as an infrastructure system. We apply three established methodologies from adjacent fields to audit this infrastructure and find that **82% of governance-relevant evidence is rated INADEQUATE** by adapted GRADE criteria.
 
-**Paper:** [arXiv:XXXX.XXXXX](https://arxiv.org/) *(forthcoming)*
 **Blog post:** [LessWrong](https://lesswrong.com/) *(forthcoming)*
-**Dataset:** [HuggingFace](https://huggingface.co/) *(forthcoming)*
 
 ---
 
@@ -36,12 +34,10 @@ src/
   data_loader.py                # Unified data loading (Epoch AI, METR, EGM, TVI)
   visualizations.py             # Plotly charts
   pages/
-    1_Framework_Explainer.py    # Governance framework comparison
-    2_Methodology.py            # TVI, GRADE, scaling methodology
-    4_Policy_Explorer.py        # Policy requirements + incident cross-reference
-    5_Trace_View.py             # Evaluation trace inspection
-    6_Ecosystem_Fragility.py    # Interactive dependency graph + failure simulation
-    8_Learning_Mode.py          # Educational scenarios
+    1_Methodology.py            # Frameworks, TVI, GRADE, scaling methodology
+    2_Policy_Explorer.py        # Policy requirements + incident cross-reference
+    3_Trace_View.py             # Evaluation trace inspection
+    4_Ecosystem_Fragility.py    # Interactive dependency graph + failure simulation
   experiments/
     analysis_1_evidence_gap_map.py        # Contribution 1: EGM + adapted GRADE
     analysis_2_capability_scaling.py      # Contribution 2: Domain-specific METR scaling
